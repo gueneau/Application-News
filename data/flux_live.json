@@ -1,11 +1,47 @@
 {
-  "generated_at": "2026-11-28T09:40:00.057508+00:00",
+  "generated_at": "2026-11-28T17:53:49.073516+00:00",
   "items": [
+    {
+      "id": "9a2c0c7e2000487a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l’Argentine",
+      "resume": "Buenos Aires, qui conteste le droit du Royaume-Uni d’autoriser l’exploitation du pétrole au large de l’archipel, avait demandé au tribunal d’ordonner à Londres de prendre « toutes les mesures nécessaires pour qu’aucun nouveau forage aux fin",
+      "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
+      "published_at": "2026-11-28T13:21:59+00:00"
+    },
+    {
+      "id": "94e0e79028390785",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans le Pacifique Sud, un « super El Niño » menace de battre tous les records et provoque une sécheresse exceptionnelle",
+      "resume": "Les Fidji et les Tonga ont pris, les 18 et 19 novembre, des mesures d’urgence face aux pénuries d’eau. Dans le nord-ouest de la Nouvelle-Calédonie, des restrictions d’usage sont en vigueur depuis octobre. Le déficit pluviométrique devrait p",
+      "url": "https://www.lemonde.fr/planete/article/2026/11/28/dans-le-pacifique-sud-un-super-el-nino-menace-de-battre-tous-les-records-et-provoque-une-secheresse-exceptionnelle_6816106_3244.html",
+      "published_at": "2026-11-28T13:00:09+00:00"
+    },
+    {
+      "id": "9c81b1e3da893dab",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Aux Etats-Unis, une épidémie de rougeole dopée par l’idéologie",
+      "resume": "La propagation de la maladie dans le pays, alors que l’administration de Donald Trump continue de se singulariser par sa défiance envers la vaccination, constitue un cruel rappel des dangers auxquels exposent les discours stigmatisant les e",
+      "url": "https://www.lemonde.fr/idees/article/2026/11/28/aux-etats-unis-une-epidemie-de-rougeole-dopee-par-l-ideologie_6816097_3232.html",
+      "published_at": "2026-11-28T10:30:09+00:00"
+    },
+    {
+      "id": "6e33566b29ea66a9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le lac Trasimène, en Italie, chronique en images d’une disparition annoncée",
+      "resume": "En Ombrie, le lac Trasimène, vaste et peu profond, est menacé d’assèchement en raison des baisses de précipitation. En juillet-août 2026, le photographe italien Gabriele Cecconi a immortalisé le paysage de son enfance qui pourrait disparaît",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/11/28/le-lac-trasimene-en-italie-chronique-en-images-d-une-disparition-annoncee_6816094_4500055.html",
+      "published_at": "2026-11-28T10:00:08+00:00"
+    },
     {
       "id": "bf776da90bfc3b3e",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Le sapin de Noël français va-t-il disparaître ?",
+      "titre": "« La sécheresse les a empêchés de pousser » : les sapins de Noël français, menacés par le chaos climatique",
       "resume": "Les sécheresses ont fait un carnage parmi les jeunes sapins destinés aux prochains Noëls. Dans le Morvan, une exploitation bio expérimente de nouvelles espèces, dates de plantation et méthodes face à la nouvelle donne climatique. Quarré-les",
       "url": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
       "published_at": "2026-11-28T08:46:08+00:00"
@@ -14,7 +50,7 @@
       "id": "a83a7e0b64a8ee49",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "À Paris, cinq écoles pourraient fermer au nom de l'adaptation climatique",
+      "titre": "« On a très peur de voir fermer les petites écoles » : le plan de rénovation de Paris hérisse les parents d'élèves",
       "resume": "L'adaptation au réchauffement climatique et à la baisse démographique du 14 e arrondissement de Paris prévoit la fermeture de cinq écoles. Parents et enseignants estiment c'est un prétexte pour les fermer à des fins d'économies. La proposit",
       "url": "https://reporterre.net/A-Paris-cinq-ecoles-pourraient-fermer-au-nom-de-l-adaptation-climatique",
       "published_at": "2026-11-28T08:38:57+00:00"
@@ -41,7 +77,7 @@
       "id": "19a17e87b1562b62",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Le Premier ministre espagnol Pedro Sánchez défend son bilan écologique avant une élection périlleuse",
+      "titre": "L'Espagne de Pedro Sánchez n'est pas devenue écologique, mais elle a avancé",
       "resume": "Depuis 2018, la gauche espagnole a donné une forte impulsion aux énergies renouvelables. Son bilan environnemental reste très cependant lacunaire pour les écologistes, qui redoutent l'arrivée au pouvoir d'une coalition droite-extrême droite",
       "url": "https://reporterre.net/Le-Premier-ministre-espagnol-Pedro-Sanchez-defend-son-bilan-ecologique-avant-une-election",
       "published_at": "2026-11-28T07:00:00+00:00"
@@ -65,15 +101,6 @@
       "published_at": "2026-11-28T05:00:00+00:00"
     },
     {
-      "id": "5637b325e2ff2f83",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dans le Pas-de-Calais inondé, la colère des sinistrés : « Ce n’est plus possible. Je ne vais pas attendre tous les hivers le moment où l’eau monte chez moi »",
-      "resume": "Plus de 200 communes du département ont été touchées par la montée des eaux de la rivière Canche. Alors que la décrue s’amorce, les habitants cherchent des responsables et redoutent la suite de l’hiver.",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/27/dans-le-pas-de-calais-inonde-le-ras-le-bol-des-sinistres-faut-imaginer-ce-que-c-est-l-eau-boueuse-qui-monte-chez-vous_6815928_3244.html",
-      "published_at": "2026-11-27T19:15:54+00:00"
-    },
-    {
       "id": "2e06d5eaa0f2c26a",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -81,15 +108,6 @@
       "resume": "Le Gouvernement a déposé le 25 novembre au Sénat un nouveau projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne. Au menu ? Droit pénal, NTG, sécurité maritime, eau, déchets, énergie ou encore pollution de",
       "url": "https://www.actu-environnement.com/ae/news/ddadue-environnement-transposition-directives-europeennes-48865.php4#xtor=RSS-6",
       "published_at": "2026-11-27T18:29:55+00:00"
-    },
-    {
-      "id": "8249be23e804a0c4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Pourquoi la rougeole, maladie humaine la plus contagieuse connue, flambe de nouveau dans de nombreux pays",
-      "resume": "A la suite d’un affaiblissement de la couverture vaccinale sous l’effet des discours et politiques antivax, la rougeole s’étend notamment en Amérique du Nord. Mais la France n’est pas non plus à l’abri.",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/27/pourquoi-la-rougeole-maladie-humaine-la-plus-contagieuse-connue-flambe-de-nouveau-dans-de-nombreux-pays_6815908_3244.html",
-      "published_at": "2026-11-27T17:00:05+00:00"
     },
     {
       "id": "90b7a55a5f4f4efb",
@@ -162,24 +180,6 @@
       "resume": "Unix 75 WG , Dividend, Ridonil Vino, Orondis Ultra : ces noms de pesticides ne vous disent peut-être rien. Ils sont interdits d'usage en France… et pourtant présents sur le territoire. Lundi 23 novembre, une trentaine de Faucheurs et fauche",
       "url": "https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves",
       "published_at": "2026-11-27T15:02:43+00:00"
-    },
-    {
-      "id": "0d06163a35e5b988",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Après le naufrage d’un pétrolier-chimiquier au large d’Ibiza, course contre la montre en Espagne pour éviter une marée noire",
-      "resume": "Le navire « Med Emre », battant pavillon maltais et qui transportait 7 000 tonnes de gazole, s’est retourné près des Baléares, dans la nuit de mercredi à jeudi. Une inspection de la coque et de la partie immergée du bateau devait être réali",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/27/apres-le-naufrage-d-un-petrolier-chimiquier-au-large-d-ibiza-course-contre-la-montre-en-espagne-pour-eviter-une-maree-noire_6815870_3244.html",
-      "published_at": "2026-11-27T14:04:59+00:00"
-    },
-    {
-      "id": "4dc9ab1521078edb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Est-ce utile de nourrir les oiseaux l’hiver ?",
-      "resume": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/27/est-ce-utile-de-nourrir-les-oiseaux-l-hiver_6815867_3244.html",
-      "published_at": "2026-11-27T14:00:03+00:00"
     },
     {
       "id": "c1ce30654816f876",
