@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-29T03:52:16.865173+00:00",
+  "generated_at": "2026-11-29T12:50:41.358577+00:00",
   "items": [
+    {
+      "id": "d2a1e7a8e86078f5",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Guadeloupe, des toxines identifiées dans l’algue rouge qui a empoisonné la pêche locale en 2026",
+      "resume": "La prolifération de cette algue avait éloigné les poissons et provoqué des malaises et des nausées chez des professionnels de la pêche.",
+      "url": "https://www.lemonde.fr/planete/article/2026/11/29/en-guadeloupe-des-toxines-identifiees-dans-l-algue-rouge-qui-a-empoisonne-la-peche-locale-en-2026_6816336_3244.html",
+      "published_at": "2026-11-29T11:45:07+00:00"
+    },
+    {
+      "id": "47eca32b42b81e01",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "ESG Today: Week in Review",
+      "resume": "This week in ESG news: COP31 ends without a final agreement over failure to address […]",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-285/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-285",
+      "published_at": "2026-11-29T08:57:27+00:00"
+    },
+    {
+      "id": "3d2792bdd723a456",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Marseille, laboratoire d'une fronde populaire contre le mal-logement",
+      "resume": "Dans « La Colère d'une ville », le sociologue Kevin Bhema Vacher retrace la lutte des Marseillais après les effondrements d'immeubles de 2018. Ou comment la colère a mué en force de transformation politique et populaire. Le 5 novembre 2018,",
+      "url": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement",
+      "published_at": "2026-11-29T07:00:00+00:00"
+    },
+    {
+      "id": "a9117b2f8b1fff5b",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« J'en ai vu un ! » : ces plongeurs amateurs pistent les discrets hippocampes",
+      "resume": "Des plongeurs amateurs scrutent les profondeurs du bassin d'Arcachon pour aider la recherche scientifique sur les hippocampes. Leur déclin semble suivre celui de leur habitat, menacé par le réchauffement climatique. Cap Ferret (Gironde), re",
+      "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes",
+      "published_at": "2026-11-29T07:00:00+00:00"
+    },
     {
       "id": "941533d19d064119",
       "source": "Le Monde Planète",
@@ -14,7 +50,7 @@
       "id": "48c87e123b1ef715",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée",
+      "titre": "Etats-Unis : un séisme de magnitude 5 secoue Los Angeles, aucune victime recensée",
       "resume": "Les pompiers de la métropole californienne ont confirmé que le tremblement de terre n’avait pas fait de dégâts significatifs, ajoutant que leur procédure d’urgence en cas de séisme était désormais terminée.",
       "url": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
       "published_at": "2026-11-28T21:43:46+00:00"
@@ -45,15 +81,6 @@
       "resume": "La propagation de la maladie dans le pays, alors que l’administration de Donald Trump continue de se singulariser par sa défiance envers la vaccination, constitue un cruel rappel des dangers auxquels exposent les discours stigmatisant les e",
       "url": "https://www.lemonde.fr/idees/article/2026/11/28/aux-etats-unis-une-epidemie-de-rougeole-dopee-par-l-ideologie_6816097_3232.html",
       "published_at": "2026-11-28T10:30:09+00:00"
-    },
-    {
-      "id": "6e33566b29ea66a9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le lac Trasimène, en Italie, chronique en images d’une disparition annoncée",
-      "resume": "En Ombrie, le lac Trasimène, vaste et peu profond, est menacé d’assèchement en raison des baisses de précipitation. En juillet-août 2026, le photographe italien Gabriele Cecconi a immortalisé le paysage de son enfance qui pourrait disparaît",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/11/28/le-lac-trasimene-en-italie-chronique-en-images-d-une-disparition-annoncee_6816094_4500055.html",
-      "published_at": "2026-11-28T10:00:08+00:00"
     },
     {
       "id": "bf776da90bfc3b3e",
@@ -108,15 +135,6 @@
       "resume": "Le Gouvernement a déposé le 25 novembre au Sénat un nouveau projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne. Au menu ? Droit pénal, NTG, sécurité maritime, eau, déchets, énergie ou encore pollution de",
       "url": "https://www.actu-environnement.com/ae/news/ddadue-environnement-transposition-directives-europeennes-48865.php4#xtor=RSS-6",
       "published_at": "2026-11-27T18:29:55+00:00"
-    },
-    {
-      "id": "90b7a55a5f4f4efb",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "De la moisissure pour dépolluer nos sols ? La piste prometteuse des champignons",
-      "resume": "Ils sont infiniment petits mais leur action pourrait être immense : les microchampignons peuvent dégrader des molécules polluantes, comme le pétrole ou le glyphosate. Des chercheurs y travaillent. Brest (Finistère), reportage Une plage, de ",
-      "url": "https://reporterre.net/De-la-moisissure-pour-depolluer-nos-sols-La-piste-prometteuse-des-champignons",
-      "published_at": "2026-11-27T16:56:22+00:00"
     },
     {
       "id": "dae6d2b7ca965daf",
@@ -180,15 +198,6 @@
       "resume": "Lancé il y a une dizaine d'années, le projet de géothermie profonde Marseille-Berre a bénéficié de plusieurs coups d'accélérateur ces derniers mois. En juin 2026, la campagne d'acquisitions de données géophysiques menée à l'initiative de l'",
       "url": "https://www.actu-environnement.com/ae/news/geothermar-recoit-permis-exclusif-de-recherches-de-gites-geothermiques-sur-marseille-berre-48862.php4#xtor=RSS-6",
       "published_at": "2026-11-27T15:10:15+00:00"
-    },
-    {
-      "id": "280643ef1b26654c",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Inspection citoyenne » chez Syngenta : 4 pesticides interdits retrouvés",
-      "resume": "Unix 75 WG , Dividend, Ridonil Vino, Orondis Ultra : ces noms de pesticides ne vous disent peut-être rien. Ils sont interdits d'usage en France… et pourtant présents sur le territoire. Lundi 23 novembre, une trentaine de Faucheurs et fauche",
-      "url": "https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves",
-      "published_at": "2026-11-27T15:02:43+00:00"
     },
     {
       "id": "c1ce30654816f876",
@@ -396,15 +405,6 @@
       "resume": "La remise en cause par Matignon de financements de projets de décarbonation et de programmes d’accompagnement fait grincer les associations d’élus locaux, qui organisent une manifestation jeudi en marge du Congrès des maires.",
       "url": "https://www.politico.eu/article/les-maires-montent-au-creneau-contre-la-disparition-doutils-de-transition-ecologique/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-11-24T17:40:20+00:00"
-    },
-    {
-      "id": "062796267eee863a",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Amalgamated Bank Appoints Morgan Stanley Head of Climate Transition Sean Wright as Chief Sustainability Officer",
-      "resume": "New York City-based social responsibility-focused Amalgamated Bank announced the appointment of Sean Wright as its […]",
-      "url": "https://www.esgtoday.com/amalgamated-bank-appoints-morgan-stanley-head-of-climate-transition-sean-wright-as-chief-sustainability-officer/?utm_source=rss&utm_medium=rss&utm_campaign=amalgamated-bank-appoints-morgan-stanley-head-of-climate-transition-sean-wright-as-chief-sustainability-officer",
-      "published_at": "2026-11-24T17:12:09+00:00"
     },
     {
       "id": "1b0080f5c6e6a603",
