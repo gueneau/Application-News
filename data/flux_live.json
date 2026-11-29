@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-11-29T12:50:41.358577+00:00",
+  "generated_at": "2026-11-29T21:04:20.991116+00:00",
   "items": [
+    {
+      "id": "31c74aa5646605ab",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
+      "resume": "Réunis dimanche à Vienne, l’Arabie saoudite et ses partenaires de l’alliance pétrolière ont échoué, dimanche, à trancher un débat épineux sur les capacités d’extraction de chacun des pays membres.",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+      "published_at": "2026-11-29T19:11:09+00:00"
+    },
+    {
+      "id": "b2ec48a9923d4654",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+      "resume": "A l’approche des négociations sur les prix des produits alimentaires dans la grande distribution, le secteur agricole craint une année 2027 très compliquée pour ses revenus. Les syndicats d’agriculteurs sont partagés sur les actions à mener",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
+      "published_at": "2026-11-29T13:00:04+00:00"
+    },
     {
       "id": "d2a1e7a8e86078f5",
       "source": "Le Monde Planète",
@@ -23,7 +41,7 @@
       "id": "3d2792bdd723a456",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Marseille, laboratoire d'une fronde populaire contre le mal-logement",
+      "titre": "Comment la colère contre le mal-logement s'est transformée en force politique à Marseille",
       "resume": "Dans « La Colère d'une ville », le sociologue Kevin Bhema Vacher retrace la lutte des Marseillais après les effondrements d'immeubles de 2018. Ou comment la colère a mué en force de transformation politique et populaire. Le 5 novembre 2018,",
       "url": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement",
       "published_at": "2026-11-29T07:00:00+00:00"
@@ -32,7 +50,7 @@
       "id": "a9117b2f8b1fff5b",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "« J'en ai vu un ! » : ces plongeurs amateurs pistent les discrets hippocampes",
+      "titre": "Ces plongeurs amateurs aident la science en recensant les hippocampes",
       "resume": "Des plongeurs amateurs scrutent les profondeurs du bassin d'Arcachon pour aider la recherche scientifique sur les hippocampes. Leur déclin semble suivre celui de leur habitat, menacé par le réchauffement climatique. Cap Ferret (Gironde), re",
       "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes",
       "published_at": "2026-11-29T07:00:00+00:00"
@@ -63,24 +81,6 @@
       "resume": "Buenos Aires, qui conteste le droit du Royaume-Uni d’autoriser l’exploitation du pétrole au large de l’archipel, avait demandé au tribunal d’ordonner à Londres de prendre « toutes les mesures nécessaires pour qu’aucun nouveau forage aux fin",
       "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
       "published_at": "2026-11-28T13:21:59+00:00"
-    },
-    {
-      "id": "94e0e79028390785",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dans le Pacifique Sud, un « super El Niño » menace de battre tous les records et provoque une sécheresse exceptionnelle",
-      "resume": "Les Fidji et les Tonga ont pris, les 18 et 19 novembre, des mesures d’urgence face aux pénuries d’eau. Dans le nord-ouest de la Nouvelle-Calédonie, des restrictions d’usage sont en vigueur depuis octobre. Le déficit pluviométrique devrait p",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/28/dans-le-pacifique-sud-un-super-el-nino-menace-de-battre-tous-les-records-et-provoque-une-secheresse-exceptionnelle_6816106_3244.html",
-      "published_at": "2026-11-28T13:00:09+00:00"
-    },
-    {
-      "id": "9c81b1e3da893dab",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Aux Etats-Unis, une épidémie de rougeole dopée par l’idéologie",
-      "resume": "La propagation de la maladie dans le pays, alors que l’administration de Donald Trump continue de se singulariser par sa défiance envers la vaccination, constitue un cruel rappel des dangers auxquels exposent les discours stigmatisant les e",
-      "url": "https://www.lemonde.fr/idees/article/2026/11/28/aux-etats-unis-une-epidemie-de-rougeole-dopee-par-l-ideologie_6816097_3232.html",
-      "published_at": "2026-11-28T10:30:09+00:00"
     },
     {
       "id": "bf776da90bfc3b3e",
@@ -128,15 +128,6 @@
       "published_at": "2026-11-28T05:00:00+00:00"
     },
     {
-      "id": "2e06d5eaa0f2c26a",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "De nombreuses dispositions sur l'environnement dans le nouveau projet de loi Ddadue",
-      "resume": "Le Gouvernement a déposé le 25 novembre au Sénat un nouveau projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne. Au menu ? Droit pénal, NTG, sécurité maritime, eau, déchets, énergie ou encore pollution de",
-      "url": "https://www.actu-environnement.com/ae/news/ddadue-environnement-transposition-directives-europeennes-48865.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T18:29:55+00:00"
-    },
-    {
       "id": "dae6d2b7ca965daf",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -153,51 +144,6 @@
       "resume": "Décarbonation de l'industrie : les trois quarts du chemin ont déjà été parcourus, mais le plus dur reste à faire Les Echos",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUC1HcG1heEtMR2h2XzZxelhUbDdTUUgwTEJCQV9CRU4zTnNtQW10S3gtQzhJSlQzVks1aE41U0ZUX0dITzJucHR0NUlyWkN2dHpJYXlRVGp0TXV4UElvSVd4eXZPQmdLZnVOT2NSeFI0SDZOTnRxQ0ZIMmZhNURsMUhZMTFGSnJUaTlyYUU3cmh1WnlVQmNva1NqTVBYbVM3YkxYLXVseDc0NUtIaVlsVUxDQ1FVTnJlWGdrZjBmbjZMbmx1Mlptbm56eGs0T29ZUm5kZzV1dU4tQlo2ZEVMdzNhS1E1bmc4dTRKMlE0ekdrYTVfWjFlUzV0N093Q0tmZGNRd3ktZ1JOaHlzVnc?oc=5",
       "published_at": "2026-11-27T15:52:13+00:00"
-    },
-    {
-      "id": "77a7efd1cb615033",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Les équipes d'Attal et de Glucksmann interpellées par consommateurs, patronat et énergéticiens",
-      "resume": "Au Salon des maires, consommateurs, patronat et énergéticiens ont interpellé les équipes énergie de Gabriel Attal et de Raphaël Glucksmann. Tous veulent sortir des fossiles, mais chèque énergie, stabilité des aides et place du gaz font déba",
-      "url": "https://www.actu-environnement.com/ae/news/transition-energetique-debat-presidentiel-cheque-energie-48858.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T15:50:37+00:00"
-    },
-    {
-      "id": "3a792109be67d45c",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Simplification des normes : ce que change le troisième méga-décret",
-      "resume": "Un troisième méga-décret vient de paraître pour alléger les normes applicables aux collectivités, notamment en matière des documents d'urbanisme ou des installations classées pour la protection de l'environnement (ICPE).",
-      "url": "https://www.actu-environnement.com/ae/news/mega-decret-simplification-normes-collectivites-urbanisme-icpe-especesprotegees-48863.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T15:50:36+00:00"
-    },
-    {
-      "id": "62f329f50092b8ff",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Restriction des PFAS : le comité d'analyse socio-économique rend son avis final",
-      "resume": "Après le comité d'évaluation des risques (Rac) de l'Agence européenne des produits chimiques (Echa) en mars, c'est au tour du comité d'analyse socio-économique (Seac) de rendre son avis final sur la proposition de restriction des PFAS. Cinq",
-      "url": "https://www.actu-environnement.com/ae/news/restriction-pas-comite-analyse-socio-economique-avis-final-reach-echa-48864.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T15:49:36+00:00"
-    },
-    {
-      "id": "3319af64e6947939",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Directive eaux résiduaires urbaines : l'Europe consulte sur les exemptions à la REP",
-      "resume": "Comment gérer les demandes d'exemptions à la responsabilité élargie du producteur (REP) mise en place par la Directive eaux résiduaires urbaines sur les micropolluants ? C'est pour mieux répondre à cette question que la Commission européenn",
-      "url": "https://www.actu-environnement.com/ae/news/directive-eaux-residuaires-urbaines-rep-europe-exemptions-produits-biodegradables-fin-cycle-vie-48860.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T15:11:42+00:00"
-    },
-    {
-      "id": "bcb5112a9f66b85f",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Marseille-Berre : le projet de géothermie profonde progresse",
-      "resume": "Lancé il y a une dizaine d'années, le projet de géothermie profonde Marseille-Berre a bénéficié de plusieurs coups d'accélérateur ces derniers mois. En juin 2026, la campagne d'acquisitions de données géophysiques menée à l'initiative de l'",
-      "url": "https://www.actu-environnement.com/ae/news/geothermar-recoit-permis-exclusif-de-recherches-de-gites-geothermiques-sur-marseille-berre-48862.php4#xtor=RSS-6",
-      "published_at": "2026-11-27T15:10:15+00:00"
     },
     {
       "id": "c1ce30654816f876",
