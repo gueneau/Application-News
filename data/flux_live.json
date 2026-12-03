@@ -1,32 +1,329 @@
 {
-  "generated_at": "2026-12-02T17:10:33.293538+00:00",
+  "generated_at": "2026-12-03T18:58:04.369669+00:00",
   "items": [
     {
-      "id": "8feb74d1e820e476",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Cancer du sein : le gouvernement appelé à reconnaître son origine professionnelle aujourd’hui « invisibilisée »",
-      "resume": "L’Assemblée vote jeudi 3 décembre sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle. Travail de nuit, rayonnements ionisants, produits chimiques : dans de nombreux métie",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
-      "published_at": "2026-12-02T17:00:08+00:00"
-    },
-    {
-      "id": "fa1b941495214aa4",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Victoire pour les victimes des essais nucléaires en Polynésie et en Algérie : les députés élargissent les indemnisations",
-      "resume": "Une victoire pour les victimes des essais nucléaires français. Mardi 1 er décembre, l'Assemblée nationale a définitivement adopté, à l'unanimité des suffrages exprimés, une proposition de loi visant à améliorer leur indemnisation. Les déput",
-      "url": "https://reporterre.net/Victoire-pour-les-victimes-des-essais-nucleaires-en-Polynesie-et-en-Algerie-les-deputes-elargissent-les-indemnisations",
-      "published_at": "2026-12-02T16:59:20+00:00"
-    },
-    {
-      "id": "ea9e17f6fd94db55",
+      "id": "fc796f93f1649b42",
       "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "Fonds vert, Fonds chaleur, CEE : les maires dénoncent les coupes budgétaires de l'État",
-      "resume": "Au Congrès des maires, les élus ont dénoncé les arbitrages du Gouvernement pour 2027 sur le Fonds vert, la suspension du Fonds chaleur et la suppression du programme Actee, qui entravent leurs efforts pour agir pour la transition écologique",
-      "url": "https://www.actu-environnement.com/ae/news/maires-transition-ecologique-fonds-vert-actee-fonds-chaleur-coupes-budgetaires-amf-congres-maires-48879.php4#xtor=RSS-6",
-      "published_at": "2026-12-02T16:53:45+00:00"
+      "titre": "Lire notre dossier d'actu \"Présidentielle 2027 : l'environnement en campagne\"",
+      "resume": "Électrification, nucléaire ou renouvelables, factures d'énergie, financement de l'eau, rénovation des logements, normes environnementales : à quelques mois de la présidentielle, fédérations, associations et experts interpellent les candidat",
+      "url": "https://www.actu-environnement.com/dossier-actu/dossier-actu-presidentielle-136#xtor=RSS-6",
+      "published_at": "2026-12-03T18:40:31+00:00"
+    },
+    {
+      "id": "a9726094e6a33230",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Politique de l'eau : Intercommunalité de France et la FP2E passent au crible les intentions de sept candidats",
+      "resume": "Place de l'eau dans les politiques, qualité et quantité de la ressource, financement des services d'eau et d'assainissement, Intercommunalité de France et la FP2E ont sondé les intentions de sept représentants de candidats à la présidentiel",
+      "url": "https://www.actu-environnement.com/ae/news/intercommunalite-france-fp2e-candidats-presidentielles-2027-propositions-qualite-quantite-financement-48888.php4#xtor=RSS-6",
+      "published_at": "2026-12-03T17:21:20+00:00"
+    },
+    {
+      "id": "eda99aa2bf8f87b1",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Appel de Saint-Martin : 34 acteurs unis contre les reculs du Gouvernement",
+      "resume": "Pour la première fois, 34 organisations – collectivités, filières, bailleurs, consommateurs et ONG – font front commun. Avec l'« Appel de Saint-Martin », elles exigent du Gouvernement qu'il cesse de détricoter la transition énergétique.",
+      "url": "https://www.actu-environnement.com/ae/news/appel-saint-martin-coalition-transition-energetique-48886.php4#xtor=RSS-6",
+      "published_at": "2026-12-03T17:13:44+00:00"
+    },
+    {
+      "id": "6c1514a83779cb0d",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
+      "resume": "Des images accablantes tournées dans un poste de contrôle dans la Manche, que Reporterre et Libération révèlent en exclusivité, témoignent de maltraitances envers des veaux non sevrés, en violation de la réglementation européenne. Un veau t",
+      "url": "https://reporterre.net/Frappes-affames-epuises-le-calvaire-de-petits-veaux-dans-un-poste-de-controle-francais",
+      "published_at": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "id": "486f09083307da59",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Allocation de quotas gratuits : le Tribunal de l'UE recadre la Commission européenne",
+      "resume": "Ce sont les autorités compétentes des États membres, et non la Commission européenne, qui ont compétence pour identifier les installations pour lesquelles un plan de neutralité climatique est nécessaire pour bénéficier de quotas d'émission ",
+      "url": "https://www.actu-environnement.com/ae/news/quotas-gratuits-ets-tribunal-ue-commission-48887.php4#xtor=RSS-6",
+      "published_at": "2026-12-03T16:55:35+00:00"
+    },
+    {
+      "id": "acb968f499b7f9b4",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "RGreen amorce son virage vers la demande d’électricité en France",
+      "resume": "« Ce qui est important en France, c’est d’investir massivement dans l’électrification des usages ». Ce sont les mots de Nicolas Rochon, président-fondateur de RGreen Invest lors d’une conférence de presse ce jeudi. Face au tarissement des a",
+      "url": "https://www.greenunivers.com/2026/12/rgreen-amorce-son-virage-vers-la-demande-delectricite-en-france-440542/",
+      "published_at": "2026-12-03T16:50:48+00:00"
+    },
+    {
+      "id": "b86615f891ad45a4",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Réchauffement climatique : 2026, l’année la plus chaude enregistrée en France, « préfigure l’avenir »",
+      "resume": "Sécheresse historique, humidité record, vagues de chaleur hors norme, incendies généralisés… Météo France et l’Office national des forêts ont dressé le bilan d’une année marquée par une multitude d’aléas extrêmes aux conséquences majeures d",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html",
+      "published_at": "2026-12-03T16:34:22+00:00"
+    },
+    {
+      "id": "ffb685f958623fd3",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "EcoVadis Launches New Framework to Calculate ROI of Sustainable Procurement",
+      "resume": "Sustainability ratings and solutions provider EcoVadis announced the release of the Value Framework, a new […]",
+      "url": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement",
+      "published_at": "2026-12-03T16:18:16+00:00"
+    },
+    {
+      "id": "fca6e8ac0865e3bc",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Face aux crises, l'Europe veut renforcer sa résilience énergétique",
+      "resume": "La Commission européenne a présenté un nouveau paquet législatif visant à renforcer sa sécurité énergétique avec une meilleure anticipation et des réponses appropriées. En parallèle, elle publie une stratégie pour la fusion nucléaire.",
+      "url": "https://www.actu-environnement.com/ae/news/resilience-energetique-commission-europeenne-fusion-nucleaire-48884.php4#xtor=RSS-6",
+      "published_at": "2026-12-03T16:14:11+00:00"
+    },
+    {
+      "id": "bc962e704aa9bb90",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Projet de loi sur le logement : députés et sénateurs ne trouvent pas d'accord",
+      "resume": "Après sept heures de débats, la commission mixte paritaire (CMP), qui réunissait sept sénateurs et sept députés, le 2 décembre 2026 en soirée, n'est pas parvenue à trouver un accord sur une version commune du projet de loi de relance et déc",
+      "url": "https://www.actu-environnement.com/ae/news/echec-cmp-projet-loi-logement-48885.php4#xtor=RSS-6",
+      "published_at": "2026-12-03T16:10:19+00:00"
+    },
+    {
+      "id": "2a8f2bdaa164a0ad",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Idex veut standardiser les petits réseaux de chaleur",
+      "resume": "Article complété le 03 décembre suite aux précisions d’Idex – Que le Fonds de soutien public à la chaleur décarbonée soit raboté un peu, beaucoup ou pas du tout n’empêche pas Idex, l’un des quatre acteurs privés de ce secteur, d’espérer con",
+      "url": "https://www.greenunivers.com/2026/12/idex-veut-standardiser-les-petits-reseaux-de-chaleur-440545/",
+      "published_at": "2026-12-03T16:09:47+00:00"
+    },
+    {
+      "id": "4c4a39fd2383e4e0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
+      "resume": "Avec 29 milliards d’euros de pertes en 2026, l’Hexagone devrait subir le plus lourd impact économique parmi les Vingt-Sept, principalement en raison de la sécheresse, selon une étude publiée, jeudi, par des chercheurs dans la revue « Commun",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/le-cout-economique-de-l-ete-2026-evalue-a-pres-de-112-milliards-d-euros-en-europe-la-france-est-le-pays-le-plus-touche_6817907_3244.html",
+      "published_at": "2026-12-03T16:00:19+00:00"
+    },
+    {
+      "id": "f2367acad72ad306",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
+      "resume": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
+      "published_at": "2026-12-03T16:00:07+00:00"
+    },
+    {
+      "id": "21f3581bb90557f9",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
+      "resume": "Les députés examinent une proposition de loi visant à limiter les coupes rases. Pour comprendre les conséquences de l'abattage de tous les arbres d'une parcelle, lisez les bonnes feuilles de notre bande dessinée « Aux arbres ! » Elles balaf",
+      "url": "https://reporterre.net/Pas-d-oiseaux-pas-d-insectes-pas-de-vie-les-coupes-rases-symboles-de-l-industrialisation",
+      "published_at": "2026-12-03T15:43:00+00:00"
+    },
+    {
+      "id": "4970c6abbf1117af",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "EU Facilitates €120 Million Carbon Removal Investments from Buyers Including Deloitte, Salesforce",
+      "resume": "The European Commission announced the first wave of signed and planned offtake agreements by corporate […]",
+      "url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/?utm_source=rss&utm_medium=rss&utm_campaign=eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
+      "published_at": "2026-12-03T15:15:07+00:00"
+    },
+    {
+      "id": "9cba8da6f3062704",
+      "source": "The Shift Project",
+      "categorie": "Climat",
+      "titre": "Réaction du Shift aux nouveaux scénarios RTE",
+      "resume": "",
+      "url": "https://theshiftproject.org/publications/reaction-du-shift-scenarios-rte-maj2026/",
+      "published_at": "2026-12-03T15:12:46+00:00"
+    },
+    {
+      "id": "060f8eedff0f9254",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
+      "resume": "Les centres de données vont siphonner des quantités astronomiques d'eau et d'électricité ces prochaines années, révèle une enquête du Monde, en collaboration avec l' ONG Data for Good, le laboratoire Hubblo et le consortium Investigate Euro",
+      "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais",
+      "published_at": "2026-12-03T14:59:22+00:00"
+    },
+    {
+      "id": "c019731117c7fcfe",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "SEC Says Investment Advisers Not Required to Vote Proxies if Clients Agree",
+      "resume": "The U.S. Securities and Exchange Commission announced the release of new guidance for investment advisers […]",
+      "url": "https://www.esgtoday.com/sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree/?utm_source=rss&utm_medium=rss&utm_campaign=sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree",
+      "published_at": "2026-12-03T14:07:50+00:00"
+    },
+    {
+      "id": "0774d994fd8de95c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "+2,05 °C : le monde a vécu son mois de novembre le plus chaud depuis l'ère préindustrielle",
+      "resume": "Les températures de novembre 2026 ont dépassé de plus de 2 °C les températures préindustrielles a indiqué le programme européen Copernicus le 2 décembre, relèvent l' AFP et Le Monde. C'est, avec une moyenne à +2,05 °C, le mois de novembre l",
+      "url": "https://reporterre.net/2-05-oC-le-monde-a-vecu-son-mois-de-novembre-le-plus-chaud-depuis-l-ere-preindustrielle",
+      "published_at": "2026-12-03T14:06:55+00:00"
+    },
+    {
+      "id": "ad92db8b7c7c64a1",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "1083 en redressement judiciaire : \"Nos difficultés ne sont pas liées au made in France\"",
+      "resume": "C'est un coup dur pour l'une des marques emblématiques du jean made in France. Fondée en 2013 par Thomas Huriez, 1083 vient d'être placée en redressement judiciaire. En cause : plusieurs mois de baisse des ventes, qui ont fragilisé la tréso",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/1083-en-redressement-judiciaire-nos-difficultes-ne-sont-pas-liees-au-made-in-france",
+      "published_at": "2026-12-03T13:53:39+00:00"
+    },
+    {
+      "id": "72bccd4296f35934",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Près de la moitié des mollusques d’eau douce sont menacés d’extinction dans le monde : « L’ampleur du recul en quinze ans a été un choc »",
+      "resume": "L’impact dévastateur des sécheresses et la pression des espèces invasives, mais aussi la pollution des milieux, fragilisent gravement moules, palourdes et escargots. Quarante-quatre pour cent de ces organismes filtrant l’eau des rivières so",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/pres-de-la-moitie-des-mollusques-d-eau-douce-sont-menaces-d-extinction-dans-le-monde-l-ampleur-du-recul-en-quinze-ans-a-ete-un-choc_6817879_3244.html",
+      "published_at": "2026-12-03T13:00:09+00:00"
+    },
+    {
+      "id": "efde9e9b33b0b2ba",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "CDP Reports 18% Increase in Companies Awarded Top Sustainability Reporting Scores in 2026",
+      "resume": "Environmental sustainability reporting platform CDP announced the release of its “A List” of top performers […]",
+      "url": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores",
+      "published_at": "2026-12-03T12:59:44+00:00"
+    },
+    {
+      "id": "a5c4349f9bf919b1",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "HSBC Launches $1 Billion Energy Transition Finance Facility for Mexican Companies",
+      "resume": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility, a new […]",
+      "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies",
+      "published_at": "2026-12-03T11:53:04+00:00"
+    },
+    {
+      "id": "1b0b7f806977c669",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "« Je ne vois pas pourquoi on devrait s’interdire des financements privés dans les réseaux » [Marc Ferracci]",
+      "resume": "Pour financer les 200 Mds€ de modernisation, extension et adaptation du réseau électrique français, les fonds privés pourraient ne pas être de trop. Enedis et RTE assurent pour le moment que le Turpe et l’emprunt public sont suffisants, mai",
+      "url": "https://www.greenunivers.com/2026/12/je-ne-vois-pas-pourquoi-on-devrait-sinterdire-des-financements-prives-dans-les-reseaux-marc-ferracci-440505/",
+      "published_at": "2026-12-03T11:49:47+00:00"
+    },
+    {
+      "id": "495e5b4bb2fddada",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "L'Assemblée vote pour inscrire le cancer du sein au registre des maladies professionnelles",
+      "resume": "Avec 61 214 nouveaux cas et 12 765 décès recensés en 2023, c'est le cancer le plus fréquent chez la femme mais aussi le plus mortel. Pourtant, le cancer du sein ne figure dans aucun tableau de maladie professionnelle. Cela devrait bientôt c",
+      "url": "https://reporterre.net/L-Assemblee-nationale-reconnait-a-l-unanimite-l-origine-professionnelle-du-cancer-du-sein",
+      "published_at": "2026-12-03T11:45:00+00:00"
+    },
+    {
+      "id": "6b9ab06b5d3e63e3",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les cleantech françaises lèvent plus de 90 M€ en novembre",
+      "resume": "Au mois de novembre 2026, les entreprises françaises de la transition écologique ont bouclé 11 tours de tables, arrivant à collecter 92,50 M€. Il reste cependant dans L’article Les cleantech françaises lèvent plus de 90 M€ en novembre est a",
+      "url": "https://www.greenunivers.com/2026/12/les-cleantech-francaises-levent-plus-de-90-me-en-novembre-440262/",
+      "published_at": "2026-12-03T11:34:01+00:00"
+    },
+    {
+      "id": "1cde74178b2cc46c",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Dans le solaire, Girasole Energies veut croître « quoi qu’il arrive »",
+      "resume": "Créé en 2022 Girasole Energies a vite prospéré dans le secteur alors porteur des toitures photovoltaïques. Au point de franchir en cette fin d’année le cap des 200 MW en service, dans 700 implantations et essentiellement par croissance orga",
+      "url": "https://www.greenunivers.com/2026/12/dans-le-solaire-girasole-energies-veut-croitre-quoi-quil-arrive-440284/",
+      "published_at": "2026-12-03T11:31:46+00:00"
+    },
+    {
+      "id": "98cd9f2f1ed4b399",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Data centers : la course aux infrastructures menace la transition de l'économie",
+      "resume": "Le boom des data centers n'en finit plus d'accélérer. Selon une cartographie dévoilée ce jeudi 3 décembre par Data for Good, Hubblo et le consortium de journalistes Investigate Europe, plus de 800 nouveaux centres de données sont annoncés e",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/data-center-frein-transition-electrification-economie-france-europe",
+      "published_at": "2026-12-03T11:01:46+00:00"
+    },
+    {
+      "id": "bbb77f025ce8e6f0",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "NatWest Launches Transition Loans to Fund Decarbonization Projects that Can’t Access Green Financing",
+      "resume": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan […]",
+      "url": "https://www.esgtoday.com/natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing/?utm_source=rss&utm_medium=rss&utm_campaign=natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing",
+      "published_at": "2026-12-03T10:49:56+00:00"
+    },
+    {
+      "id": "8f6afc04e8a626a2",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
+      "resume": "C'est un premier pas vers la légalisation de l'« examen interdit » que Marine Tondelier, cheffe de file des Écologistes, avait avoué avoir pratiqué à l'étranger après un parcours de procréation médicale assistée ( PMA ) infructueux de trois",
+      "url": "https://reporterre.net/Les-deputes-adoptent-un-test-sur-les-embryons-afin-d-eviter-les-arrets-de-grossesse",
+      "published_at": "2026-12-03T10:16:21+00:00"
+    },
+    {
+      "id": "8687c7a0e9431d2d",
+      "source": "I4CE",
+      "categorie": "Climat",
+      "titre": "Climat : maires de France, débrouillez-vous !",
+      "resume": "Pour financer la transition énergétique et l'adaptation au changement climatique, les participants au Congrès des maires devront avant tout compter sur eux-mêmes L’article Climat : maires de France, débrouillez-vous ! est apparu en premier ",
+      "url": "https://www.i4ce.org/climat-maires-france-debrouillez-vous/",
+      "published_at": "2026-12-03T09:53:45+00:00"
+    },
+    {
+      "id": "2489fad8732b1812",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’année 2026 sera la plus chaude jamais enregistrée en France, selon le bilan annuel de Météo-France",
+      "resume": "Les incendies ont aussi détruit plus de 100 000 hectares en France en 2026, un record depuis 50 ans, selon un bilan provisoire de l’office national des forêts.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france-selon-le-gouvernement_6817854_3244.html",
+      "published_at": "2026-12-03T09:45:04+00:00"
+    },
+    {
+      "id": "0f78ef2de407125a",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Comment investir sur les métaux de la transition énergétique - Les Echos",
+      "resume": "Comment investir sur les métaux de la transition énergétique Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUVN5czBNdEttWno1RWxvblU5YTVYUTBLUElsQURmdmVqWHdUUGk0YjlpWnlQMjNzblJ3Z2lZZ1EyekY1SXIyeFF2bTBiUUVidUVYRXpGUVYxOW9EbDc2d2JxakpTLTBoMUxHOFJPOUkzT1Z4N3IxVzhvdUtQSk5DWERqaGZESGx6bVdRSUlLZzVzcGszS1o1VXBpNUFFMjRRVHNPY3IzUEl4MU9RUnJSQXM1N1hyeER5dFc4akdNSmV5T1ZnV0FYdFZVWG5hZERr?oc=5",
+      "published_at": "2026-12-03T09:08:32+00:00"
+    },
+    {
+      "id": "de59177d0fca23ae",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Les énergies renouvelables vont revenir sur le devant de la scène » : Arkolia décroche un financement de 150 millions d'euros et se diversifie - Les Echos",
+      "resume": "« Les énergies renouvelables vont revenir sur le devant de la scène » : Arkolia décroche un financement de 150 millions d'euros et se diversifie Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSWVqS0picWo3U1p2NkI2UHkwSGtZOTJhdTBCenVrNl8ycEZ4b2llMGh4UmZobk94dGZMMnV0S2pNODU3bGQtZTBoanBhcWxaSjJxT2FrNktCMllnOVpmdTF4anlBX2dNMENDdUtkeWJCUVhJb2RvZTBvMXVoLUQtdzZMemJQeW1YUU9ybGhDY245YmRjc21lZExBZVBoQ1JXSXZvVjA5Q01iZ0RsM25Rb0ZIbFRtRTVJWThFMGd3Z0g5Rjg1SWpTMGZIWl9nbU5kbGdNWEM3aTk4OEVxZ1BFelFoUURKeDFNbmxiWl9tbG1xS3otNlRmQm0zRlFDSnJtZnIwVWVCV1JfbnVnRXBYYjdHd2FoRU84OUVZ?oc=5",
+      "published_at": "2026-12-03T08:16:54+00:00"
+    },
+    {
+      "id": "4623e0156f10237e",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En novembre, le « super El Niño » a poussé la température mondiale au-delà de 2 °C de réchauffement par rapport à l’ère préindustrielle",
+      "resume": "L’Organisation météorologique mondiale a confirmé, jeudi 3 décembre, que cet événement, qui approche de son pic, est le plus intense jamais observé et qu’il se prolongera jusqu’au printemps 2027.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/en-novembre-le-super-el-nino-a-pousse-la-temperature-mondiale-au-dela-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle_6817833_3244.html",
+      "published_at": "2026-12-03T07:00:04+00:00"
+    },
+    {
+      "id": "bd4aafa55926e266",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Chaleur, sécheresse, inondations…: le vrai coût de l’été 2026",
+      "resume": "Combien ont coûté les catastrophes climatiques qui ont marqué la plupart des pays européens au cours de l’été 2026 ? La réponse est souvent fournie par les assureurs et les réassureurs, des entreprises au premier rang du risque climatique p",
+      "url": "https://www.novethic.fr/environnement/climat/chaleur-secheresse-inondations-le-vrai-cout-de-lete-2026",
+      "published_at": "2026-12-03T05:45:00+00:00"
     },
     {
       "id": "e561e9041a44ee0f",
@@ -38,105 +335,6 @@
       "published_at": "2026-12-02T16:51:44+00:00"
     },
     {
-      "id": "56b18317c57ac0e6",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Feu vert pour le nucléaire : Macron avait pris sa décision avant même que les scénarios de RTE sortent",
-      "resume": "Le gestionnaire du réseau de transport d'électricité, RTE , a rendu une nouvelle version de ses scénarios de besoins en électricité à l'horizon 2050. M. Macron ne l'a pas attendue pour verrouiller le futur énergétique de la France : feu ver",
-      "url": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
-      "published_at": "2026-12-02T16:51:25+00:00"
-    },
-    {
-      "id": "06cc3ea070e09573",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "TTR Energy fonce sur le repowering éolien avec deux partenaires financiers",
-      "resume": "Le développeur et exploitant franco-belge TTR Energy, l’investisseur Arjun Infrastructure Partners, financeur d’Amarenco, et la Banque des Territoires créent une nouvelle L’article TTR Energy fonce sur le repowering éolien avec deux partena",
-      "url": "https://www.greenunivers.com/2026/12/ttr-energy-fonce-sur-le-repowering-eolien-avec-deux-partenaires-financiers-440482/",
-      "published_at": "2026-12-02T16:48:27+00:00"
-    },
-    {
-      "id": "9238366e23bca4b8",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "JO d’hiver 2030 : une piste de ski des Hautes-Alpes retirée de la carte pour des raisons environnementales",
-      "resume": "La suppression de la Salle-les-Alpes de la carte des JO Alpes 2030 sera annoncée vendredi par la commission environnement du Comité d’organisation des Jeux olympiques et paralympiques.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/02/jo-d-hiver-2030-une-piste-de-ski-des-hautes-alpes-retiree-de-la-carte-pour-des-raisons-environnementales_6817581_3244.html",
-      "published_at": "2026-12-02T16:35:58+00:00"
-    },
-    {
-      "id": "10e3c19f478955f8",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Active Surfaces Raises $8 Million to Build Flexible, Ultralight Solar Modules",
-      "resume": "Solar technology developer Active Surfaces announced that it has raised $8 million in funding, with […]",
-      "url": "https://www.esgtoday.com/active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules/?utm_source=rss&utm_medium=rss&utm_campaign=active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules",
-      "published_at": "2026-12-02T16:26:31+00:00"
-    },
-    {
-      "id": "6107087a5ab9c40f",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Crowdfunding : Enerfip lance une assurance pour protéger les investisseurs contre les défauts de remboursement - Les Echos",
-      "resume": "Crowdfunding : Enerfip lance une assurance pour protéger les investisseurs contre les défauts de remboursement Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSmFuSV9fQ2UwNXloaEd4ZGkzbThnWHRDNVJBQUNqc1Q5NzBrejR0RHNhWjQwTkt5Wkc0V2otY1d6Zm11cE43ZF9aeEQ0ZjlodlF5LVhMWm5ieHVGamRwa2tnZGdheE9VLURLWER6dzVLalBiczRfaW9PcnJzazdOcXFzZWFmc3cydXMtclBmWHpqM2RXS3plS2hyZ29EaDlOdk45clZDVm8zZldCVFBKUEtpRXYyRHJVM01sSHFMQlRpQUFsVkVMcHk4TUNkSlAwSU9OYV9TcEc3VzcxdjMxZHBzYmtQWG9VT0Z6TTVURlZhZklqX1ZvSm1NMDFxbWJmRkVaRmxEVFIzRHQ3Rm93?oc=5",
-      "published_at": "2026-12-02T16:20:32+00:00"
-    },
-    {
-      "id": "f10a21eb30a0959f",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "EIB Launches Free Physical Climate Risk Assessment Solution for Investors",
-      "resume": "The European Investment Bank (EIB) Group announced the launch of ClimateSET, a new tool aimed […]",
-      "url": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/?utm_source=rss&utm_medium=rss&utm_campaign=eib-launches-free-physical-climate-risk-assessment-solution-for-investors",
-      "published_at": "2026-12-02T15:36:16+00:00"
-    },
-    {
-      "id": "d394df2688974609",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Les aliments ultratransformés sont incompatibles avec la transition écologique », conclut une mission parlementaire",
-      "resume": "A l’issue de travaux sur les impacts environnementaux de ces produits industriels, les députés Antoine Vermorel (Les Républicains) et Loïc Prud’homme (apparenté La France insoumise) demandent l’interdiction de la publicité pour ces aliments",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/02/les-aliments-ultratransformes-sont-incompatibles-avec-la-transition-ecologique-conclut-une-mission-parlementaire_6817569_3244.html",
-      "published_at": "2026-12-02T15:34:58+00:00"
-    },
-    {
-      "id": "3f4008ecd900b5f7",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
-      "resume": "« Nous comptons sur vous. » Dans une lettre ouverte adressée le 1 er décembre aux journalistes, responsables de rédaction et éditeurs, plus de 1 300 scientifiques demandent aux médias français de mettre les enjeux environnementaux au cœur d",
-      "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
-      "published_at": "2026-12-02T15:22:03+00:00"
-    },
-    {
-      "id": "a54f6996658554ba",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Batteries : combien rapporte 1 MW sur le spot en novembre [Observatoire]",
-      "resume": "Les variations de prix de marché ont baissé en amplitude en novembre, ce qui se ressent dans les revenus accessibles sur le spot. La L’article Batteries : combien rapporte 1 MW sur le spot en novembre [Observatoire] est apparu en premier su",
-      "url": "https://www.greenunivers.com/2026/12/batteries-combien-rapporte-1-mw-sur-le-spot-en-novembre-observatoire-440433/",
-      "published_at": "2026-12-02T15:20:13+00:00"
-    },
-    {
-      "id": "de867c8759e33b8b",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "TotalEnergies reprend Enerparc, veut rassurer sur les effectifs",
-      "resume": "TotalEnergies a été préféré à plusieurs fonds d’investissement pour acquérir le groupe allemand Enerparc, insolvable pour avoir accumulé de lourdes dettes. Lesquelles vont être reprises par la multinationale française de l’énergie qui devra",
-      "url": "https://www.greenunivers.com/2026/12/totalenergies-reprend-enerparc-veut-rassurer-sur-les-effectifs-440440/",
-      "published_at": "2026-12-02T15:19:40+00:00"
-    },
-    {
-      "id": "807dbedaa807b339",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le seuil de 2 °C de réchauffement par rapport à l’ère préindustrielle a été dépassé pour la première fois en novembre 2026",
-      "resume": "Selon les données du programme européen Copernicus, les températures, attisées par un épisode très intense d’El Niño, étaient aussi élevées que celles d’un mois d’octobre des années 2000.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/02/climat-le-seuil-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle-depasse-en-novembre-une-premiere_6817568_3244.html",
-      "published_at": "2026-12-02T15:13:35+00:00"
-    },
-    {
       "id": "b7334d6ad93227c3",
       "source": "Novethic",
       "categorie": "Presse",
@@ -144,51 +342,6 @@
       "resume": "Où en sont les entreprises en matière de transparence environnementale ? C'est la question que pose, comme chaque année, le rapport dévoilant la \"Liste A\" du CDP. Publiée le 2 décembre, cette analyse montre qu'à l'échelle mondiale, peu d'en",
       "url": "https://www.novethic.fr/environnement/cdp-transparence-environnementale-listea-2026",
       "published_at": "2026-12-02T15:05:06+00:00"
-    },
-    {
-      "id": "f08b3f5fa8adb9a1",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "La France devra consommer 80 % d'électricité en plus pour être « verte » en 2050, un défi immense - Les Echos",
-      "resume": "La France devra consommer 80 % d'électricité en plus pour être « verte » en 2050, un défi immense Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmdxZHhoRW9TMTE4S1dlNG1ialRvc3N1dGdOdjhrY0RJYnlCSm0wbkRzclg5M3R1M1J3azFvcmhJNFRnRm5mbEd6VEtEdG1udkFZS1gxLWhZbThLQW5VYnd6NDlCbll3eTJqejN4WDk5anRjcFZRTmRJWFMwTUVIY3dOc012MmRyR2JueHp0UW4tMjFidk5wX0tSRkZiWWZtSmpLOEtGZ1NsMklEc2gzVmhrM2F3TlZwNWt0VHFmcVNhQ3JETzRpcmtfaUxndmVsRGVieHRWbkZ5dzVURGtnaU5mZENKakRnT0NKNkpkWUxGcGxP?oc=5",
-      "published_at": "2026-12-02T15:00:18+00:00"
-    },
-    {
-      "id": "851d49b35109cb8a",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
-      "resume": "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ». Les Etats membres de l’Union européenne auraient notamment la liberté de gérer l",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
-      "published_at": "2026-12-02T14:30:10+00:00"
-    },
-    {
-      "id": "4c464164bb5bf830",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Ces habitants sont formés à reconnaître les puanteurs industrielles près de chez eux",
-      "resume": "Douze riverains du port de Brest ont été formés à reconnaître les émanations des industriels. Objectif de cette brigade de nez : répertorier ces odeurs, pour aider à leur réduction, et alerter sur d'éventuelles pollutions. Brest (Finistere)",
-      "url": "https://reporterre.net/Ces-habitants-sont-formes-a-reconnaitre-les-puanteurs-industrielles-pres-de-chez-eux",
-      "published_at": "2026-12-02T14:30:00+00:00"
-    },
-    {
-      "id": "967cb5610d1989c3",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "TotalEnergies Acquires 7 GW Solar Portfolio from Enerparc",
-      "resume": "TotalEnergies announced that it has signed an agreement to acquire the assets of Enerparc, Germany’s […]",
-      "url": "https://www.esgtoday.com/totalenergies-acquires-7-gw-solar-portfolio-from-enerparc/?utm_source=rss&utm_medium=rss&utm_campaign=totalenergies-acquires-7-gw-solar-portfolio-from-enerparc",
-      "published_at": "2026-12-02T14:08:36+00:00"
-    },
-    {
-      "id": "c357bf89030a4b58",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
-      "resume": "Mais « il faudra que le Conseil constitutionnel accepte aussi que c’est la volonté du peuple qui doit être respectée, et pas son avis personnel [concernant] les modifications constitutionnelles que nous entendons soumettre par référendum au",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
-      "published_at": "2026-12-02T14:08:01+00:00"
     },
     {
       "id": "1051fa394f86c209",
@@ -200,24 +353,6 @@
       "published_at": "2026-12-02T14:03:19+00:00"
     },
     {
-      "id": "3cd3b683774a0057",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "EFRAG Reconsiders Lighter CSRD Sustainability Reporting Rules for Non-EU Companies",
-      "resume": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability […]",
-      "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
-      "published_at": "2026-12-02T13:58:14+00:00"
-    },
-    {
-      "id": "c0dbdcb8f838fcb4",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Importation illégale de bois : condamnations pénales malgré un système de diligence raisonnée",
-      "resume": "La Cour de cassation vient de confirmer la condamnation de deux entreprises françaises pour mise sur le marché de bois non conforme au système de diligence raisonnée. La mise en place d'un tel système ne garantit pas à lui seul la traçabili",
-      "url": "https://www.actu-environnement.com/ae/news/bois-illegal-condamnations-penales-diligence-raisonnee-48878.php4#xtor=RSS-6",
-      "published_at": "2026-12-02T13:36:44+00:00"
-    },
-    {
       "id": "2182ca64ef1e0f54",
       "source": "France Stratégie",
       "categorie": "Climat",
@@ -225,15 +360,6 @@
       "resume": "Stagiaire « Analyse des effets des politiques publiques sur les évolutions d’émissions de gaz à effet de serre » pour le Haut conseil pour le climat Le Haut conseil pour le climat recrute un(e) stagiaire « Analyse des effets des politiques ",
       "url": "https://www.strategie-plan.gouv.fr/offres-demploi/stagiaire-analyse-des-effets-des-politiques-publiques-sur-les-evolutions-demissions",
       "published_at": "2026-12-02T11:53:10+00:00"
-    },
-    {
-      "id": "c15f647eb882cf79",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Nouvelle autorisation du boscalid : l'ONG Pollinis saisit la médiatrice européenne",
-      "resume": "L'organisation non gouvernementale (ONG) Pollinis annonce avoir saisi la médiatrice européenne concernant le fongicide, de la famille des substances inhibitrices de la succinate déshydrogénase (SDHI), le boscalid. En février dernier, la Com",
-      "url": "https://www.actu-environnement.com/ae/news/boscalid-fongicide-pollinis-mediatrice-europeenne-48877.php4#xtor=RSS-6",
-      "published_at": "2026-12-02T11:43:28+00:00"
     },
     {
       "id": "aeefc710c5cf9542",
@@ -252,15 +378,6 @@
       "resume": "\"Stop coddling the super-rich\" . \"Arrêtez de dorloter les super-riches.\" Le titre avait de quoi surprendre, venant de l'un des hommes les plus fortunés de la planète. Le 14 août 2011, Warren Buffett publiait dans le New York Times une tribu",
       "url": "https://www.novethic.fr/finance-durable/reglementation/arretez-de-dorloter-les-super-riches-warren-buffet-le-milliardaire-qui-reclamait-plus-de-taxes",
       "published_at": "2026-12-02T11:16:23+00:00"
-    },
-    {
-      "id": "c12fb4d17e1a001a",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Captura Raises $20 Million to Remove CO2 from Ocean Water",
-      "resume": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in […]",
-      "url": "https://www.esgtoday.com/captura-raises-20-million-to-remove-co2-from-ocean-water/?utm_source=rss&utm_medium=rss&utm_campaign=captura-raises-20-million-to-remove-co2-from-ocean-water",
-      "published_at": "2026-12-02T11:12:53+00:00"
     },
     {
       "id": "0b58485afb59d1d0",
@@ -299,67 +416,13 @@
       "published_at": "2026-12-02T10:32:07+00:00"
     },
     {
-      "id": "0ad1427a987b3a81",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les scénarios de RTE sont autant d’enjeux de société",
-      "resume": "Etes-vous plutôt M0, M2, N1, N3 ou N4 ? Les nouveaux scénarios de production électrique et les stratégies socio-économiques présentés aujourd’hui par RTE se transformeront peut-être en jeu de société pour Noël. Il est certain en revanche qu",
-      "url": "https://www.greenunivers.com/2026/12/les-scenarios-de-rte-sont-autant-denjeux-de-societe-440397/",
-      "published_at": "2026-12-02T10:00:00+00:00"
-    },
-    {
-      "id": "3088e9f67d9bb30e",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Ambienta Raises Over €2.5 Billion for European “Environmental Champions” Private Equity Fund",
-      "resume": "Sustainability-focused European asset manager Ambienta announced that it has raised €2.5 billion (USD$2.7 billion) in […]",
-      "url": "https://www.esgtoday.com/ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund",
-      "published_at": "2026-12-02T09:46:48+00:00"
-    },
-    {
-      "id": "7d37fbb63da8962e",
-      "source": "Reporterre",
+      "id": "d24f7ad12a846ed3",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
-      "resume": "Huit réacteurs nucléaires supplémentaires. Emmanuel Macron a annoncé, le 1 er décembre, qu'il présenterait « dans quelques jours » un nouveau programme de construction, en plus des six EPR2 déjà prévus. « Je vais annoncer huit nouveaux [ EP",
-      "url": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
-      "published_at": "2026-12-02T09:22:12+00:00"
-    },
-    {
-      "id": "b5570f03fe73ce6b",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "L'alimentation ultratransformée est aussi mauvaise pour l'environnement",
-      "resume": "Des pesticides et du plastique : le modèle de production en masse des aliments ultratransformés nuit à la santé mais aussi à l'environnement. Face à un lobby puissant, qui nous rend addict à ces produits, deux députés proposent de légiférer",
-      "url": "https://reporterre.net/L-alimentation-ultratransformee-est-aussi-mauvaise-pour-l-environnement",
-      "published_at": "2026-12-02T08:51:54+00:00"
-    },
-    {
-      "id": "55660e5507bc748f",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Les aliments ultra-transformés, incompatibles avec l'écologie, selon une mission parlementaire",
-      "resume": "Si leurs effets sur la santé sont bien documentés, les effets environnementaux des AUT le sont beaucoup moins. Deux députés dressent 16 recommandations pour mieux encadrer ces produits et réduire leur consommation.",
-      "url": "https://www.actu-environnement.com/ae/news/aliments-ultra-transformes-impact-environnemental-mission-parlementaire-48874.php4#xtor=RSS-6",
-      "published_at": "2026-12-02T08:30:00+00:00"
-    },
-    {
-      "id": "0370dff1ed6a8533",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "La foncière Inéa entre au capital de SerenySun",
-      "resume": "Une nouvelle étape est franchie dans l’alliance entre Inéa et SerenySun. La foncière avait déjà lancé en 2023 des expérimentations avec le spécialiste de l’autoconsommation collective, puis créé des coentreprises. Elle entre maintenant L’ar",
-      "url": "https://www.greenunivers.com/2026/12/la-fonciere-inea-entre-au-capital-de-serenysun-440359/",
-      "published_at": "2026-12-02T07:15:00+00:00"
-    },
-    {
-      "id": "dfa62ff8c50a93a7",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Devoir de vigilance : la transformation des entreprises françaises pas encore à l'ordre du jour",
-      "resume": "Le devoir de vigilance des entreprises s'ancre dans les pratiques. Depuis l'adoption de la loi en mars 2017, la multiplication des contentieux concernant le devoir de vigilance des entreprises (avec les procédures judiciaires emblématiques ",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/etude-plans-vigilance-entreprises-cac40-utopies",
-      "published_at": "2026-12-02T05:45:00+00:00"
+      "titre": "Budget 2027 : le gouvernement veut donner un nouveau souffle à l'éolien en mer, mais laisse le solaire dans le brouillard - Les Echos",
+      "resume": "Budget 2027 : le gouvernement veut donner un nouveau souffle à l'éolien en mer, mais laisse le solaire dans le brouillard Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQlJqZkJVYmF4c0d5QkotaEotZ3hlTlBucWw0MTJRYjJ1dFA0R3pxQmhmbUxsUGpiWGZYX3dLNExtaTY3d2xYTUJTbUZsMjZmNk5LLUpYcXlfdk9pcEpQSE1iZ0l1STNoZXBGekF0dkJUOGVsRkJnZlByNkFNYlh1R0J4ZTBFd3dUY2FiOXJRYXBxVUItNW5PLURoVmhmQkxuUU85Y3Y1QWVGTVVtRTVBaVF4dWZTaTdvMGdqYzFZXzRXUV9QYUh4U0NxWGx2Q1UyeWxSLXpLeTJUVWtWZUQySWhNSWFGTmlRS2pobWI0bEJvUVVWTkNWcm0wVDBIQWhJWFRsVjZsZS10eFdvWlQ1LVhXLXIzVk5OX2c?oc=5",
+      "published_at": "2026-12-02T05:10:08+00:00"
     },
     {
       "id": "129a839712004862",
@@ -389,24 +452,6 @@
       "published_at": "2026-12-01T17:48:52+00:00"
     },
     {
-      "id": "f285a7ef5d58f808",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Un ministère de la Transition écologique réorganisé pour le 1er janvier 2027",
-      "resume": "Le Premier ministre a publié ce mardi le décret et les arrêtés qui réorganisent l'administration centrale de l'Écologie. La réforme, décriée par certains comme mettant fin au grand ministère issu du Grenelle, entrera en vigueur le 1er janvi",
-      "url": "https://www.actu-environnement.com/ae/news/reforme-ministere-transition-ecologique-2027-48876.php4#xtor=RSS-6",
-      "published_at": "2026-12-01T16:50:52+00:00"
-    },
-    {
-      "id": "6572f018a25e4107",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Fuites de tritium : la nappe phréatique interne à la centrale du Tricastin contaminée",
-      "resume": "Comment expliquer la valeur en tritium dans la nappe phréatique interne à la centrale du Tricastin ? C'est la question à laquelle doivent répondre les équipes EDF du centre nucléaire. Une première alerte a en effet été donnée en septembre d",
-      "url": "https://www.actu-environnement.com/ae/news/fuites-tritium-nappe-phreatique-interne-centrale-tricastin-contaminee-48875.php4#xtor=RSS-6",
-      "published_at": "2026-12-01T16:26:51+00:00"
-    },
-    {
       "id": "7ebb4fe60d890cb2",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -416,15 +461,6 @@
       "published_at": "2026-12-01T15:05:11+00:00"
     },
     {
-      "id": "f2e6852d62162de0",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Avions, paquebots… Bpifrance Assurance Export assignée en justice pour son soutien aux projets très émetteurs",
-      "resume": "Notre affaire à tous et Opportunity green accusent Bpifrance Assurance Export de soutenir des projets climaticides. Les deux ONG ont saisi le tribunal administratif contre l’agence française de crédit à l’export pour non-respect des engagem",
-      "url": "https://www.novethic.fr/finance-durable/finance-verte/avions-paquebots-bpifrance-assurance-export-assignee-en-justice-pour-son-soutien-aux-projets-tres-emetteurs",
-      "published_at": "2026-12-01T12:45:00+00:00"
-    },
-    {
       "id": "9fdb2522f06200a7",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -432,24 +468,6 @@
       "resume": "Lave-linge, boulons et radiateurs : l'Europe acte une avancée majeure en élargissant la taxe carbone à des centaines de produits finis Les Echos",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU0FMdjhQZ0ROa3NUMmhQNkZtdFBaMGc0LUlQTmJvNm9ZXzVCNzZwZFFDZ3NCYnM5aDZtQzVwem1meXdkd2pMMmgzRU81Q3pJaHZ6bHFxSjZxOGx5SGFHRFVIV1ZsRG0tZVd4YlJPT1pTOW43eUhmc24tblFQVGNTNktobldTY3ltY3FDZ29DUkt1cXJtZUsxN2c5LU1ZSlBXSlJXREhBbVp3a2RGdkMyMnU2UmFJYkJkUTFBdjdWdnhqTHFPNlZnRzM2V0piTFpSM25jcXAwYW9mdzVCLUV2R2pyVllkVzB2QkNBUnhUbkFEcUxVMndsREFuZ0tqa2JtLTdpenp3?oc=5",
       "published_at": "2026-12-01T12:09:13+00:00"
-    },
-    {
-      "id": "2bd919dcafb838fb",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Veolia rachète le spécialiste chinois des membranes N-Tech pour 200 millions d'euros - Les Echos",
-      "resume": "Veolia rachète le spécialiste chinois des membranes N-Tech pour 200 millions d'euros Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzNNS0FUVUlpVlh2U3RVdXF1QjJDZnpXeGQ3enI0aExhX3pTZmFmLWhwOGhSRjVTUTRVdTU2aHMzYkZ4UG8tS1R2MnZrOXQ0QXV0SHJpeFVKckI4RjZXQXF4dVFDcXAxd1VkRWhjOTBGSG9GSHF1RS1QM1BZSjYyMEdVNVlnbnE4S3pKZG9XZ0hzVDhYUXZDSGxIY1BNVkhiTnhjMlFaejJ6VnlSSlhiM003WjZ0LWRCT3pONG92RG4xWGpFZmd1NlV2Rk5oZjVfRk9hZ2hHM0xvOGNlbEpCLXJWM0UtWHBuQ2hnMA?oc=5",
-      "published_at": "2026-12-01T09:39:00+00:00"
-    },
-    {
-      "id": "a37368be96b8b631",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Dix ans après son lancement, le label ISR à la croisée des chemins",
-      "resume": "Créé en 2016 pour rendre l'investissement responsable plus lisible auprès des épargnants, le label ISR (Investissement socialement responsable) fêtait ses dix ans ce 27 novembre à Paris. À cette occasion, le comité du label avait souhaité r",
-      "url": "https://www.novethic.fr/finance-durable/finance-verte/dix-ans-label-isr-defis-challenges",
-      "published_at": "2026-12-01T09:08:29+00:00"
     },
     {
       "id": "913113027ac511ea",
@@ -675,24 +693,6 @@
       "resume": "La COP31 s’ouvre la semaine prochaine, avec une attention renouvelée sur la concrétisation des engagements climatiques en investissements. L’article COP31 – Comment traduire les engagements climatiques en investissements ? est apparu en pre",
       "url": "https://www.i4ce.org/cop31-comment-traduire-les-engagements-climatiques-en-investissements/",
       "published_at": "2026-11-06T09:45:40+00:00"
-    },
-    {
-      "id": "f87048a618731e47",
-      "source": "The Shift Project",
-      "categorie": "Climat",
-      "titre": "Résultats de la Grande Consultation Santé",
-      "resume": "",
-      "url": "https://theshiftproject.org/publications/resultats-de-la-grande-consultation-sante/",
-      "published_at": "2026-11-03T09:33:58+00:00"
-    },
-    {
-      "id": "e50725920c0598ef",
-      "source": "I4CE",
-      "categorie": "Climat",
-      "titre": "Adaptation au changement climatique : dans le silence de Matignon",
-      "resume": "Après l'été caniculaire de 2026, le Premier ministre a commandé à un Plan d'accélération de l'adaptation de la France au changement climatique, remis fin septembre. Et depuis ? Silence radio. L’article Adaptation au changement climatique : ",
-      "url": "https://www.i4ce.org/adaptation-changement-climatique-silence-matignon/",
-      "published_at": "2026-10-29T16:52:20+00:00"
     },
     {
       "id": "52ca2e26d42df576",
