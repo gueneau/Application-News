@@ -1,6 +1,159 @@
 {
-  "generated_at": "2026-12-04T09:52:47.180142+00:00",
+  "generated_at": "2026-12-04T18:35:50.981921+00:00",
   "items": [
+    {
+      "id": "f70e561ad2cc1f4c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Du gaz pour faire tourner l'IA : « L'industrie des data centers relance l'industrie des fossiles »",
+      "resume": "Dans le Pas-de-Calais, un data center compte brûler autant de gaz qu'une ville comme Lille. Selon l'enquête de Reporterre, la quasi-totalité des projets similaires sollicitent aujourd'hui cette énergie fossile pour accélérer leur implantati",
+      "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des",
+      "published_at": "2026-12-04T18:24:48+00:00"
+    },
+    {
+      "id": "ca12c4f0d0be8e40",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Maisons fissurées : les députés votent en faveur d'une meilleure indemnisation",
+      "resume": "Dans le cadre de la niche parlementaire du groupe écologiste et social, l'Assemblée nationale a adopté, le 3 décembre 2026, en deuxième lecture, la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers fissurés, ",
+      "url": "https://www.actu-environnement.com/ae/news/maisons-fissurees-rga-indemnisation-deputes-proposition-loi-ecologiste-48890.php4#xtor=RSS-6",
+      "published_at": "2026-12-04T16:56:09+00:00"
+    },
+    {
+      "id": "83a8201c29bdf969",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Eolien en mer : la révision des tarifs souhaitée par EDF fait des envieux",
+      "resume": "Mise à jour le 04/12/2026 : dépôt d’un nouvel amendement par le sénateur Michel Canévet*Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation d",
+      "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-tarifs-souhaitee-par-edf-fait-des-envieux-440647/",
+      "published_at": "2026-12-04T16:30:57+00:00"
+    },
+    {
+      "id": "fbf550d5b1f272a0",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Le Téléthon veut nos larmes, pas nos revendications » : pourquoi ils et elles disent stop",
+      "resume": "Plusieurs collectifs de personnes handicapées s'opposent au Téléthon, accusé d'entretenir une représentation misérabiliste du handicap. Plus que de la charité et de la pitié, ils demandent que l'État leur donne des droits. « On me filmait s",
+      "url": "https://reporterre.net/Le-Telethon-veut-nos-larmes-pas-nos-revendications-pourquoi-les-militants-antivalidistes-disent-stop-au-marathon-du-handicap",
+      "published_at": "2026-12-04T15:46:26+00:00"
+    },
+    {
+      "id": "73de41decd2a7e95",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
+      "resume": "Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs conditions de travail et plus de moyens.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+      "published_at": "2026-12-04T15:37:11+00:00"
+    },
+    {
+      "id": "67f4d5269d3a4c6e",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Valeco prépare une première grosse batterie, de trois heures",
+      "resume": "Le développeur-producteur Valeco, filiale française de l’énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de L’article Valeco prépa",
+      "url": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
+      "published_at": "2026-12-04T15:23:08+00:00"
+    },
+    {
+      "id": "44b4c4a83f0825dc",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
+      "resume": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au cours des prochains mois.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
+      "published_at": "2026-12-04T15:08:37+00:00"
+    },
+    {
+      "id": "ad4cbe76ff6493e9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
+      "resume": "Depuis l’an dernier, le dossier se trouve dans l’impasse diplomatique. Le président du Comité de la protection du milieu marin de l’Organisation maritime internationale a annoncé le report à octobre 2027 de la session extraordinaire nécessa",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
+      "published_at": "2026-12-04T14:07:09+00:00"
+    },
+    {
+      "id": "048f8b049a1f405f",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "L’Europe n’a pas à choisir entre \"la tech et la vertu\" : elle doit faire les deux !",
+      "resume": "La frénésie des investisseurs spéculatifs dans l’IA n’a d’égale que notre incapacité collective à organiser sa régulation au nom d’un intérêt général de l’humanité. Il est devenu de bon ton dans la communauté économique de considérer que l’",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/tribune-europe-dilemme-competitivite-durabilite",
+      "published_at": "2026-12-04T13:37:00+00:00"
+    },
+    {
+      "id": "9406e3a37f45dc5a",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
+      "resume": "The European Commission announced that it has approved a €2.1 billion state aid program by […]",
+      "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
+      "published_at": "2026-12-04T13:11:00+00:00"
+    },
+    {
+      "id": "372d6f796f7a179c",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La Suède confrontée à une nouvelle envolée des prix de l’électricité",
+      "resume": "Dans le sud du royaume, les factures atteignent de nouveaux records, alors que le pays peine à résoudre une faille qui crée des goulots d’étranglement dans la distribution entre ses régions et qu’il doit faire face à une baisse de la produc",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html",
+      "published_at": "2026-12-04T13:00:01+00:00"
+    },
+    {
+      "id": "774e32cbc52f8191",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Lire notre dossier d'actu \"Électrification : la France passe à la vitesse supérieure\"",
+      "resume": "« Quand nous importons du pétrole ou du gaz, nous importons en même temps les crises des autres. » Le 10 avril 2026, Sébastien Lecornu érigeait l'énergie en enjeu de sécurité nationale. Suivaient 22 mesures et un doublement des soutiens pub",
+      "url": "https://www.actu-environnement.com/dossier-actu/plan-electrification-130#xtor=RSS-6",
+      "published_at": "2026-12-04T12:01:48+00:00"
+    },
+    {
+      "id": "0be9742b3f84416b",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Un nouveau programme de prêts bonifiés pour financer l'électrification des petites entreprises",
+      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), un nouveau programme prévoit un système de prêts bonifiés, pour accompagner les TPE et PME de tout secteur d'activité, dans leurs projets d'électrification. Le ministère de la Trans",
+      "url": "https://www.actu-environnement.com/ae/news/nouveau-programme-prets-bonifies-cee-electrification-tpe-pme-48889.php4#xtor=RSS-6",
+      "published_at": "2026-12-04T11:49:29+00:00"
+    },
+    {
+      "id": "59c683669eed1bb9",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Démocratie actionnariale : vent de révolte des investisseurs contre la SEC",
+      "resume": "Fini les résolutions ESG aux assemblées générales américaines ? La proposition de la Securities and exchange commission (SEC) d’abroger la règle sur les dépôts de résolutions actionnariales entre dans sa dernière ligne droite, après la fin ",
+      "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/democratie-actionnariale-vent-de-revolte-des-investisseurs-contre-la-sec",
+      "published_at": "2026-12-04T11:24:31+00:00"
+    },
+    {
+      "id": "a989fc8dfd32c342",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’agenda de la transition énergétique",
+      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-286-440634/",
+      "published_at": "2026-12-04T10:44:14+00:00"
+    },
+    {
+      "id": "d945beedbffed9ac",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Tarif d’achat hydro « H16 » et chaudières industrielles « hybrides » au programme du CSE",
+      "resume": "Cinq textes figurent pour le moment au programme de la séance du Conseil supérieur de l’énergie (CSE) le 17 décembre. Un projet d’arrêté met fin au complément de rémunération dit H16 pour la petite hydroélectricité institué en 2016. L’autor",
+      "url": "https://www.greenunivers.com/2026/12/tarif-dachat-hydro-h16-et-chaudieres-industrielles-hybrides-au-programme-du-cse-440606/",
+      "published_at": "2026-12-04T10:39:19+00:00"
+    },
+    {
+      "id": "cd3750cca5ad34c8",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "DNCA Finance Appoints Andrea Sekularac as Head of Responsible Investment",
+      "resume": "Natixis Investment Managers affiliate asset management company DNCA Finance announced the appointment of Andrea Sekularac […]",
+      "url": "https://www.esgtoday.com/dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment/?utm_source=rss&utm_medium=rss&utm_campaign=dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment",
+      "published_at": "2026-12-04T10:27:15+00:00"
+    },
     {
       "id": "097ab06e766e824c",
       "source": "I4CE",
@@ -35,16 +188,25 @@
       "titre": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
       "resume": "Le site de Fos-Cavaou, dans les Bouches-du-Rhône, est l’une des principales portes d’entrée en France du gaz naturel liquéfié. Cruciale pour les approvisionnements du pays, l’infrastructure demeure soumise aux soubresauts géopolitiques.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
-      "published_at": "2026-12-04T08:00:07+00:00"
+      "published_at": "2026-12-04T08:00:02+00:00"
+    },
+    {
+      "id": "8bb0d87331900961",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les documents de la semaine",
+      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "published_at": "2026-12-04T08:00:00+00:00"
     },
     {
       "id": "48f4d63fb22ab11d",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "Où se cachent les vieux serveurs des datas centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
+      "titre": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
       "resume": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a suivi le parcours des serveurs lorsqu’ils quittent les centres de données, de l’Ile-de-Fran",
       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-      "published_at": "2026-12-04T07:00:13+00:00"
+      "published_at": "2026-12-04T07:00:07+00:00"
     },
     {
       "id": "ad98b5a33f626fb2",
@@ -83,42 +245,6 @@
       "published_at": "2026-12-04T05:45:00+00:00"
     },
     {
-      "id": "c9f58b9e94017287",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
-      "resume": "« Les idées claires pour 2027 ». Faut-il relancer le nucléaire, investir dans la géothermie ou développer les énergies renouvelables ? Voici les principaux chiffres à connaître pour débattre du mix énergétique français de façon éclairée.",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
-      "published_at": "2026-12-04T05:00:42+00:00"
-    },
-    {
-      "id": "886d174d1e873883",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-      "resume": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis par les navires français, espagnols et norvégiens.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-      "published_at": "2026-12-04T05:00:35+00:00"
-    },
-    {
-      "id": "438a7dc4cd758258",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
-      "resume": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe de l’Est, mais à leur légère baisse en Europe de l’Ouest.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
-      "published_at": "2026-12-04T05:00:20+00:00"
-    },
-    {
-      "id": "71edb6b5f0373832",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
-      "resume": "Les motifs de l’arrestation de cet activiste controversé, qui a été placé en centre de rétention administrative selon « Le Parisien », sont inconnus pour l’heure. Il était censé donner une conférence à la Sorbonne, vendredi.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
-      "published_at": "2026-12-04T00:51:08+00:00"
-    },
-    {
       "id": "fbff5892781e2af6",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -140,8 +266,8 @@
       "id": "a9726094e6a33230",
       "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "Politique de l'eau : Intercommunalité de France et la FP2E passent au crible les intentions de sept candidats",
-      "resume": "Place de l'eau dans les politiques, qualité et quantité de la ressource, financement des services d'eau et d'assainissement, Intercommunalité de France et la FP2E ont sondé les intentions de sept représentants de candidats à la présidentiel",
+      "titre": "Politique de l'eau : Intercommunalités de France et la FP2E passent au crible les intentions de sept candidats",
+      "resume": "Place de l'eau dans les politiques, qualité et quantité de la ressource, financement des services d'eau et d'assainissement, Intercommunalités de France et la FP2E ont sondé les intentions de sept représentants de candidats à la présidentie",
       "url": "https://www.actu-environnement.com/ae/news/intercommunalite-france-fp2e-candidats-presidentielles-2027-propositions-qualite-quantite-financement-48888.php4#xtor=RSS-6",
       "published_at": "2026-12-03T17:21:20+00:00"
     },
@@ -153,24 +279,6 @@
       "resume": "Pour la première fois, 34 organisations – collectivités, filières, bailleurs, consommateurs et ONG – font front commun. Avec l'« Appel de Saint-Martin », elles exigent du Gouvernement qu'il cesse de détricoter la transition énergétique.",
       "url": "https://www.actu-environnement.com/ae/news/appel-saint-martin-coalition-transition-energetique-48886.php4#xtor=RSS-6",
       "published_at": "2026-12-03T17:13:44+00:00"
-    },
-    {
-      "id": "6c1514a83779cb0d",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
-      "resume": "Des images accablantes tournées dans un poste de contrôle dans la Manche, que Reporterre et Libération révèlent en exclusivité, témoignent de maltraitances envers des veaux non sevrés, en violation de la réglementation européenne. Un veau t",
-      "url": "https://reporterre.net/Frappes-affames-epuises-le-calvaire-de-petits-veaux-dans-un-poste-de-controle-francais",
-      "published_at": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "id": "486f09083307da59",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Allocation de quotas gratuits : le Tribunal de l'UE recadre la Commission européenne",
-      "resume": "Ce sont les autorités compétentes des États membres, et non la Commission européenne, qui ont compétence pour identifier les installations pour lesquelles un plan de neutralité climatique est nécessaire pour bénéficier de quotas d'émission ",
-      "url": "https://www.actu-environnement.com/ae/news/quotas-gratuits-ets-tribunal-ue-commission-48887.php4#xtor=RSS-6",
-      "published_at": "2026-12-03T16:55:35+00:00"
     },
     {
       "id": "acb968f499b7f9b4",
@@ -189,42 +297,6 @@
       "resume": "Sustainability ratings and solutions provider EcoVadis announced the release of the Value Framework, a new […]",
       "url": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement",
       "published_at": "2026-12-03T16:18:16+00:00"
-    },
-    {
-      "id": "fca6e8ac0865e3bc",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Face aux crises, l'Europe veut renforcer sa résilience énergétique",
-      "resume": "La Commission européenne a présenté un nouveau paquet législatif visant à renforcer sa sécurité énergétique avec une meilleure anticipation et des réponses appropriées. En parallèle, elle publie une stratégie pour la fusion nucléaire.",
-      "url": "https://www.actu-environnement.com/ae/news/resilience-energetique-commission-europeenne-fusion-nucleaire-48884.php4#xtor=RSS-6",
-      "published_at": "2026-12-03T16:14:11+00:00"
-    },
-    {
-      "id": "bc962e704aa9bb90",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Projet de loi sur le logement : députés et sénateurs ne trouvent pas d'accord",
-      "resume": "Après sept heures de débats, la commission mixte paritaire (CMP), qui réunissait sept sénateurs et sept députés, le 2 décembre 2026 en soirée, n'est pas parvenue à trouver un accord sur une version commune du projet de loi de relance et déc",
-      "url": "https://www.actu-environnement.com/ae/news/echec-cmp-projet-loi-logement-48885.php4#xtor=RSS-6",
-      "published_at": "2026-12-03T16:10:19+00:00"
-    },
-    {
-      "id": "2a8f2bdaa164a0ad",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Idex veut standardiser les petits réseaux de chaleur",
-      "resume": "Article complété le 03 décembre suite aux précisions d’Idex – Que le Fonds de soutien public à la chaleur décarbonée soit raboté un peu, beaucoup ou pas du tout n’empêche pas Idex, l’un des quatre acteurs privés de ce secteur, d’espérer con",
-      "url": "https://www.greenunivers.com/2026/12/idex-veut-standardiser-les-petits-reseaux-de-chaleur-440545/",
-      "published_at": "2026-12-03T16:09:47+00:00"
-    },
-    {
-      "id": "21f3581bb90557f9",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
-      "resume": "Les députés examinent une proposition de loi visant à limiter les coupes rases. Pour comprendre les conséquences de l'abattage de tous les arbres d'une parcelle, lisez les bonnes feuilles de notre bande dessinée « Aux arbres ! » Elles balaf",
-      "url": "https://reporterre.net/Pas-d-oiseaux-pas-d-insectes-pas-de-vie-les-coupes-rases-symboles-de-l-industrialisation",
-      "published_at": "2026-12-03T15:43:00+00:00"
     },
     {
       "id": "4970c6abbf1117af",
@@ -261,51 +333,6 @@
       "resume": "C'est un coup dur pour l'une des marques emblématiques du jean made in France. Fondée en 2013 par Thomas Huriez, 1083 vient d'être placée en redressement judiciaire. En cause : plusieurs mois de baisse des ventes, qui ont fragilisé la tréso",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/1083-en-redressement-judiciaire-nos-difficultes-ne-sont-pas-liees-au-made-in-france",
       "published_at": "2026-12-03T13:53:39+00:00"
-    },
-    {
-      "id": "efde9e9b33b0b2ba",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "CDP Reports 18% Increase in Companies Awarded Top Sustainability Reporting Scores in 2026",
-      "resume": "Environmental sustainability reporting platform CDP announced the release of its “A List” of top performers […]",
-      "url": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores",
-      "published_at": "2026-12-03T12:59:44+00:00"
-    },
-    {
-      "id": "a5c4349f9bf919b1",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "HSBC Launches $1 Billion Energy Transition Finance Facility for Mexican Companies",
-      "resume": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility, a new […]",
-      "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies",
-      "published_at": "2026-12-03T11:53:04+00:00"
-    },
-    {
-      "id": "1b0b7f806977c669",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "« Je ne vois pas pourquoi on devrait s’interdire des financements privés dans les réseaux » [Marc Ferracci]",
-      "resume": "Pour financer les 200 Mds€ de modernisation, extension et adaptation du réseau électrique français, les fonds privés pourraient ne pas être de trop. Enedis et RTE assurent pour le moment que le Turpe et l’emprunt public sont suffisants, mai",
-      "url": "https://www.greenunivers.com/2026/12/je-ne-vois-pas-pourquoi-on-devrait-sinterdire-des-financements-prives-dans-les-reseaux-marc-ferracci-440505/",
-      "published_at": "2026-12-03T11:49:47+00:00"
-    },
-    {
-      "id": "6b9ab06b5d3e63e3",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les cleantech françaises lèvent plus de 90 M€ en novembre",
-      "resume": "Au mois de novembre 2026, les entreprises françaises de la transition écologique ont bouclé 11 tours de tables, arrivant à collecter 92,50 M€. Il reste cependant dans L’article Les cleantech françaises lèvent plus de 90 M€ en novembre est a",
-      "url": "https://www.greenunivers.com/2026/12/les-cleantech-francaises-levent-plus-de-90-me-en-novembre-440262/",
-      "published_at": "2026-12-03T11:34:01+00:00"
-    },
-    {
-      "id": "1cde74178b2cc46c",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Dans le solaire, Girasole Energies veut croître « quoi qu’il arrive »",
-      "resume": "Créé en 2022 Girasole Energies a vite prospéré dans le secteur alors porteur des toitures photovoltaïques. Au point de franchir en cette fin d’année le cap des 200 MW en service, dans 700 implantations et essentiellement par croissance orga",
-      "url": "https://www.greenunivers.com/2026/12/dans-le-solaire-girasole-energies-veut-croitre-quoi-quil-arrive-440284/",
-      "published_at": "2026-12-03T11:31:46+00:00"
     },
     {
       "id": "98cd9f2f1ed4b399",
@@ -351,33 +378,6 @@
       "resume": "Combien ont coûté les catastrophes climatiques qui ont marqué la plupart des pays européens au cours de l’été 2026 ? La réponse est souvent fournie par les assureurs et les réassureurs, des entreprises au premier rang du risque climatique p",
       "url": "https://www.novethic.fr/environnement/climat/chaleur-secheresse-inondations-le-vrai-cout-de-lete-2026",
       "published_at": "2026-12-03T05:45:00+00:00"
-    },
-    {
-      "id": "e561e9041a44ee0f",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Le durcissement du Fonds chaleur confirmé, de la casse redoutée",
-      "resume": "Dernière ligne droite avant la réouverture du Fonds chaleur, envisagée au tout début 2027. Entre les parties prenantes, les objectifs divergent parfois mais un constat s’impose désormais : il faudra trouver L’article Le durcissement du Fond",
-      "url": "https://www.greenunivers.com/2026/12/le-durcissement-du-fonds-chaleur-confirme-de-la-casse-redoutee-440481/",
-      "published_at": "2026-12-02T16:51:44+00:00"
-    },
-    {
-      "id": "b7334d6ad93227c3",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "CDP : la transparence environnementale des entreprises progresse, mais des lacunes persistent",
-      "resume": "Où en sont les entreprises en matière de transparence environnementale ? C'est la question que pose, comme chaque année, le rapport dévoilant la \"Liste A\" du CDP. Publiée le 2 décembre, cette analyse montre qu'à l'échelle mondiale, peu d'en",
-      "url": "https://www.novethic.fr/environnement/cdp-transparence-environnementale-listea-2026",
-      "published_at": "2026-12-02T15:05:06+00:00"
-    },
-    {
-      "id": "1051fa394f86c209",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "2050 : la France a les moyens d’atteindre la neutralité carbone, avec ou sans nouveau nucléaire",
-      "resume": "\"Par rapport au grand défi qui se posait il y a cinq ans, sur les capacités de la France à produire toute l’électricité requise pour atteindre la neutralité carbone en 2050, les doutes sont levés et la réponse est sans aucun doute positive\"",
-      "url": "https://www.novethic.fr/environnement/transition-energetique/2050-la-france-a-les-moyens-datteindre-la-neutralite-carbone-avec-ou-sans-nouveau-nucleaire",
-      "published_at": "2026-12-02T14:03:19+00:00"
     },
     {
       "id": "2182ca64ef1e0f54",
@@ -461,15 +461,6 @@
       "published_at": "2026-12-01T17:48:52+00:00"
     },
     {
-      "id": "7ebb4fe60d890cb2",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "L'aluminium, le challenger de la transition énergétique - Les Echos",
-      "resume": "L'aluminium, le challenger de la transition énergétique Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUll3eXRqXzB0NUZLMmpHbGNtMUdzWUo1dXZTWmFxX09ndTYzLU51MWxidUpJZmU4Z3ZfdnRHYjdhNlpNakg3cjBxemFnQnFnaHZWQ1I2TFNGN3kxQXdHZ1NhVG41aEVfLWFWUVN6Z2Vpd0g2MmQwNTBJNXY1UW9ibkFfWV9NNHItODBMVnJ1YTNobUpGb2dIQzF3RVV2SDBjR3lfV3NxNS1ZekRSNEtnSDREcWpDM20zS2JudkxzUVNpaXdnMFJJ?oc=5",
-      "published_at": "2026-12-01T15:05:11+00:00"
-    },
-    {
       "id": "9fdb2522f06200a7",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -504,6 +495,15 @@
       "resume": "Dans un sondage de Cluster 17 pour POLITICO, le maire de Cannes David Lisnard confirme sa percée automnale et semble mordre sur l'électorat RN.",
       "url": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-11-30T04:40:08+00:00"
+    },
+    {
+      "id": "9c74fca32dbfd461",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Décarbonation de l'industrie : les trois quarts du chemin ont déjà été parcourus, mais le plus dur reste à faire - Les Echos",
+      "resume": "Décarbonation de l'industrie : les trois quarts du chemin ont déjà été parcourus, mais le plus dur reste à faire Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUC1HcG1heEtMR2h2XzZxelhUbDdTUUgwTEJCQV9CRU4zTnNtQW10S3gtQzhJSlQzVks1aE41U0ZUX0dITzJucHR0NUlyWkN2dHpJYXlRVGp0TXV4UElvSVd4eXZPQmdLZnVOT2NSeFI0SDZOTnRxQ0ZIMmZhNURsMUhZMTFGSnJUaTlyYUU3cmh1WnlVQmNva1NqTVBYbVM3YkxYLXVseDc0NUtIaVlsVUxDQ1FVTnJlWGdrZjBmbjZMbmx1Mlptbm56eGs0T29ZUm5kZzV1dU4tQlo2ZEVMdzNhS1E1bmc4dTRKMlE0ekdrYTVfWjFlUzV0N093Q0tmZGNRd3ktZ1JOaHlzVnc?oc=5",
+      "published_at": "2026-11-27T15:52:13+00:00"
     },
     {
       "id": "82caaf2e59ada962",
