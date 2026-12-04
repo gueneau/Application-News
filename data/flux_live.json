@@ -1,6 +1,132 @@
 {
-  "generated_at": "2026-12-03T18:58:04.369669+00:00",
+  "generated_at": "2026-12-04T09:52:47.180142+00:00",
   "items": [
+    {
+      "id": "097ab06e766e824c",
+      "source": "I4CE",
+      "categorie": "Climat",
+      "titre": "Éviter les écueils et maintenir le cap vers la mise en oeuvre",
+      "resume": "En dépit de prolongations, la COP31 s'est terminée sans aboutir à un accord global. L’article Éviter les écueils et maintenir le cap vers la mise en oeuvre est apparu en premier sur I4CE .",
+      "url": "https://www.i4ce.org/eviter-ecueils-maintenir-cap-mise-en-oeuvre-climat-cop31/",
+      "published_at": "2026-12-04T09:44:38+00:00"
+    },
+    {
+      "id": "d8eb96118d56faeb",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Depuis le Maroc, Semosia part à la conquête du marché africain des services pour l'environnement - Les Echos",
+      "resume": "Depuis le Maroc, Semosia part à la conquête du marché africain des services pour l'environnement Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVpLcUVZRDV1bFVoVGQ4TmVTc3NPdnNBRlJ4Y3lpS2V4b1pibVdJMHV5M2UxelJidWdqTzVGZWZMTHJYMktWT2F4UlVZVFlBZzBxdUhlbkJkNWtDdnBwS2wwTk5aY3RxeHRWeFZhNURSSWg3M0FUSlZmSm9oU1VRek1ndGdwbWk5QjhUVm12RVNjaC0wN2NDZ2FzTTZqWXdURWg1Y0dFT1FEYnZKQS13b2lQV0xLQmVCNmlxT2ZVUFJWb0kxZnRVSi1NZVJCS3YyWWFUaFFUd3A0ejBSaTA4RUVxRjZtejUxMm84?oc=5",
+      "published_at": "2026-12-04T09:10:33+00:00"
+    },
+    {
+      "id": "16b1ca6ab53ce15f",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "A.P. Moller Capital Launches India-Focused Clean Energy Infrastructure Platform with 5GW Target",
+      "resume": "A.P. Moller Group’s infrastructure investment arm A.P. Moller Capital announced the launch of Aften Energy, […]",
+      "url": "https://www.esgtoday.com/a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target/?utm_source=rss&utm_medium=rss&utm_campaign=a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target",
+      "published_at": "2026-12-04T08:46:39+00:00"
+    },
+    {
+      "id": "8086eeb8f6b03ceb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
+      "resume": "Le site de Fos-Cavaou, dans les Bouches-du-Rhône, est l’une des principales portes d’entrée en France du gaz naturel liquéfié. Cruciale pour les approvisionnements du pays, l’infrastructure demeure soumise aux soubresauts géopolitiques.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
+      "published_at": "2026-12-04T08:00:07+00:00"
+    },
+    {
+      "id": "48f4d63fb22ab11d",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Où se cachent les vieux serveurs des datas centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
+      "resume": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a suivi le parcours des serveurs lorsqu’ils quittent les centres de données, de l’Ile-de-Fran",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
+      "published_at": "2026-12-04T07:00:13+00:00"
+    },
+    {
+      "id": "ad98b5a33f626fb2",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
+      "resume": "Des cortèges lycéens à la journée de lutte du 17 octobre, la mobilisation, portée par une jeunesse qui voit « son avenir se rétrécir », se poursuit. Le chercheur Charif Elalaoui, qui enquête sur le terrain, y constate une fibre écologiste. ",
+      "url": "https://reporterre.net/Cette-jeunesse-en-lutte-ne-compte-pas-lacher-l-affaire",
+      "published_at": "2026-12-04T06:10:00+00:00"
+    },
+    {
+      "id": "a2c98230e7b05ba2",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Que vont devenir les millions de tonnes de bois brûlé cet été ?",
+      "resume": "Trois mois après les incendies de juillet 2026, que deviennent les milliers d'hectares de bois qui ont brûlé ? Dans l'urgence, propriétaires, scieurs et exploitants cherchent à écouler des millions de tonnes de pins dévalués. Saumos (Girond",
+      "url": "https://reporterre.net/Que-vont-devenir-les-millions-de-tonnes-de-bois-brule-cet-ete",
+      "published_at": "2026-12-04T06:05:00+00:00"
+    },
+    {
+      "id": "8523f801212be501",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Aux repas, on évite d'en parler pour ne pas se fâcher » : ce chercheur brise le tabou des essais nucléaires français",
+      "resume": "« Les jeunes générations ne savent rien de cette histoire. » Le chercheur mā'ohi Tamatoa Tepuhiarii transmet la mémoire des essais nucléaires en Polynésie française pour briser le tabou au sein des familles et rendre enfin justice. « À la j",
+      "url": "https://reporterre.net/Aux-repas-on-evite-d-en-parler-pour-ne-pas-se-facher-ce-chercheur-brise-le-tabou-des",
+      "published_at": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "id": "0816e62a178baa1d",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Présidentielles : derrière les propositions de dérégulation, l'industrie verte absente",
+      "resume": "Mercredi 2 décembre avait lieu à Paris le grand oral de France Industrie avec les principaux candidats à l'élection présidentielle. Devant plus de 200 industriels étaient réunis Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann, Marine",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/debat-presidentielle-propositions-industrie-deregulation-transition-ecologie",
+      "published_at": "2026-12-04T05:45:00+00:00"
+    },
+    {
+      "id": "c9f58b9e94017287",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+      "resume": "« Les idées claires pour 2027 ». Faut-il relancer le nucléaire, investir dans la géothermie ou développer les énergies renouvelables ? Voici les principaux chiffres à connaître pour débattre du mix énergétique français de façon éclairée.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
+      "published_at": "2026-12-04T05:00:42+00:00"
+    },
+    {
+      "id": "886d174d1e873883",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
+      "resume": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis par les navires français, espagnols et norvégiens.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
+      "published_at": "2026-12-04T05:00:35+00:00"
+    },
+    {
+      "id": "438a7dc4cd758258",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
+      "resume": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe de l’Est, mais à leur légère baisse en Europe de l’Ouest.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
+      "published_at": "2026-12-04T05:00:20+00:00"
+    },
+    {
+      "id": "71edb6b5f0373832",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
+      "resume": "Les motifs de l’arrestation de cet activiste controversé, qui a été placé en centre de rétention administrative selon « Le Parisien », sont inconnus pour l’heure. Il était censé donner une conférence à la Sorbonne, vendredi.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
+      "published_at": "2026-12-04T00:51:08+00:00"
+    },
+    {
+      "id": "fbff5892781e2af6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Andreas Malm arrêté par la police à Paris",
+      "resume": "Une dizaine de policiers ont interpellé l'universitaire suédois Andreas Malm, auteur de « Comment saboter un pipeline », à Paris dans la soirée du jeudi 3 décembre. Cette interpellation intervient à la veille d'une conférence à la Sorbonne.",
+      "url": "https://reporterre.net/Andreas-Malm-arrete-par-la-police-a-Paris",
+      "published_at": "2026-12-03T22:40:16+00:00"
+    },
     {
       "id": "fc796f93f1649b42",
       "source": "Actu-Environnement",
@@ -56,15 +182,6 @@
       "published_at": "2026-12-03T16:50:48+00:00"
     },
     {
-      "id": "b86615f891ad45a4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Réchauffement climatique : 2026, l’année la plus chaude enregistrée en France, « préfigure l’avenir »",
-      "resume": "Sécheresse historique, humidité record, vagues de chaleur hors norme, incendies généralisés… Météo France et l’Office national des forêts ont dressé le bilan d’une année marquée par une multitude d’aléas extrêmes aux conséquences majeures d",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html",
-      "published_at": "2026-12-03T16:34:22+00:00"
-    },
-    {
       "id": "ffb685f958623fd3",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -101,24 +218,6 @@
       "published_at": "2026-12-03T16:09:47+00:00"
     },
     {
-      "id": "4c4a39fd2383e4e0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
-      "resume": "Avec 29 milliards d’euros de pertes en 2026, l’Hexagone devrait subir le plus lourd impact économique parmi les Vingt-Sept, principalement en raison de la sécheresse, selon une étude publiée, jeudi, par des chercheurs dans la revue « Commun",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/03/le-cout-economique-de-l-ete-2026-evalue-a-pres-de-112-milliards-d-euros-en-europe-la-france-est-le-pays-le-plus-touche_6817907_3244.html",
-      "published_at": "2026-12-03T16:00:19+00:00"
-    },
-    {
-      "id": "f2367acad72ad306",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
-      "resume": "Cinq propositions visant à instaurer des congés spécifiques, afin d’adapter le droit du travail aux évolutions sociétales, s’installent dans le débat.",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
-      "published_at": "2026-12-03T16:00:07+00:00"
-    },
-    {
       "id": "21f3581bb90557f9",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -146,15 +245,6 @@
       "published_at": "2026-12-03T15:12:46+00:00"
     },
     {
-      "id": "060f8eedff0f9254",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
-      "resume": "Les centres de données vont siphonner des quantités astronomiques d'eau et d'électricité ces prochaines années, révèle une enquête du Monde, en collaboration avec l' ONG Data for Good, le laboratoire Hubblo et le consortium Investigate Euro",
-      "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais",
-      "published_at": "2026-12-03T14:59:22+00:00"
-    },
-    {
       "id": "c019731117c7fcfe",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -164,15 +254,6 @@
       "published_at": "2026-12-03T14:07:50+00:00"
     },
     {
-      "id": "0774d994fd8de95c",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "+2,05 °C : le monde a vécu son mois de novembre le plus chaud depuis l'ère préindustrielle",
-      "resume": "Les températures de novembre 2026 ont dépassé de plus de 2 °C les températures préindustrielles a indiqué le programme européen Copernicus le 2 décembre, relèvent l' AFP et Le Monde. C'est, avec une moyenne à +2,05 °C, le mois de novembre l",
-      "url": "https://reporterre.net/2-05-oC-le-monde-a-vecu-son-mois-de-novembre-le-plus-chaud-depuis-l-ere-preindustrielle",
-      "published_at": "2026-12-03T14:06:55+00:00"
-    },
-    {
       "id": "ad92db8b7c7c64a1",
       "source": "Novethic",
       "categorie": "Presse",
@@ -180,15 +261,6 @@
       "resume": "C'est un coup dur pour l'une des marques emblématiques du jean made in France. Fondée en 2013 par Thomas Huriez, 1083 vient d'être placée en redressement judiciaire. En cause : plusieurs mois de baisse des ventes, qui ont fragilisé la tréso",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/1083-en-redressement-judiciaire-nos-difficultes-ne-sont-pas-liees-au-made-in-france",
       "published_at": "2026-12-03T13:53:39+00:00"
-    },
-    {
-      "id": "72bccd4296f35934",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Près de la moitié des mollusques d’eau douce sont menacés d’extinction dans le monde : « L’ampleur du recul en quinze ans a été un choc »",
-      "resume": "L’impact dévastateur des sécheresses et la pression des espèces invasives, mais aussi la pollution des milieux, fragilisent gravement moules, palourdes et escargots. Quarante-quatre pour cent de ces organismes filtrant l’eau des rivières so",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/03/pres-de-la-moitie-des-mollusques-d-eau-douce-sont-menaces-d-extinction-dans-le-monde-l-ampleur-du-recul-en-quinze-ans-a-ete-un-choc_6817879_3244.html",
-      "published_at": "2026-12-03T13:00:09+00:00"
     },
     {
       "id": "efde9e9b33b0b2ba",
@@ -218,15 +290,6 @@
       "published_at": "2026-12-03T11:49:47+00:00"
     },
     {
-      "id": "495e5b4bb2fddada",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "L'Assemblée vote pour inscrire le cancer du sein au registre des maladies professionnelles",
-      "resume": "Avec 61 214 nouveaux cas et 12 765 décès recensés en 2023, c'est le cancer le plus fréquent chez la femme mais aussi le plus mortel. Pourtant, le cancer du sein ne figure dans aucun tableau de maladie professionnelle. Cela devrait bientôt c",
-      "url": "https://reporterre.net/L-Assemblee-nationale-reconnait-a-l-unanimite-l-origine-professionnelle-du-cancer-du-sein",
-      "published_at": "2026-12-03T11:45:00+00:00"
-    },
-    {
       "id": "6b9ab06b5d3e63e3",
       "source": "GreenUnivers",
       "categorie": "Climat",
@@ -254,24 +317,6 @@
       "published_at": "2026-12-03T11:01:46+00:00"
     },
     {
-      "id": "bbb77f025ce8e6f0",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "NatWest Launches Transition Loans to Fund Decarbonization Projects that Can’t Access Green Financing",
-      "resume": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan […]",
-      "url": "https://www.esgtoday.com/natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing/?utm_source=rss&utm_medium=rss&utm_campaign=natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing",
-      "published_at": "2026-12-03T10:49:56+00:00"
-    },
-    {
-      "id": "8f6afc04e8a626a2",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
-      "resume": "C'est un premier pas vers la légalisation de l'« examen interdit » que Marine Tondelier, cheffe de file des Écologistes, avait avoué avoir pratiqué à l'étranger après un parcours de procréation médicale assistée ( PMA ) infructueux de trois",
-      "url": "https://reporterre.net/Les-deputes-adoptent-un-test-sur-les-embryons-afin-d-eviter-les-arrets-de-grossesse",
-      "published_at": "2026-12-03T10:16:21+00:00"
-    },
-    {
       "id": "8687c7a0e9431d2d",
       "source": "I4CE",
       "categorie": "Climat",
@@ -279,15 +324,6 @@
       "resume": "Pour financer la transition énergétique et l'adaptation au changement climatique, les participants au Congrès des maires devront avant tout compter sur eux-mêmes L’article Climat : maires de France, débrouillez-vous ! est apparu en premier ",
       "url": "https://www.i4ce.org/climat-maires-france-debrouillez-vous/",
       "published_at": "2026-12-03T09:53:45+00:00"
-    },
-    {
-      "id": "2489fad8732b1812",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’année 2026 sera la plus chaude jamais enregistrée en France, selon le bilan annuel de Météo-France",
-      "resume": "Les incendies ont aussi détruit plus de 100 000 hectares en France en 2026, un record depuis 50 ans, selon un bilan provisoire de l’office national des forêts.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/03/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france-selon-le-gouvernement_6817854_3244.html",
-      "published_at": "2026-12-03T09:45:04+00:00"
     },
     {
       "id": "0f78ef2de407125a",
@@ -306,15 +342,6 @@
       "resume": "« Les énergies renouvelables vont revenir sur le devant de la scène » : Arkolia décroche un financement de 150 millions d'euros et se diversifie Les Echos",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSWVqS0picWo3U1p2NkI2UHkwSGtZOTJhdTBCenVrNl8ycEZ4b2llMGh4UmZobk94dGZMMnV0S2pNODU3bGQtZTBoanBhcWxaSjJxT2FrNktCMllnOVpmdTF4anlBX2dNMENDdUtkeWJCUVhJb2RvZTBvMXVoLUQtdzZMemJQeW1YUU9ybGhDY245YmRjc21lZExBZVBoQ1JXSXZvVjA5Q01iZ0RsM25Rb0ZIbFRtRTVJWThFMGd3Z0g5Rjg1SWpTMGZIWl9nbU5kbGdNWEM3aTk4OEVxZ1BFelFoUURKeDFNbmxiWl9tbG1xS3otNlRmQm0zRlFDSnJtZnIwVWVCV1JfbnVnRXBYYjdHd2FoRU84OUVZ?oc=5",
       "published_at": "2026-12-03T08:16:54+00:00"
-    },
-    {
-      "id": "4623e0156f10237e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En novembre, le « super El Niño » a poussé la température mondiale au-delà de 2 °C de réchauffement par rapport à l’ère préindustrielle",
-      "resume": "L’Organisation météorologique mondiale a confirmé, jeudi 3 décembre, que cet événement, qui approche de son pic, est le plus intense jamais observé et qu’il se prolongera jusqu’au printemps 2027.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/03/en-novembre-le-super-el-nino-a-pousse-la-temperature-mondiale-au-dela-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle_6817833_3244.html",
-      "published_at": "2026-12-03T07:00:04+00:00"
     },
     {
       "id": "bd4aafa55926e266",
@@ -371,15 +398,6 @@
       "published_at": "2026-12-02T11:26:22+00:00"
     },
     {
-      "id": "2ff5701375867be7",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "\"Arrêtez de dorloter les super-riches\" : Warren Buffet, le milliardaire qui réclamait plus de taxes",
-      "resume": "\"Stop coddling the super-rich\" . \"Arrêtez de dorloter les super-riches.\" Le titre avait de quoi surprendre, venant de l'un des hommes les plus fortunés de la planète. Le 14 août 2011, Warren Buffett publiait dans le New York Times une tribu",
-      "url": "https://www.novethic.fr/finance-durable/reglementation/arretez-de-dorloter-les-super-riches-warren-buffet-le-milliardaire-qui-reclamait-plus-de-taxes",
-      "published_at": "2026-12-02T11:16:23+00:00"
-    },
-    {
       "id": "0b58485afb59d1d0",
       "source": "Haut Conseil pour le Climat",
       "categorie": "Climat",
@@ -432,15 +450,6 @@
       "resume": "PARIS — Emmanuel Macron compte bien engager la construction de réacteurs nucléaires supplémentaires à quelques mois du terme de son second mandat, a confirmé le chef de l’Etat dans un entretien à POLITICO. “Je vais annoncer huit nouveaux [E",
       "url": "https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-12-01T21:30:00+00:00"
-    },
-    {
-      "id": "bae8c2c6e48cb028",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "IA : Veolia conforte son développement dans les data centers - Les Echos",
-      "resume": "IA : Veolia conforte son développement dans les data centers Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeXdYLUItbmJzUkNHdVp0YkhINUtwUi1zaTlZTkN4T1d5b1o4aEZOaXQwMkJ5OUxFSFhRSlJCcWhOSXhiQlZNaDctWFlTNVl3NDhCUW9yU083LXVZbE92NmtTOVRNaDIxdU9oNUJZbTBZdkpBZ0pybjN1eEp1aDRHZVloOEJlQTF2bU5BbVljOWU5bkF1Y1J5ZGlHc0RNOEhFVjhLZDJiMDlaelpoSlFCQVdGRFI3cW41enItWXh2QnRKaHR2eVhvbjhjSQ?oc=5",
-      "published_at": "2026-12-01T18:34:31+00:00"
     },
     {
       "id": "62b56602f128f186",
@@ -684,15 +693,6 @@
       "resume": "Remise du Prix Jean Monnet pour la Jeunesse du Haut-commissariat à la Stratégie et au Plan Clément Beaune, Haut-commissaire à la Stratégie et au Plan et Garance Pineau ancienne conseillère Europe du Président de la République et ancienne Di",
       "url": "https://www.strategie-plan.gouv.fr/actualites/remise-du-prix-jean-monnet-pour-la-jeunesse-du-haut-commissariat-la-strategie-et-au-plan",
       "published_at": "2026-11-10T09:00:21+00:00"
-    },
-    {
-      "id": "20173b8e5b9a0de9",
-      "source": "I4CE",
-      "categorie": "Climat",
-      "titre": "COP31 – Comment traduire les engagements climatiques en investissements ?",
-      "resume": "La COP31 s’ouvre la semaine prochaine, avec une attention renouvelée sur la concrétisation des engagements climatiques en investissements. L’article COP31 – Comment traduire les engagements climatiques en investissements ? est apparu en pre",
-      "url": "https://www.i4ce.org/cop31-comment-traduire-les-engagements-climatiques-en-investissements/",
-      "published_at": "2026-11-06T09:45:40+00:00"
     },
     {
       "id": "52ca2e26d42df576",
