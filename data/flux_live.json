@@ -1,14 +1,50 @@
 {
-  "generated_at": "2026-12-05T01:29:13.744375+00:00",
+  "generated_at": "2026-12-05T09:38:29.111775+00:00",
   "items": [
+    {
+      "id": "43f495c98302ba0b",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
+      "resume": "Alors que sa pêche fut longtemps abondante dans la Manche, le bulot se raréfie sous l'effet du réchauffement climatique. À Granville, baisser les quotas ne suffit plus et un plan de sortie de pêche a été décidé. Granville (Manche), reportag",
+      "url": "https://reporterre.net/Star-des-plateaux-de-fruits-de-mer-le-bulot-s-effondre-en-France",
+      "published_at": "2026-12-05T06:10:00+00:00"
+    },
+    {
+      "id": "1c39cc2e949f3e3c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Tout le monde est le bienvenu, sauf... » : les banquets du Canon français excluent au nom de la convivialité",
+      "resume": "Aux banquets du Canon français, tout le monde est le bienvenu… sauf les musulmans, les juifs ou encore les végétariens. Financés par le milliardaire ultraconservateur Pierre-Édouard Stérin, ils s'inspirent d'une « tradition » gastronomique ",
+      "url": "https://reporterre.net/Tout-le-monde-est-le-bienvenu-sauf-les-banquets-du-Canon-francais-excluent-au-nom-de-la",
+      "published_at": "2026-12-05T06:05:00+00:00"
+    },
+    {
+      "id": "3cfebe77815e42aa",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Hors de prix et déconnectée de la réalité » : les débuts calamiteux de l'autoroute A69",
+      "resume": "Mise en service le 6 novembre 2026, l'autoroute A69 est très peu fréquentée et déjà critiquée. Entre un prix du péage jugé exorbitant et des itinéraires gratuits dégradés, élus, riverains et agriculteurs dénoncent un « fiasco ». Soual (Tarn",
+      "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69",
+      "published_at": "2026-12-05T06:00:00+00:00"
+    },
+    {
+      "id": "0a5260d1b7569e53",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
+      "resume": "Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêcheurs appellent à mieux protéger les rivières face au changement climatique.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
+      "published_at": "2026-12-05T05:00:32+00:00"
+    },
     {
       "id": "77a398bc1c1ce7ff",
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
-      "resume": "Le ministre du logement a réuni en visioconférence vendredi 4 décembre les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée na",
+      "resume": "Le ministre du logement a réuni en visioconférence, vendredi 4 décembre, les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée ",
       "url": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
-      "published_at": "2026-12-04T20:30:07+00:00"
+      "published_at": "2026-12-04T20:30:03+00:00"
     },
     {
       "id": "1ba38b2d7b958eec",
@@ -218,13 +254,13 @@
       "published_at": "2026-12-04T08:46:39+00:00"
     },
     {
-      "id": "8086eeb8f6b03ceb",
-      "source": "Le Monde Planète",
+      "id": "7b9096c519dde7fd",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
-      "resume": "Le site de Fos-Cavaou, dans les Bouches-du-Rhône, est l’une des principales portes d’entrée en France du gaz naturel liquéfié. Cruciale pour les approvisionnements du pays, l’infrastructure demeure soumise aux soubresauts géopolitiques.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
-      "published_at": "2026-12-04T08:00:02+00:00"
+      "titre": "TotalEnergies pousse ses pions dans l'électricité verte et le gaz - Les Echos",
+      "resume": "TotalEnergies pousse ses pions dans l'électricité verte et le gaz Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY1hLdkRNNndwWVZrVEhHek5VVkpaMEViM2duS1Q0a1ZucjBQNVRnY1VTZ2xOeGsyNmlzYmEtLVNpY2hJUGoxanhpVnVfallwMWttUGRxWjZJRG1CTnBpVl8yUm41R0hTaUJPdlBhZkJKd29Rdk5MVUxmQThhTWxxa3JFektwbUpMWnJEaFNZNUJUampOQm11UnhVN2l1cEN2SU43cHJtVE5va2pNTnB3SXMwLVBIMWJ5M1VuSm1LV2VyTzdMUnRaMUlFdXRjNFcwMVZr?oc=5",
+      "published_at": "2026-12-04T08:15:07+00:00"
     },
     {
       "id": "8bb0d87331900961",
@@ -234,33 +270,6 @@
       "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
       "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
       "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-      "id": "ad98b5a33f626fb2",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
-      "resume": "Des cortèges lycéens à la journée de lutte du 17 octobre, la mobilisation, portée par une jeunesse qui voit « son avenir se rétrécir », se poursuit. Le chercheur Charif Elalaoui, qui enquête sur le terrain, y constate une fibre écologiste. ",
-      "url": "https://reporterre.net/Cette-jeunesse-en-lutte-ne-compte-pas-lacher-l-affaire",
-      "published_at": "2026-12-04T06:10:00+00:00"
-    },
-    {
-      "id": "a2c98230e7b05ba2",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Que vont devenir les millions de tonnes de bois brûlé cet été ?",
-      "resume": "Trois mois après les incendies de juillet 2026, que deviennent les milliers d'hectares de bois qui ont brûlé ? Dans l'urgence, propriétaires, scieurs et exploitants cherchent à écouler des millions de tonnes de pins dévalués. Saumos (Girond",
-      "url": "https://reporterre.net/Que-vont-devenir-les-millions-de-tonnes-de-bois-brule-cet-ete",
-      "published_at": "2026-12-04T06:05:00+00:00"
-    },
-    {
-      "id": "8523f801212be501",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Aux repas, on évite d'en parler pour ne pas se fâcher » : ce chercheur brise le tabou des essais nucléaires français",
-      "resume": "« Les jeunes générations ne savent rien de cette histoire. » Le chercheur mā'ohi Tamatoa Tepuhiarii transmet la mémoire des essais nucléaires en Polynésie française pour briser le tabou au sein des familles et rendre enfin justice. « À la j",
-      "url": "https://reporterre.net/Aux-repas-on-evite-d-en-parler-pour-ne-pas-se-facher-ce-chercheur-brise-le-tabou-des",
-      "published_at": "2026-12-04T06:00:00+00:00"
     },
     {
       "id": "0816e62a178baa1d",
@@ -495,15 +504,6 @@
       "resume": "Dans un sondage de Cluster 17 pour POLITICO, le maire de Cannes David Lisnard confirme sa percée automnale et semble mordre sur l'électorat RN.",
       "url": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-11-30T04:40:08+00:00"
-    },
-    {
-      "id": "9c74fca32dbfd461",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Décarbonation de l'industrie : les trois quarts du chemin ont déjà été parcourus, mais le plus dur reste à faire - Les Echos",
-      "resume": "Décarbonation de l'industrie : les trois quarts du chemin ont déjà été parcourus, mais le plus dur reste à faire Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUC1HcG1heEtMR2h2XzZxelhUbDdTUUgwTEJCQV9CRU4zTnNtQW10S3gtQzhJSlQzVks1aE41U0ZUX0dITzJucHR0NUlyWkN2dHpJYXlRVGp0TXV4UElvSVd4eXZPQmdLZnVOT2NSeFI0SDZOTnRxQ0ZIMmZhNURsMUhZMTFGSnJUaTlyYUU3cmh1WnlVQmNva1NqTVBYbVM3YkxYLXVseDc0NUtIaVlsVUxDQ1FVTnJlWGdrZjBmbjZMbmx1Mlptbm56eGs0T29ZUm5kZzV1dU4tQlo2ZEVMdzNhS1E1bmc4dTRKMlE0ekdrYTVfWjFlUzV0N093Q0tmZGNRd3ktZ1JOaHlzVnc?oc=5",
-      "published_at": "2026-11-27T15:52:13+00:00"
     },
     {
       "id": "82caaf2e59ada962",
