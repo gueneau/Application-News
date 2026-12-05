@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-04T18:35:50.981921+00:00",
+  "generated_at": "2026-12-05T01:29:13.744375+00:00",
   "items": [
+    {
+      "id": "77a398bc1c1ce7ff",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
+      "resume": "Le ministre du logement a réuni en visioconférence vendredi 4 décembre les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée na",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
+      "published_at": "2026-12-04T20:30:07+00:00"
+    },
+    {
+      "id": "1ba38b2d7b958eec",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Canicules, feux : l'État et ses experts préparent les prochains étés",
+      "resume": "Année la plus chaude jamais mesurée en France, 2026 serait pourtant « plutôt fraîche » dans une France à +4 °C. Au-delà du bilan, l'État, Météo-France et l'ONF ont surtout insisté sur ce qu'il faut changer avant l'été prochain.",
+      "url": "https://www.actu-environnement.com/ae/news/canicule-feux-foret-adaptation-2026-48891.php4#xtor=RSS-6",
+      "published_at": "2026-12-04T19:21:27+00:00"
+    },
+    {
+      "id": "826a98723dc2e58a",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Écologie radicale, Palestine : qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
+      "resume": "Le chercheur, écologiste et militant Andreas Malm a été arrêté et expulsé de France le 4 décembre. Pour ses soutiens, l'affaire marque un dangereux précédent dans la répression des voix écologistes et solidaires de la Palestine, et plus lar",
+      "url": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France",
+      "published_at": "2026-12-04T18:52:51+00:00"
+    },
     {
       "id": "f70e561ad2cc1f4c",
       "source": "Reporterre",
@@ -9,6 +36,15 @@
       "resume": "Dans le Pas-de-Calais, un data center compte brûler autant de gaz qu'une ville comme Lille. Selon l'enquête de Reporterre, la quasi-totalité des projets similaires sollicitent aujourd'hui cette énergie fossile pour accélérer leur implantati",
       "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des",
       "published_at": "2026-12-04T18:24:48+00:00"
+    },
+    {
+      "id": "379f9903d0ec3121",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Réforme des contrats solaires : EDF, TotalEnergies et le Medef demandent à Emmanuel Macron de faire plier Matignon - Les Echos",
+      "resume": "Réforme des contrats solaires : EDF, TotalEnergies et le Medef demandent à Emmanuel Macron de faire plier Matignon Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTW9NY0w5S0JTVzR5bUp3V2Y5YWg1dzdtVUhJR2hRRnlhN0VxZ01mV1VyUFVDM183aUxlbV9IeGpqWVhLYnVETC1BUjkySm5Fa1lPa2FvUzBYMy1Pdl9fdnhTYzdaaGNiXy1ib2xJYjcxbkVzM3ozcUt6SmJ4T2ZQcEdPblo5TDJPNU5aX2dOeEVDNm9QZFZvX1V5LXE1dFdITjVyZE9HR280dmJDUUlYS3llYWlqTVVNY29waGtzQWdhYV91dC1Na0wxVjVWUDVjT0V1VjlYNzRLRzlXZFdaSmUtS0psbWxqbE5XckRlT3BSWExXSU1rUGgtQndvR2R2c0NaOEpFejNMVzdyeTZxUU13?oc=5",
+      "published_at": "2026-12-04T17:05:28+00:00"
     },
     {
       "id": "ca12c4f0d0be8e40",
@@ -200,15 +236,6 @@
       "published_at": "2026-12-04T08:00:00+00:00"
     },
     {
-      "id": "48f4d63fb22ab11d",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
-      "resume": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a suivi le parcours des serveurs lorsqu’ils quittent les centres de données, de l’Ile-de-Fran",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-      "published_at": "2026-12-04T07:00:07+00:00"
-    },
-    {
       "id": "ad98b5a33f626fb2",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -245,15 +272,6 @@
       "published_at": "2026-12-04T05:45:00+00:00"
     },
     {
-      "id": "fbff5892781e2af6",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Andreas Malm arrêté par la police à Paris",
-      "resume": "Une dizaine de policiers ont interpellé l'universitaire suédois Andreas Malm, auteur de « Comment saboter un pipeline », à Paris dans la soirée du jeudi 3 décembre. Cette interpellation intervient à la veille d'une conférence à la Sorbonne.",
-      "url": "https://reporterre.net/Andreas-Malm-arrete-par-la-police-a-Paris",
-      "published_at": "2026-12-03T22:40:16+00:00"
-    },
-    {
       "id": "fc796f93f1649b42",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -270,15 +288,6 @@
       "resume": "Place de l'eau dans les politiques, qualité et quantité de la ressource, financement des services d'eau et d'assainissement, Intercommunalités de France et la FP2E ont sondé les intentions de sept représentants de candidats à la présidentie",
       "url": "https://www.actu-environnement.com/ae/news/intercommunalite-france-fp2e-candidats-presidentielles-2027-propositions-qualite-quantite-financement-48888.php4#xtor=RSS-6",
       "published_at": "2026-12-03T17:21:20+00:00"
-    },
-    {
-      "id": "eda99aa2bf8f87b1",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Appel de Saint-Martin : 34 acteurs unis contre les reculs du Gouvernement",
-      "resume": "Pour la première fois, 34 organisations – collectivités, filières, bailleurs, consommateurs et ONG – font front commun. Avec l'« Appel de Saint-Martin », elles exigent du Gouvernement qu'il cesse de détricoter la transition énergétique.",
-      "url": "https://www.actu-environnement.com/ae/news/appel-saint-martin-coalition-transition-energetique-48886.php4#xtor=RSS-6",
-      "published_at": "2026-12-03T17:13:44+00:00"
     },
     {
       "id": "acb968f499b7f9b4",
@@ -459,15 +468,6 @@
       "resume": "Il n’y a pas que les canicules. Les vagues de froid apparaissent de plus en plus comme la principale menace qui pèse sur l’Europe.",
       "url": "https://www.politico.eu/article/froid-extreme-leurope-simule-une-catastrophe-climatique-dampleur-pour-mieux-sy-preparer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-12-01T17:48:52+00:00"
-    },
-    {
-      "id": "9fdb2522f06200a7",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Lave-linge, boulons et radiateurs : l'Europe acte une avancée majeure en élargissant la taxe carbone à des centaines de produits finis - Les Echos",
-      "resume": "Lave-linge, boulons et radiateurs : l'Europe acte une avancée majeure en élargissant la taxe carbone à des centaines de produits finis Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU0FMdjhQZ0ROa3NUMmhQNkZtdFBaMGc0LUlQTmJvNm9ZXzVCNzZwZFFDZ3NCYnM5aDZtQzVwem1meXdkd2pMMmgzRU81Q3pJaHZ6bHFxSjZxOGx5SGFHRFVIV1ZsRG0tZVd4YlJPT1pTOW43eUhmc24tblFQVGNTNktobldTY3ltY3FDZ29DUkt1cXJtZUsxN2c5LU1ZSlBXSlJXREhBbVp3a2RGdkMyMnU2UmFJYkJkUTFBdjdWdnhqTHFPNlZnRzM2V0piTFpSM25jcXAwYW9mdzVCLUV2R2pyVllkVzB2QkNBUnhUbkFEcUxVMndsREFuZ0tqa2JtLTdpenp3?oc=5",
-      "published_at": "2026-12-01T12:09:13+00:00"
     },
     {
       "id": "913113027ac511ea",
