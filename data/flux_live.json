@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-05T09:38:29.111775+00:00",
+  "generated_at": "2026-12-05T18:33:30.357033+00:00",
   "items": [
+    {
+      "id": "918bfa44f1d97faf",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+      "resume": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
+      "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+      "published_at": "2026-12-05T18:30:10+00:00"
+    },
+    {
+      "id": "47e6401d3fe4f1cf",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’île de Bora Bora parie sur l’énergie thermique des mers pour atteindre sa souveraineté énergétique",
+      "resume": "Le maire de l’île polynésienne vise la construction d’un OTEC, un système de production d’électricité à partir de l’eau froide des profondeurs, d’ici à 2032. Ce système permettrait d’assurer 40 % de la production électrique locale, en compl",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html",
+      "published_at": "2026-12-05T17:00:07+00:00"
+    },
+    {
+      "id": "6593733237558a38",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Métaux critiques : les Vosges révèlent 13 zones prometteuses",
+      "resume": "Premier des cinq chantiers de l'Inventaire des ressources minérales (IRM) à être achevé, le massif des Vosges livre ses résultats. Le BRGM les a présentés le 4 décembre à Sébastien Martin, ministre délégué chargé de l'Industrie. Sur 8 587 k",
+      "url": "https://www.actu-environnement.com/ae/news/metaux-critiques-vosges-inventaire-brgm-48892.php4#xtor=RSS-6",
+      "published_at": "2026-12-05T11:00:03+00:00"
+    },
     {
       "id": "43f495c98302ba0b",
       "source": "Reporterre",
@@ -68,7 +95,7 @@
       "id": "f70e561ad2cc1f4c",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Du gaz pour faire tourner l'IA : « L'industrie des data centers relance l'industrie des fossiles »",
+      "titre": "À cause de l'IA, une ruée vers le gaz fossile débute en France",
       "resume": "Dans le Pas-de-Calais, un data center compte brûler autant de gaz qu'une ville comme Lille. Selon l'enquête de Reporterre, la quasi-totalité des projets similaires sollicitent aujourd'hui cette énergie fossile pour accélérer leur implantati",
       "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des",
       "published_at": "2026-12-04T18:24:48+00:00"
@@ -137,15 +164,6 @@
       "published_at": "2026-12-04T15:08:37+00:00"
     },
     {
-      "id": "ad4cbe76ff6493e9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
-      "resume": "Depuis l’an dernier, le dossier se trouve dans l’impasse diplomatique. Le président du Comité de la protection du milieu marin de l’Organisation maritime internationale a annoncé le report à octobre 2027 de la session extraordinaire nécessa",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
-      "published_at": "2026-12-04T14:07:09+00:00"
-    },
-    {
       "id": "048f8b049a1f405f",
       "source": "Novethic",
       "categorie": "Presse",
@@ -162,15 +180,6 @@
       "resume": "The European Commission announced that it has approved a €2.1 billion state aid program by […]",
       "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
       "published_at": "2026-12-04T13:11:00+00:00"
-    },
-    {
-      "id": "372d6f796f7a179c",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La Suède confrontée à une nouvelle envolée des prix de l’électricité",
-      "resume": "Dans le sud du royaume, les factures atteignent de nouveaux records, alors que le pays peine à résoudre une faille qui crée des goulots d’étranglement dans la distribution entre ses régions et qu’il doit faire face à une baisse de la produc",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html",
-      "published_at": "2026-12-04T13:00:01+00:00"
     },
     {
       "id": "774e32cbc52f8191",
@@ -279,24 +288,6 @@
       "resume": "Mercredi 2 décembre avait lieu à Paris le grand oral de France Industrie avec les principaux candidats à l'élection présidentielle. Devant plus de 200 industriels étaient réunis Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann, Marine",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/debat-presidentielle-propositions-industrie-deregulation-transition-ecologie",
       "published_at": "2026-12-04T05:45:00+00:00"
-    },
-    {
-      "id": "fc796f93f1649b42",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Lire notre dossier d'actu \"Présidentielle 2027 : l'environnement en campagne\"",
-      "resume": "Électrification, nucléaire ou renouvelables, factures d'énergie, financement de l'eau, rénovation des logements, normes environnementales : à quelques mois de la présidentielle, fédérations, associations et experts interpellent les candidat",
-      "url": "https://www.actu-environnement.com/dossier-actu/dossier-actu-presidentielle-136#xtor=RSS-6",
-      "published_at": "2026-12-03T18:40:31+00:00"
-    },
-    {
-      "id": "a9726094e6a33230",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Politique de l'eau : Intercommunalités de France et la FP2E passent au crible les intentions de sept candidats",
-      "resume": "Place de l'eau dans les politiques, qualité et quantité de la ressource, financement des services d'eau et d'assainissement, Intercommunalités de France et la FP2E ont sondé les intentions de sept représentants de candidats à la présidentie",
-      "url": "https://www.actu-environnement.com/ae/news/intercommunalite-france-fp2e-candidats-presidentielles-2027-propositions-qualite-quantite-financement-48888.php4#xtor=RSS-6",
-      "published_at": "2026-12-03T17:21:20+00:00"
     },
     {
       "id": "acb968f499b7f9b4",
@@ -720,6 +711,15 @@
       "resume": "Le 4 juin dernier, l’Assemblée Générale de la FEP était organisée par le SPENRA à Lyon. Près de 200 chefs d’entreprises et représentants ont participé à cet évènement convivial et riche d’informations. Vincent Fischer, Président du SPENRA e",
       "url": "https://www.federation-proprete.com/retours-ag-de-la-fep-2026/",
       "published_at": "2026-07-20T10:36:40+00:00"
+    },
+    {
+      "id": "6bbee6a77e90f346",
+      "source": "Fédération de la Propreté",
+      "categorie": "Presse",
+      "titre": "La FEP dévoile les 26 propositions de son Livre Bleu 2026",
+      "resume": "La Fédération des entreprises de propreté (FEP) publie une nouvelle édition de son Livre Bleu, qui rassemble cette année 26 propositions destinées à répondre aux enjeux économiques et sociaux du secteur. Fruit du travail collectif des chamb",
+      "url": "https://www.federation-proprete.com/la-fep-devoile-les-26-propositions-de-son-livre-bleu-2026/",
+      "published_at": "2026-03-17T13:58:52+00:00"
     }
   ]
 }
