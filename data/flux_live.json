@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-06T00:42:34.397640+00:00",
+  "generated_at": "2026-12-06T08:26:28.425359+00:00",
   "items": [
+    {
+      "id": "9746f943578c96a3",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "ESG Today: Week in Review",
+      "resume": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG […]",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-286",
+      "published_at": "2026-12-06T08:15:00+00:00"
+    },
+    {
+      "id": "9d5b380c607173a5",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
+      "resume": "Dans un village ravagé par le feu, habitants et sylviculteurs se réunissent en ateliers sur l'avenir de la forêt, sans attendre les pouvoirs publics. S'il n'est pas facile d'accorder les violons, des idées émergent. Le Porge (Gironde), repo",
+      "url": "https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l",
+      "published_at": "2026-12-06T06:00:00+00:00"
+    },
+    {
+      "id": "6b666b94ab41a4c1",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
+      "resume": "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chron",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
+      "published_at": "2026-12-06T04:45:08+00:00"
+    },
+    {
+      "id": "f648372575978f09",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Plongée dans les entrailles des tortues de mer : un photographe documente l’ampleur de la pollution des océans",
+      "resume": "Le photographe Samuel Bollendorff a répertorié les déchets plastiques retrouvés dans le ventre des tortues de l’île de La Réunion. Un sinistre tableau de la pollution des océans et de ses conséquences sur la faune marine.",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/plongee-dans-les-entrailles-des-tortues-de-mer-un-photographe-documente-l-ampleur-de-la-pollution-des-oceans_6818769_4500055.html",
+      "published_at": "2026-12-06T04:30:29+00:00"
+    },
     {
       "id": "918bfa44f1d97faf",
       "source": "Le Monde Planète",
@@ -137,24 +173,6 @@
       "published_at": "2026-12-04T16:30:57+00:00"
     },
     {
-      "id": "fbf550d5b1f272a0",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Le Téléthon veut nos larmes, pas nos revendications » : pourquoi ils et elles disent stop",
-      "resume": "Plusieurs collectifs de personnes handicapées s'opposent au Téléthon, accusé d'entretenir une représentation misérabiliste du handicap. Plus que de la charité et de la pitié, ils demandent que l'État leur donne des droits. « On me filmait s",
-      "url": "https://reporterre.net/Le-Telethon-veut-nos-larmes-pas-nos-revendications-pourquoi-les-militants-antivalidistes-disent-stop-au-marathon-du-handicap",
-      "published_at": "2026-12-04T15:46:26+00:00"
-    },
-    {
-      "id": "73de41decd2a7e95",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
-      "resume": "Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs conditions de travail et plus de moyens.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
-      "published_at": "2026-12-04T15:37:11+00:00"
-    },
-    {
       "id": "67f4d5269d3a4c6e",
       "source": "GreenUnivers",
       "categorie": "Climat",
@@ -162,15 +180,6 @@
       "resume": "Le développeur-producteur Valeco, filiale française de l’énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de L’article Valeco prépa",
       "url": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
       "published_at": "2026-12-04T15:23:08+00:00"
-    },
-    {
-      "id": "44b4c4a83f0825dc",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
-      "resume": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au cours des prochains mois.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
-      "published_at": "2026-12-04T15:08:37+00:00"
     },
     {
       "id": "048f8b049a1f405f",
@@ -333,15 +342,6 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/reaction-du-shift-scenarios-rte-maj2026/",
       "published_at": "2026-12-03T15:12:46+00:00"
-    },
-    {
-      "id": "c019731117c7fcfe",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "SEC Says Investment Advisers Not Required to Vote Proxies if Clients Agree",
-      "resume": "The U.S. Securities and Exchange Commission announced the release of new guidance for investment advisers […]",
-      "url": "https://www.esgtoday.com/sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree/?utm_source=rss&utm_medium=rss&utm_campaign=sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree",
-      "published_at": "2026-12-03T14:07:50+00:00"
     },
     {
       "id": "ad92db8b7c7c64a1",
