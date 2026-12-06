@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-06T08:26:28.425359+00:00",
+  "generated_at": "2026-12-06T17:21:37.438600+00:00",
   "items": [
+    {
+      "id": "9c02e4f548d93528",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
+      "resume": "Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare. Mais le nouvel accord sanitaire conclu entre Londres et Bruxelles supprime c",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
+      "published_at": "2026-12-06T16:00:23+00:00"
+    },
+    {
+      "id": "d4aa25363686531b",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves",
+      "resume": "Le collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côte d’Azur ont déposé, samedi, un recours devant la cour administrative d’appel de Marseille",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html",
+      "published_at": "2026-12-06T15:50:51+00:00"
+    },
+    {
+      "id": "2862db00acdca096",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+      "resume": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets enviro",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+      "published_at": "2026-12-06T11:00:04+00:00"
+    },
     {
       "id": "9746f943578c96a3",
       "source": "ESG Today",
@@ -26,7 +53,7 @@
       "titre": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
       "resume": "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chron",
       "url": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
-      "published_at": "2026-12-06T04:45:08+00:00"
+      "published_at": "2026-12-06T04:45:05+00:00"
     },
     {
       "id": "f648372575978f09",
@@ -45,15 +72,6 @@
       "resume": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
       "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
       "published_at": "2026-12-05T18:30:10+00:00"
-    },
-    {
-      "id": "47e6401d3fe4f1cf",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’île de Bora Bora parie sur l’énergie thermique des mers pour atteindre sa souveraineté énergétique",
-      "resume": "Le maire de l’île polynésienne vise la construction d’un OTEC, un système de production d’électricité à partir de l’eau froide des profondeurs, d’ici à 2032. Ce système permettrait d’assurer 40 % de la production électrique locale, en compl",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html",
-      "published_at": "2026-12-05T17:00:07+00:00"
     },
     {
       "id": "6593733237558a38",
@@ -90,24 +108,6 @@
       "resume": "Mise en service le 6 novembre 2026, l'autoroute A69 est très peu fréquentée et déjà critiquée. Entre un prix du péage jugé exorbitant et des itinéraires gratuits dégradés, élus, riverains et agriculteurs dénoncent un « fiasco ». Soual (Tarn",
       "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69",
       "published_at": "2026-12-05T06:00:00+00:00"
-    },
-    {
-      "id": "0a5260d1b7569e53",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
-      "resume": "Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêcheurs appellent à mieux protéger les rivières face au changement climatique.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
-      "published_at": "2026-12-05T05:00:32+00:00"
-    },
-    {
-      "id": "77a398bc1c1ce7ff",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
-      "resume": "Le ministre du logement a réuni en visioconférence, vendredi 4 décembre, les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée ",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
-      "published_at": "2026-12-04T20:30:03+00:00"
     },
     {
       "id": "1ba38b2d7b958eec",
