@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:17.056542+00:00",
+  "generated_at": "2026-12-07T04:29:02.832762+00:00",
   "items": [
     {
       "id": "3ab0d2e8b75f9b20",
@@ -407,6 +407,15 @@
       "published_at": "2026-12-02T11:26:22+00:00"
     },
     {
+      "id": "49e5b0f9dc9b2df2",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "TotalEnergies rachète, à bon compte, le solaire allemand en faillite - Les Echos",
+      "resume": "TotalEnergies rachète, à bon compte, le solaire allemand en faillite Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS19VLTVxQ2Ywc2RvVDRGVzlZSV9haXpqRkQwVUJSZWJ1d2pwWjNjaHhUTTM0UUQ2WFA2NTRZQU80MlIzYkRTQlFPNWtwNGRESEVYRFpucHpINDRqcXlYMXVQOEttdEhDNVQ2c2xnd1pqVGw5OFZmSk1Hd3FNZHNUeWdNTGMwZDJlSlNyNmV4UVpXSG1BNHp5anRUcWlFMnJfbWJaM3BvcE9OLXRlS05YTks1SWlkSG9hVW5XUTZSRHFqN0JKNmtKNVFteFdDUWtRZmtGZXJ3?oc=5",
+      "published_at": "2026-12-02T11:02:00+00:00"
+    },
+    {
       "id": "0b58485afb59d1d0",
       "source": "Haut Conseil pour le Climat",
       "categorie": "Climat",
@@ -443,15 +452,6 @@
       "published_at": "2026-12-02T10:32:07+00:00"
     },
     {
-      "id": "d24f7ad12a846ed3",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Budget 2027 : le gouvernement veut donner un nouveau souffle à l'éolien en mer, mais laisse le solaire dans le brouillard - Les Echos",
-      "resume": "Budget 2027 : le gouvernement veut donner un nouveau souffle à l'éolien en mer, mais laisse le solaire dans le brouillard Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQlJqZkJVYmF4c0d5QkotaEotZ3hlTlBucWw0MTJRYjJ1dFA0R3pxQmhmbUxsUGpiWGZYX3dLNExtaTY3d2xYTUJTbUZsMjZmNk5LLUpYcXlfdk9pcEpQSE1iZ0l1STNoZXBGekF0dkJUOGVsRkJnZlByNkFNYlh1R0J4ZTBFd3dUY2FiOXJRYXBxVUItNW5PLURoVmhmQkxuUU85Y3Y1QWVGTVVtRTVBaVF4dWZTaTdvMGdqYzFZXzRXUV9QYUh4U0NxWGx2Q1UyeWxSLXpLeTJUVWtWZUQySWhNSWFGTmlRS2pobWI0bEJvUVVWTkNWcm0wVDBIQWhJWFRsVjZsZS10eFdvWlQ1LVhXLXIzVk5OX2c?oc=5",
-      "published_at": "2026-12-02T05:10:08+00:00"
-    },
-    {
       "id": "129a839712004862",
       "source": "Politico Energy EU",
       "categorie": "Réglementation",
@@ -477,6 +477,15 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/quel-chauffage-veulent-les-francais/",
       "published_at": "2026-12-01T04:00:09+00:00"
+    },
+    {
+      "id": "156f586ffb6a048a",
+      "source": "Politico Energy EU",
+      "categorie": "Réglementation",
+      "titre": "A Matignon, Vincent Tejedor électrifie la France et l’ambiance",
+      "resume": "Secrétaire général à la planification écologique depuis septembre, le chef du pôle vert à Matignon est un “soldat” de l’électrification aux méthodes fortes, et souvent pointées du doigt.",
+      "url": "https://www.politico.eu/article/a-matignon-vincent-tejedor-electrifie-la-france-et-lambiance/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published_at": "2026-11-30T19:26:33+00:00"
     },
     {
       "id": "ef672327c2509f97",
@@ -585,15 +594,6 @@
       "resume": "En l’absence de mention des énergies fossiles et du fait d’une faible ambition climatique, l’UE a refusé de soutenir la déclaration finale de la COP31. Cette conclusion, imputable aussi à une double présidence pas suffisamment efficace, ill",
       "url": "https://www.contexte.com/fr/article/energie/objectifs-modele-leadership-quelles-lecons-tirer-de-la-cop31_286169?source=rss",
       "published_at": "2026-11-24T07:00:00+00:00"
-    },
-    {
-      "id": "7db378e4e5943c1a",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "COP31 : l’accord capote sur fond de désaccord sur les énergies fossiles",
-      "resume": "Les négociations n’ont pas réussi à aboutir sur un accord malgré les avertissements concernant un réchauffement climatique galopant.",
-      "url": "https://www.politico.eu/article/cop31-laccord-capote-sur-fond-de-desaccord-sur-les-energies-fossiles/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-11-22T13:54:46+00:00"
     },
     {
       "id": "36bb7136175d56fb",
