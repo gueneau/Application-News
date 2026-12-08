@@ -1,6 +1,132 @@
 {
-  "generated_at": "2026-12-07T16:00:20.790284+00:00",
+  "generated_at": "2026-12-08T04:53:58.791491+00:00",
   "items": [
+    {
+      "id": "3fdd53f0b9e305ad",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+      "resume": "L’exposition aux contaminants alimentaires issus des procédés de transformation ou des emballages, est associée à un risque accru de maladies chroniques comme l’hypertension ou le diabète de type 2, selon une étude française.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+      "published_at": "2026-12-08T04:00:15+00:00"
+    },
+    {
+      "id": "260f703eee528fa2",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Sécheresse en France : va-t-on manquer d’eau ?",
+      "resume": "Le pays connaît une sécheresse historique dont les conséquences se font encore sentir au cœur de l’automne. Les écosystèmes et les activités humaines ont été mis à rude épreuve. Dans ce podcast, Léa Sanchez, spécialiste de l’eau au « Monde ",
+      "url": "https://www.lemonde.fr/podcasts/article/2026/12/08/secheresse-en-france-va-t-on-manquer-d-eau_6819323_5463015.html",
+      "published_at": "2026-12-08T04:00:15+00:00"
+    },
+    {
+      "id": "9c2a886844070fe3",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Nucléaire : la Commission européenne entend valider l’aide de l’Etat français à EDF pour six réacteurs EPR2",
+      "resume": "Jamais Bruxelles n’avait autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
+      "published_at": "2026-12-08T00:10:30+00:00"
+    },
+    {
+      "id": "31bb7af23f848692",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros",
+      "resume": "La ministre de la transition écologique a annoncé, lundi, un plan sur cinq ans, sans crédits budgétaires supplémentaires pour 2027 et tributaire des résultats des échéances électorales de l’année à venir.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/07/adaptation-au-changement-climatique-le-tour-de-passe-passe-du-gouvernement-pour-afficher-un-plan-a-50-milliards-d-euros_6819170_3244.html",
+      "published_at": "2026-12-07T19:53:00+00:00"
+    },
+    {
+      "id": "4b95a20c49005673",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+      "resume": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prom",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
+      "published_at": "2026-12-07T18:46:15+00:00"
+    },
+    {
+      "id": "8554902d9b9e2171",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Après la canicule, de nouvelles mesures pour permettre à la France de s'adapter",
+      "resume": "Logements, écoles, hôpitaux, eau, forêts, etc. Face aux canicules et incendies de l'été 2026, la ministre Monique Barbut présente quinze mesures pour accélérer l'adaptation climatique de la France, mobilisant 50 milliards d'euros sur cinq a",
+      "url": "https://www.actu-environnement.com/ae/news/adaptation-climatique-pnacc-mesures-financement-monique-barbut-48899.php4#xtor=RSS-6",
+      "published_at": "2026-12-07T17:04:14+00:00"
+    },
+    {
+      "id": "afbe7f8e0d66a5dd",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "La Conférence des Nations unies sur l'eau douce s'ouvre à Abou Dhabi",
+      "resume": "Après New York en 2023, c'est désormais Abou Dhabi qui accueillera la conférence des Nations unies sur l'eau. Dans un contexte de tensions sur la ressource, le dialogue entre États est capital. Reste à voir si le rendez-vous sera à la haute",
+      "url": "https://www.actu-environnement.com/ae/news/conference-nations-unis-eau-douce-abou-dhabi-ouverture-48898.php4#xtor=RSS-6",
+      "published_at": "2026-12-07T17:03:26+00:00"
+    },
+    {
+      "id": "28549755f24f6544",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’électricité au plus haut de l’année, à l’inverse des stocks de gaz [Marchés]",
+      "resume": "L’équilibre du système électrique est mis à rude épreuve. Les prix spot ont atteint en France leur plus haut niveau depuis le début de l’année : en moyenne à 285 €/MWh la semaine dernière avec un pic à 397 €/MWh le 4 décembre, « journée la ",
+      "url": "https://www.greenunivers.com/2026/12/lelectricite-au-plus-haut-de-lannee-a-linverse-des-stocks-de-gaz-marches-440854/",
+      "published_at": "2026-12-07T16:52:36+00:00"
+    },
+    {
+      "id": "5caa8ab9add6324f",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Alpiq conclut plusieurs PPA avec de plus petits acheteurs",
+      "resume": "Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont L’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUniv",
+      "url": "https://www.greenunivers.com/2026/12/alpiq-conclut-plusieurs-ppa-avec-de-plus-petits-acheteurs-440888/",
+      "published_at": "2026-12-07T16:49:18+00:00"
+    },
+    {
+      "id": "6ebb40e308e71f36",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Eolien en mer : la révision des contrats est un enjeu pour RTE",
+      "resume": "« On réduit la contribution nette au budget de l’Etat de ces appels d’offres pour tenir compte de l’augmentation des coûts », générée notamment par la guerre en Ukraine. C’est ainsi que L’article Eolien en mer : la révision des contrats est",
+      "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-contrats-est-un-enjeu-pour-rte-440821/",
+      "published_at": "2026-12-07T16:36:48+00:00"
+    },
+    {
+      "id": "8c1b0a9bae834811",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Neva Process prépare la première usine de recyclage industriel en France",
+      "resume": "Explorées depuis plusieurs années, les alternatives à l'enfouissement des déchets amiantés tardent à prendre forme. Dans ce contexte, Neva Process prépare sa percée opérationnelle avec l'implantation d'une première unité industrielle de rec",
+      "url": "https://www.actu-environnement.com/ae/news/neva-process-detruit-fibres-amiante-dans-dechets-avec-charges-minerales-48893.php4#xtor=RSS-6",
+      "published_at": "2026-12-07T16:21:58+00:00"
+    },
+    {
+      "id": "93595a9efc6d4fe3",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "TSE s’apprête à licencier les deux tiers de ses salariés",
+      "resume": "Exclusif — Le développeur photovoltaïque TSE a annoncé en fin de semaine dernière un plan de licenciements à ses salariés. Plus de L’article TSE s’apprête à licencier les deux tiers de ses salariés est apparu en premier sur GreenUnivers .",
+      "url": "https://www.greenunivers.com/2026/12/tse-sapprete-a-licencier-les-deux-tiers-de-ses-salaries-440853/",
+      "published_at": "2026-12-07T16:19:46+00:00"
+    },
+    {
+      "id": "6abd934d0dd02736",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "La révision d'un PLU annulée pour défaut d'évaluation environnementale malgré la dispense de la MRAe",
+      "resume": "Par une décision du 24 novembre 2026, la cour administrative d'appel de Versailles a annulé la révision du plan local d'urbanisme (PLU) de la commune de Septeuil (Yvelines) pour défaut d'évaluation environnementale. Le conseil municipal ava",
+      "url": "https://www.actu-environnement.com/ae/news/plu-revision-annulation-evaluation-environnementale-mrae-48897.php4#xtor=RSS-6",
+      "published_at": "2026-12-07T16:14:52+00:00"
+    },
+    {
+      "id": "ce48104fcc468d98",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
+      "resume": "Les participants à Un Commun accord, l'assemblée citoyenne lancée par Jean-Marc Jancovici, décrivent une expérience passionnante mais craignent que leurs travaux ne soient pas pris en compte par les politiques. Paris (reportage) La configur",
+      "url": "https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores",
+      "published_at": "2026-12-07T16:07:00+00:00"
+    },
     {
       "id": "7bdcbb6d879268dd",
       "source": "GreenUnivers",
@@ -41,8 +167,8 @@
       "id": "ce145eaf01b5934d",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Une usine de pesticides mise à l'arrêt par 200 militants dans le Gard",
-      "resume": "Deux cents personnes ont bloqué l'usine de Syngenta, dans le Gard lundi 7 décembre, à l'appel de trois organisations. Le but, dénoncer la production de produits cancérogènes et leur utilisation massive dans l'agriculture. Lundi 7 décembre a",
+      "titre": "Une usine de pesticides mise à l'arrêt par 200 militants",
+      "resume": "200 personnes ont bloqué l'usine de Syngenta, dans le Gard lundi 7 décembre, à l'appel de trois organisations. Le but, dénoncer la production de produits cancérogènes et leur utilisation massive dans l'agriculture. Lundi 7 décembre au matin",
       "url": "https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard",
       "published_at": "2026-12-07T15:05:40+00:00"
     },
@@ -69,7 +195,7 @@
       "source": "GreenUnivers",
       "categorie": "Climat",
       "titre": "Présidentielle : l’état-major « énergie » de David Lisnard",
-      "resume": "Nucléaire, hydroélectricité, énergies renouvelables, géothermie, prix de l’électricité. Plus le candidat à l’élection présidentielle David Lisnard avance dans les sondages, plus son programme est attendu. GreenUnivers publie une analyse en ",
+      "resume": "Article modifié le 07/12/2026* Nucléaire, hydroélectricité, énergies renouvelables, géothermie, prix de l’électricité. Plus le candidat à l’élection présidentielle David Lisnard avance dans les sondages, plus son programme est attendu. Gree",
       "url": "https://www.greenunivers.com/2026/12/presidentielle-letat-major-energie-de-david-lisnard-440767/",
       "published_at": "2026-12-07T14:35:23+00:00"
     },
@@ -81,24 +207,6 @@
       "resume": "L'Agence bio de nouveau sur la sellette. Lors de la discussion sur le budget 2027, le 4 décembre, les sénateurs ont adopté un amendement supprimant le budget de fonctionnement 2027 de l'agence, qui promeut l'agriculture sans pesticides. Pro",
       "url": "https://reporterre.net/L-Agence-bio-pourrait-ne-plus-etre-en-mesure-de-payer-ses-salaries",
       "published_at": "2026-12-07T14:04:44+00:00"
-    },
-    {
-      "id": "67c9ada132da261d",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Le chiffre du jour : 5,2 milliards d'euros",
-      "resume": "C'est le montant que la Commission européenne met à disposition des technologies propres, à travers cinq nouveaux appels à projets du Fonds pour l'innovation, financé par les recettes du marché carbone européen (SEQE-UE). Dans le détail : 3",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1853.html#xtor=RSS-6",
-      "published_at": "2026-12-07T13:53:27+00:00"
-    },
-    {
-      "id": "5a24d764f31d6bf9",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'OMI renvoie à 2027 les négociations sur son cadre « zéro émission nette »",
-      "resume": "Le rendez-vous de décembre n'aura pas permis de trancher. Les États membres de l'Organisation maritime internationale (OMI) se sont réunis à Londres du 30 novembre au 4 décembre, pour la 85e session du Comité de la protection du milieu mari",
-      "url": "https://www.actu-environnement.com/ae/news/omi-mepc-negociations-emissions-maritimes-48894.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T13:43:43+00:00"
     },
     {
       "id": "e8bef0338a1eba31",
@@ -182,15 +290,6 @@
       "published_at": "2026-12-07T11:00:09+00:00"
     },
     {
-      "id": "54fdae752e06a5c9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
-      "resume": "Les factures d’électricité et de gaz des entreprises britanniques sont parmi les plus élevées au monde. Cela les oblige à reporter des investissements et à licencier du personnel. Certaines songent à la délocalisation.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
-      "published_at": "2026-12-07T10:00:13+00:00"
-    },
-    {
       "id": "06707358c066510c",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -200,33 +299,6 @@
       "published_at": "2026-12-07T08:05:53+00:00"
     },
     {
-      "id": "62d43ff8ef7e1fa6",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Mégots : cartographie et nudges pour une prévention adaptée à chaque territoire",
-      "resume": "",
-      "url": "https://www.actu-environnement.com/ae/pdt/alcome-megots-cartographie-nudges-prevention-territoire-hotspot-1515.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T08:00:00+00:00"
-    },
-    {
-      "id": "24dfc71f54b1f1ff",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
-      "resume": "Ecoles, hôpitaux, logements, transports, forêts : la ministre de la transition écologique esquisse dans « Le Parisien » les contours d’un plan sur cinq ans pour adapter la France à la montée des températures.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html",
-      "published_at": "2026-12-07T07:06:24+00:00"
-    },
-    {
-      "id": "a24f3cfdc3a9b7c0",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
-      "resume": "En milieu rural, dans un contexte d'inflation, de nombreuses personnes cultivent des légumes dans un potager. Une manière de reprendre du pouvoir sur un budget contraint, et d'améliorer son niveau de vie. La Réole (Gironde), reportage « Vou",
-      "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
-      "published_at": "2026-12-07T06:05:00+00:00"
-    },
-    {
       "id": "3732f2a0c042fdf6",
       "source": "Novethic",
       "categorie": "Presse",
@@ -234,33 +306,6 @@
       "resume": "Dans quelques jours, le groupe LDC, leader européen et français de la volaille, devra aiguiser ses arguments devant le juge au sujet du nouveau logo qu’il vient de lancer. LDC, ce nom ne vous dit peut-être rien, mais ses produits sont ultra",
       "url": "https://www.novethic.fr/environnement/biodiversite/turbopoulets-le-double-discours-de-ldc-sur-le-bien-etre-animal-devant-la-justice",
       "published_at": "2026-12-07T06:00:00+00:00"
-    },
-    {
-      "id": "e4cfb8c68ea8b034",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dix-huit idées de cadeaux de Noël qui durent toute la vie (ou presque)",
-      "resume": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/07/dix-huit-idees-de-cadeaux-de-noel-qui-durent-toute-la-vie-ou-presque_6819068_3244.html",
-      "published_at": "2026-12-07T05:00:03+00:00"
-    },
-    {
-      "id": "3ab0d2e8b75f9b20",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
-      "resume": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement ",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
-      "published_at": "2026-12-06T19:00:05+00:00"
-    },
-    {
-      "id": "9c02e4f548d93528",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
-      "resume": "Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare. Mais le nouvel accord sanitaire conclu entre Londres et Bruxelles supprime c",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
-      "published_at": "2026-12-06T16:00:23+00:00"
     },
     {
       "id": "9746f943578c96a3",
@@ -275,28 +320,10 @@
       "id": "379f9903d0ec3121",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Réforme des contrats solaires : EDF, TotalEnergies et le Medef demandent à Emmanuel Macron de faire plier Matignon - Les Echos",
-      "resume": "Réforme des contrats solaires : EDF, TotalEnergies et le Medef demandent à Emmanuel Macron de faire plier Matignon Les Echos",
+      "titre": "Réforme des contrats solaires : le Sénat désavoue le gouvernement - Les Echos",
+      "resume": "Réforme des contrats solaires : le Sénat désavoue le gouvernement Les Echos",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTW9NY0w5S0JTVzR5bUp3V2Y5YWg1dzdtVUhJR2hRRnlhN0VxZ01mV1VyUFVDM183aUxlbV9IeGpqWVhLYnVETC1BUjkySm5Fa1lPa2FvUzBYMy1Pdl9fdnhTYzdaaGNiXy1ib2xJYjcxbkVzM3ozcUt6SmJ4T2ZQcEdPblo5TDJPNU5aX2dOeEVDNm9QZFZvX1V5LXE1dFdITjVyZE9HR280dmJDUUlYS3llYWlqTVVNY29waGtzQWdhYV91dC1Na0wxVjVWUDVjT0V1VjlYNzRLRzlXZFdaSmUtS0psbWxqbE5XckRlT3BSWExXSU1rUGgtQndvR2R2c0NaOEpFejNMVzdyeTZxUU13?oc=5",
       "published_at": "2026-12-04T17:05:28+00:00"
-    },
-    {
-      "id": "83a8201c29bdf969",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Eolien en mer : la révision des tarifs souhaitée par EDF fait des envieux",
-      "resume": "Mise à jour le 04/12/2026 : dépôt d’un nouvel amendement par le sénateur Michel Canévet*Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation d",
-      "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-tarifs-souhaitee-par-edf-fait-des-envieux-440647/",
-      "published_at": "2026-12-04T16:30:57+00:00"
-    },
-    {
-      "id": "67f4d5269d3a4c6e",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Valeco prépare une première grosse batterie, de trois heures",
-      "resume": "Le développeur-producteur Valeco, filiale française de l’énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de L’article Valeco prépa",
-      "url": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
-      "published_at": "2026-12-04T15:23:08+00:00"
     },
     {
       "id": "048f8b049a1f405f",
@@ -315,24 +342,6 @@
       "resume": "Fini les résolutions ESG aux assemblées générales américaines ? La proposition de la Securities and exchange commission (SEC) d’abroger la règle sur les dépôts de résolutions actionnariales entre dans sa dernière ligne droite, après la fin ",
       "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/democratie-actionnariale-vent-de-revolte-des-investisseurs-contre-la-sec",
       "published_at": "2026-12-04T11:24:31+00:00"
-    },
-    {
-      "id": "a989fc8dfd32c342",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’agenda de la transition énergétique",
-      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-286-440634/",
-      "published_at": "2026-12-04T10:44:14+00:00"
-    },
-    {
-      "id": "d945beedbffed9ac",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Tarif d’achat hydro « H16 » et chaudières industrielles « hybrides » au programme du CSE",
-      "resume": "Cinq textes figurent pour le moment au programme de la séance du Conseil supérieur de l’énergie (CSE) le 17 décembre. Un projet d’arrêté met fin au complément de rémunération dit H16 pour la petite hydroélectricité institué en 2016. L’autor",
-      "url": "https://www.greenunivers.com/2026/12/tarif-dachat-hydro-h16-et-chaudieres-industrielles-hybrides-au-programme-du-cse-440606/",
-      "published_at": "2026-12-04T10:39:19+00:00"
     },
     {
       "id": "097ab06e766e824c",
@@ -389,15 +398,6 @@
       "published_at": "2026-12-03T09:53:45+00:00"
     },
     {
-      "id": "de59177d0fca23ae",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Les énergies renouvelables vont revenir sur le devant de la scène » : Arkolia décroche un financement de 150 millions d'euros et se diversifie - Les Echos",
-      "resume": "« Les énergies renouvelables vont revenir sur le devant de la scène » : Arkolia décroche un financement de 150 millions d'euros et se diversifie Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSWVqS0picWo3U1p2NkI2UHkwSGtZOTJhdTBCenVrNl8ycEZ4b2llMGh4UmZobk94dGZMMnV0S2pNODU3bGQtZTBoanBhcWxaSjJxT2FrNktCMllnOVpmdTF4anlBX2dNMENDdUtkeWJCUVhJb2RvZTBvMXVoLUQtdzZMemJQeW1YUU9ybGhDY245YmRjc21lZExBZVBoQ1JXSXZvVjA5Q01iZ0RsM25Rb0ZIbFRtRTVJWThFMGd3Z0g5Rjg1SWpTMGZIWl9nbU5kbGdNWEM3aTk4OEVxZ1BFelFoUURKeDFNbmxiWl9tbG1xS3otNlRmQm0zRlFDSnJtZnIwVWVCV1JfbnVnRXBYYjdHd2FoRU84OUVZ?oc=5",
-      "published_at": "2026-12-03T08:16:54+00:00"
-    },
-    {
       "id": "2182ca64ef1e0f54",
       "source": "France Stratégie",
       "categorie": "Climat",
@@ -414,6 +414,15 @@
       "resume": "Stagiaire « Analyse des politiques liées à la circularité matière et à la gestion des déchets » pour le Haut conseil pour le climat Le Haut conseil pour le climat recrute un(e) stagiaire « Analyse des politiques liées à la circularité matiè",
       "url": "https://www.strategie-plan.gouv.fr/offres-demploi/stagiaire-analyse-des-politiques-liees-la-circularite-matiere-et-la-gestion-des",
       "published_at": "2026-12-02T11:26:22+00:00"
+    },
+    {
+      "id": "49e5b0f9dc9b2df2",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "TotalEnergies rachète, à bon compte, le solaire allemand en faillite - Les Echos",
+      "resume": "TotalEnergies rachète, à bon compte, le solaire allemand en faillite Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS19VLTVxQ2Ywc2RvVDRGVzlZSV9haXpqRkQwVUJSZWJ1d2pwWjNjaHhUTTM0UUQ2WFA2NTRZQU80MlIzYkRTQlFPNWtwNGRESEVYRFpucHpINDRqcXlYMXVQOEttdEhDNVQ2c2xnd1pqVGw5OFZmSk1Hd3FNZHNUeWdNTGMwZDJlSlNyNmV4UVpXSG1BNHp5anRUcWlFMnJfbWJaM3BvcE9OLXRlS05YTks1SWlkSG9hVW5XUTZSRHFqN0JKNmtKNVFteFdDUWtRZmtGZXJ3?oc=5",
+      "published_at": "2026-12-02T11:02:23+00:00"
     },
     {
       "id": "0b58485afb59d1d0",
@@ -711,15 +720,6 @@
       "resume": "Le 4 juin dernier, l’Assemblée Générale de la FEP était organisée par le SPENRA à Lyon. Près de 200 chefs d’entreprises et représentants ont participé à cet évènement convivial et riche d’informations. Vincent Fischer, Président du SPENRA e",
       "url": "https://www.federation-proprete.com/retours-ag-de-la-fep-2026/",
       "published_at": "2026-07-20T10:36:40+00:00"
-    },
-    {
-      "id": "6bbee6a77e90f346",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "La FEP dévoile les 26 propositions de son Livre Bleu 2026",
-      "resume": "La Fédération des entreprises de propreté (FEP) publie une nouvelle édition de son Livre Bleu, qui rassemble cette année 26 propositions destinées à répondre aux enjeux économiques et sociaux du secteur. Fruit du travail collectif des chamb",
-      "url": "https://www.federation-proprete.com/la-fep-devoile-les-26-propositions-de-son-livre-bleu-2026/",
-      "published_at": "2026-03-17T13:58:52+00:00"
     }
   ]
 }
