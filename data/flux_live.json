@@ -1,50 +1,293 @@
 {
-  "generated_at": "2026-12-08T04:53:58.791491+00:00",
+  "generated_at": "2026-12-08T16:08:21.685266+00:00",
   "items": [
     {
-      "id": "3fdd53f0b9e305ad",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
-      "resume": "L’exposition aux contaminants alimentaires issus des procédés de transformation ou des emballages, est associée à un risque accru de maladies chroniques comme l’hypertension ou le diabète de type 2, selon une étude française.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
-      "published_at": "2026-12-08T04:00:15+00:00"
+      "id": "be1cf7f7b262b70e",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Présidentielle : les premiers repères du programme « énergie » de David Lisnard",
+      "resume": "Après un premier article sur l’équipe d’experts de l’énergie qui entoure David Lisnard, maire de Cannes et candidat à l’élection présidentielle, GreenUnivers dispose de quelques précisions sur le travail rendu par leur groupe de travail (GT",
+      "url": "https://www.greenunivers.com/2026/12/presidentielle-les-premiers-reperes-du-programme-energie-de-david-lisnard-441018/",
+      "published_at": "2026-12-08T16:02:05+00:00"
     },
     {
-      "id": "260f703eee528fa2",
-      "source": "Le Monde Planète",
+      "id": "e5f11a7fc0f3cf6f",
+      "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Sécheresse en France : va-t-on manquer d’eau ?",
-      "resume": "Le pays connaît une sécheresse historique dont les conséquences se font encore sentir au cœur de l’automne. Les écosystèmes et les activités humaines ont été mis à rude épreuve. Dans ce podcast, Léa Sanchez, spécialiste de l’eau au « Monde ",
-      "url": "https://www.lemonde.fr/podcasts/article/2026/12/08/secheresse-en-france-va-t-on-manquer-d-eau_6819323_5463015.html",
-      "published_at": "2026-12-08T04:00:15+00:00"
+      "titre": "« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines",
+      "resume": "Deux ans après la chute du régime Assad, l'heure est à la reconstruction. Alors que le gouvernement veut attirer des projets immobiliers de luxe et en béton, des Syriens misent sur les maisons traditionnelles en terre, plus résilientes. Ale",
+      "url": "https://reporterre.net/Elles-me-protegent-du-froid-ils-font-revivre-les-maisons-en-argile-au-milieu-des-ruines",
+      "published_at": "2026-12-08T15:57:53+00:00"
     },
     {
-      "id": "9c2a886844070fe3",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Nucléaire : la Commission européenne entend valider l’aide de l’Etat français à EDF pour six réacteurs EPR2",
-      "resume": "Jamais Bruxelles n’avait autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
-      "published_at": "2026-12-08T00:10:30+00:00"
+      "id": "4ee2dd0b08957396",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
+      "resume": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements […]",
+      "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss&utm_medium=rss&utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
+      "published_at": "2026-12-08T15:46:12+00:00"
     },
     {
-      "id": "31bb7af23f848692",
-      "source": "Le Monde Planète",
+      "id": "307ebaa4c6654cc5",
+      "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros",
-      "resume": "La ministre de la transition écologique a annoncé, lundi, un plan sur cinq ans, sans crédits budgétaires supplémentaires pour 2027 et tributaire des résultats des échéances électorales de l’année à venir.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/07/adaptation-au-changement-climatique-le-tour-de-passe-passe-du-gouvernement-pour-afficher-un-plan-a-50-milliards-d-euros_6819170_3244.html",
-      "published_at": "2026-12-07T19:53:00+00:00"
+      "titre": "Nouveau nucléaire : une relance à tout prix",
+      "resume": "À six mois de son départ, Emmanuel Macron annonce la décision de construire quatre nouvelles paires d'EPR2, portant à 14 le nombre de réacteurs lancés. Le « plus grand chantier énergétique » du siècle ne fait pourtant pas l'unanimité.",
+      "url": "https://www.actu-environnement.com/ae/news/relance-nucleaire-epr2-macron-sites-48903.php4#xtor=RSS-6",
+      "published_at": "2026-12-08T15:28:56+00:00"
     },
     {
-      "id": "4b95a20c49005673",
+      "id": "1e112adaa60a7977",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
+      "resume": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its […]",
+      "url": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss&utm_medium=rss&utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
+      "published_at": "2026-12-08T15:24:33+00:00"
+    },
+    {
+      "id": "6ba32805dbbf18ad",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Reconstruction des campings de la dune du Pilat : l'un des trois permis d'aménager partiellement annulé",
+      "resume": "Le tribunal administratif de Bordeaux a rendu trois jugements le 1er décembre portant sur la reconstruction des campings dans le site classé de la dune du Pilat (Gironde) à la suite des incendies de l'été 2022. Les associations Vive la forê",
+      "url": "https://www.actu-environnement.com/ae/news/campings-dune-pilat-permis-amenager-annulation-48902.php4#xtor=RSS-6",
+      "published_at": "2026-12-08T14:25:42+00:00"
+    },
+    {
+      "id": "cacf0f721c6c5051",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
-      "resume": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prom",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
-      "published_at": "2026-12-07T18:46:15+00:00"
+      "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+      "resume": "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Cre",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+      "published_at": "2026-12-08T14:06:55+00:00"
+    },
+    {
+      "id": "f5f85ba72c103262",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Chaudière industrielle électrique : la fiche CEE révisée intègre l'hybridation",
+      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), un projet d'arrêté prévoit de réviser la fiche d'opération standardisée IND-UT-141 visant à soutenir l'installation de chaudières électriques industrielles. Le ministère de la Trans",
+      "url": "https://www.actu-environnement.com/ae/news/cee-fiche-ind-ut-141-chaudieres-electriques-hybrides-48901.php4#xtor=RSS-6",
+      "published_at": "2026-12-08T13:41:53+00:00"
+    },
+    {
+      "id": "be667b4dd3fc750b",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
+      "resume": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year […]",
+      "url": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
+      "published_at": "2026-12-08T13:32:35+00:00"
+    },
+    {
+      "id": "0a903d74be145497",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Greenwashing : le \"transition-washing\", un risque croissant pour les secteurs de la transition écologique",
+      "resume": "Les entreprises qui contribuent à la transition écologique sont elles aussi de plus en plus exposées aux controverses environnementales. C'est l'un des enseignements du cinquième rapport annuel de RepRisk sur le greenwashing, publié en octo",
+      "url": "https://www.novethic.fr/environnement/transition-energetique/greenwashing-risque-croissant-secteur-transition-ecologique",
+      "published_at": "2026-12-08T13:27:03+00:00"
+    },
+    {
+      "id": "03bc10029bff0f48",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les 8 nouveaux EPR2 confirmés, une troisième salve préparée",
+      "resume": "Article complété le 08/12/2026 – « C’est une vraie révolution comme on n’en a pas faite depuis les années 1960-70. » Le Président de la République s’est exprimé en sortie du Conseil de politique nucléaire ce matin. Emmanuel Macron a non seu",
+      "url": "https://www.greenunivers.com/2026/12/les-8-nouveaux-epr2-confirmes-une-troisieme-salve-preparee-440980/",
+      "published_at": "2026-12-08T13:10:15+00:00"
+    },
+    {
+      "id": "4d4142e878bdf038",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’IA est « une pression supplémentaire » sur les ressources en eau dans le monde, alerte l’ONU",
+      "resume": "« Les pressions se multiplient » sur l’eau, a averti Antonio Guterres mardi, lors de la conférence des Nations unies sur l’eau, citant non seulement l’IA, mais aussi les impacts du changement climatique, de la pollution, de la surconsommati",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/08/l-intelligence-artificielle-est-une-pression-supplementaire-sur-les-ressources-en-eau-dans-le-monde-alerte-le-secretaire-general-de-l-onu_6819476_3244.html",
+      "published_at": "2026-12-08T12:55:09+00:00"
+    },
+    {
+      "id": "1b3cc0c98e3cc40c",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
+      "resume": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote, […]",
+      "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss&utm_medium=rss&utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
+      "published_at": "2026-12-08T12:34:35+00:00"
+    },
+    {
+      "id": "e6ef3a2d24dd6563",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau",
+      "resume": "Emmanuel Macron a révélé le 8 décembre les noms des sites qui accueilleront les futurs huit EPR2 : Chinon, Nogent-sur-Seine, le Blayais et Creys-Mépieu. Il a également annoncé vouloir créer au total entre 11 et 14 réacteurs supplémentaires,",
+      "url": "https://reporterre.net/Les-8-EPR2-seront-a-Chinon-Nogent-sur-Seine-le-Blayais-et-Creys-Mepieu-et-Macron-en-prevoit-jusqu-a-6-de-plus",
+      "published_at": "2026-12-08T12:32:31+00:00"
+    },
+    {
+      "id": "2501f428665bf96a",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 - Les Echos",
+      "resume": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOTUlIVGFIT052Qk05S3RpMmxnYkhXX2RwWXBJd3lGY25Ua2JYN0w3SXFLRV9fQy1MNXZ5TFpQd2JSc0QzTEFwTWt4M2dkbFhFSFNGRExHTU5SUzBNZThMeTd5b2toMWEyTnRmWEx0LW8yZy1tN3ozSG9kNWl2cjRtenNlWDV6aF9Cd3VoNnNYOGVwSmFQY0gwYkFSdk5NcFFzcHowaThINldCODA5SnRQb2R3eTg0bHBlWXRMeThtMzdDQ3hzTjNYYlFXWF9YcHBWdmFFTXFuNGRWWTFBdllYT1BWWHcxRFc3NDJIS3p3Um92UWk5Ym1uM1dqOXRObmZqcUljODdRQW0wQzZlOHV6NFJ3empZdjF3Z3d3QmpsWHFRY3ZwN1dKbUJCd0UxbDBjX0RlWElLMA?oc=5",
+      "published_at": "2026-12-08T12:13:56+00:00"
+    },
+    {
+      "id": "108a4e241e2134cc",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus",
+      "resume": "Ces réacteurs seront construits sur quatre sites : Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Creys-Mépieu (Isère).",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html",
+      "published_at": "2026-12-08T12:10:30+00:00"
+    },
+    {
+      "id": "43a90e589aae5718",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans le Gévaudan, les loups d’un parc animalier victimes de l’hostilité des éleveurs locaux",
+      "resume": "Plusieurs professionnels de Lozère, emmenés par la Coordination rurale, accusent la structure qui élève des animaux en captivité d’être responsable de la prédation de leurs troupeaux. Le parc, qui a vu ses locaux attaqués, et son personnel ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/08/dans-le-gevaudan-les-loups-d-un-parc-animalier-victimes-de-l-hostilite-des-eleveurs-locaux_6819471_3244.html",
+      "published_at": "2026-12-08T12:00:09+00:00"
+    },
+    {
+      "id": "7e9884db5eb806a2",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Wall Street ne dort plus : les Bourses américaines passent au 23h sur 24, symbole des dérives des marchés",
+      "resume": "New York ne veut pas faire mentir sa réputation de ville qui ne dort jamais. Les deux marchés boursiers américains ont décidé, depuis le 6 décembre, de rester ouverts 23 heures sur 24, cinq jours sur sept. Les traders pourront donc échanger",
+      "url": "https://www.novethic.fr/finance-durable/tendances-de-marche/wall-street-ne-dort-plus-les-bourses-americaines-passent-au-23h-sur-24-symbole-des-derives-des-marches",
+      "published_at": "2026-12-08T11:40:29+00:00"
+    },
+    {
+      "id": "177b14358cc41cb2",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "ChainCraft Raises $170 Million to Replace Fossil Fuels, Palm Oil with Green Chemicals",
+      "resume": "Sustainable chemicals producer ChainCraft announced today that it has raised more than €158 million (USD$171 […]",
+      "url": "https://www.esgtoday.com/chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals/?utm_source=rss&utm_medium=rss&utm_campaign=chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals",
+      "published_at": "2026-12-08T11:22:39+00:00"
+    },
+    {
+      "id": "f8375e2de37999f1",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Bruxelles donne un premier feu vert au programme de relance du nucléaire français",
+      "resume": "La Commission européenne a transmis, lundi 7 décembre, une « lettre de confort » à la France, qui confirme un accord politique sur la compatibilité du montage financier proposé par Paris avec les règles européennes sur les aides d'État. L'i",
+      "url": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais",
+      "published_at": "2026-12-08T11:04:42+00:00"
+    },
+    {
+      "id": "35fcdfbe6fda5b36",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Loup d'Intermarché : l'enseigne mise sur l'émotion... pour faire oublier le prix du caddie",
+      "resume": "La pub à succès d'Intermarché fait son retour. Derrière le slogan incitant à « mieux manger », l'enseigne cherche à vendre quantité de produits dérivés et à s'acheter, à bon compte, une image vertueuse. Son film publicitaire avait attendri ",
+      "url": "https://reporterre.net/Loup-d-Intermarche-l-enseigne-mise-sur-l-emotion-pour-faire-oublier-le-prix-du-caddie",
+      "published_at": "2026-12-08T11:00:04+00:00"
+    },
+    {
+      "id": "ae00c67571b99474",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "La CNDP dénonce une régression des droits à la participation du public",
+      "resume": "« Le projet de décret (...) constitue une nouvelle régression des garanties apportées à l'exercice de droits à valeur constitutionnelle », déplore la Commission nationale du débat public (CNDP) dans un avis publié le 4 décembre. Dans le vis",
+      "url": "https://www.actu-environnement.com/ae/news/cndp-seuils-saisine-participation-public-projets-industriels-48900.php4#xtor=RSS-6",
+      "published_at": "2026-12-08T10:56:43+00:00"
+    },
+    {
+      "id": "5c6587631695643c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Le plan sans un sous du gouvernement pour l'adaptation au changement climatique",
+      "resume": "Monique Barbut a annoncé le 7 décembre un ambitieux plan de 50 milliards d'euros sur cinq ans pour « s'adapter » à une France à +4 °C. Écoles, hôpitaux, logements et transports devront être mieux préparés aux effets du dérèglement climatiqu",
+      "url": "https://reporterre.net/Le-plan-sans-un-sous-du-gouvernement-pour-l-adaptation-au-changement-climatique",
+      "published_at": "2026-12-08T10:43:21+00:00"
+    },
+    {
+      "id": "d6fc478cca87a469",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le chiffre du jour : 5,3 %",
+      "resume": "C'est la part de biogaz et de biométhane produite par l'UE dans la consommation de gaz naturel des 27 en 2025, selon l'association européenne du biogaz. Le biométhane a connu une croissance particulièrement marquée (+13 % de production en u",
+      "url": "https://www.actu-environnement.com/dit-aujourdhui/1854.html#xtor=RSS-6",
+      "published_at": "2026-12-08T10:36:11+00:00"
+    },
+    {
+      "id": "e32fa2aefbaf8cd6",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Climate Solutions Foundation Waverley Street Appoints Former Apple Sustainability Chief Lisa Jackson as New CEO",
+      "resume": "Waverley Street Foundation, an organization focused on funding climate solutions and backed by a $3.5 […]",
+      "url": "https://www.esgtoday.com/climate-solutions-foundation-waverley-street-appoints-former-apple-sustainability-chief-lisa-jackson-as-new-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=climate-solutions-foundation-waverley-street-appoints-former-apple-sustainability-chief-lisa-jackson-as-new-ceo",
+      "published_at": "2026-12-08T10:08:34+00:00"
+    },
+    {
+      "id": "3586c8e11e3adb04",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Ces additifs cachés dans notre assiette menacent le cœur",
+      "resume": "Colorants, procédés de fabrication, emballages... Deux études pointent les effets de contaminants alimentaires sur la santé, et la nécessité de réévaluer la dangerosité des additifs utilisés dans l'industrie agro-alimentaire. Que ce soit à ",
+      "url": "https://reporterre.net/Maladies-cardiovasculaires-diabete-hypertension-de-nouvelles-preuves-des-dangers-des",
+      "published_at": "2026-12-08T09:40:31+00:00"
+    },
+    {
+      "id": "711c72c2018c1b35",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Rubis : la fin de la forteresse familiale aiguise l'appétit des acquéreurs pour cette pépite pétrolière - Les Echos",
+      "resume": "Rubis : la fin de la forteresse familiale aiguise l'appétit des acquéreurs pour cette pépite pétrolière Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVVZrUjVFOHVMX2E0Wk03SFJqb1VqRDNXTFJLLWxBWHpaN3c1QXRJM2ZRT2dSTFhOYkkxXzVMcGQzeEVNTnFGZHdGRkgxTVhuQVgwN0JWZkRkSVQ4YWh1OGZiQl9ScEYzRkR4YlRmZV9MWGtFVnRCZFJmZ2VrTWhWN2hpU01kZGxianl4cWxzTThTdEUzd1ZhRlpXTW1QcmhwM011QWR2Qi03eGFBeC1BSkk1SGdrbmJzTXcwZjhwM21KS1B1NDdUS1pyRVI3RmdGVU5EUWMxSUN1OUxpRXJ3WTFVc015ajc4Y1cxb00xMzdIR2NSOTBVVi1DdmNkeWxwSEFN?oc=5",
+      "published_at": "2026-12-08T07:54:45+00:00"
+    },
+    {
+      "id": "951b0416c1d1e9a4",
+      "source": "Contexte Environnement",
+      "categorie": "Réglementation",
+      "titre": "Adaptation : Monique Barbut dévoile un plan d’accélération aux allures de fin de règne",
+      "resume": "À cinq mois de la fin du quinquennat d’Emmanuel Macron, la ministre de l’environnement a dévoilé, seule au pupitre, le plan du gouvernement pour accélérer sur l’adaptation de la France à un réchauffement de 4 degrés. Si l’exécutif annonce 5",
+      "url": "https://www.contexte.com/fr/article/environnement/adaptation-monique-barbut-devoile-un-plan-dacceleration-de-la-derniere-heure_287967?source=rss",
+      "published_at": "2026-12-08T07:00:00+00:00"
+    },
+    {
+      "id": "ae21bb374a8d9bff",
+      "source": "Contexte Environnement",
+      "categorie": "Réglementation",
+      "titre": "Présidentielle 2027 : pourquoi supprimer le principe de précaution de la Constitution ne changerait pas grand-chose",
+      "resume": "Les candidats Marine Le Pen, David Lisnard et Bruno Retailleau souhaitent engager une réforme constitutionnelle afin de supprimer le principe de précaution de la loi fondamentale. De l’avis de plusieurs juristes, une telle réforme aurait de",
+      "url": "https://www.contexte.com/fr/article/environnement/presidentielle-2027-pourquoi-supprimer-le-principe-de-precaution-de-la-constitution-ne-changerait-pas-grand-chose_287681?source=rss",
+      "published_at": "2026-12-08T07:00:00+00:00"
+    },
+    {
+      "id": "cf5fe112ee3a2357",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Conférence des Nations Unies sur l’eau : \"Le manque d’eau n’est pas une question de RSE, mais d’Ebitda\"",
+      "resume": "\"Aucune activité humaine n’est sèche\", a tenu à rappeler Barbara Pompili, ambassadrice française déléguée à l'environnement. \"L’eau concerne tous les secteurs, tous les acteurs\", a martelé l’ancienne ministre de la Transition écologique lor",
+      "url": "https://www.novethic.fr/environnement/biodiversite/conference-des-nations-unies-sur-leau-le-manque-deau-nest-pas-une-question-de-rse-mais-debitda",
+      "published_at": "2026-12-08T06:00:00+00:00"
+    },
+    {
+      "id": "a9de4ece36ff4e44",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« La pénibilité est omniprésente, elle est inhérente aux procédés employés » : dans le Loir-et-Cher, une entreprise s’emploie à améliorer les conditions de travail",
+      "resume": "PME industrielle sous-traitante de grands groupes alimentaires à Contres, Kaak Coating Service met en œuvre des mesures pour limiter des troubles musculosquelettiques et l’exposition de ses salariés aux PFAS.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/quand-une-entreprise-du-loir-et-cher-s-attaque-a-la-penibilite-du-travail_6819430_3234.html",
+      "published_at": "2026-12-08T05:45:04+00:00"
+    },
+    {
+      "id": "700013cb42921478",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Comment on a transformé les restes de la cantine en super engrais",
+      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent pour le climat et la biodiversité. A Toulon, des biodéchets récoltés dans des écoles enrichissent les sols de vignobles après avoir été transformés par ",
+      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/08/comment-on-a-transforme-les-restes-de-la-cantine-en-super-engrais_6819395_6125299.html",
+      "published_at": "2026-12-08T05:00:26+00:00"
     },
     {
       "id": "8554902d9b9e2171",
@@ -54,15 +297,6 @@
       "resume": "Logements, écoles, hôpitaux, eau, forêts, etc. Face aux canicules et incendies de l'été 2026, la ministre Monique Barbut présente quinze mesures pour accélérer l'adaptation climatique de la France, mobilisant 50 milliards d'euros sur cinq a",
       "url": "https://www.actu-environnement.com/ae/news/adaptation-climatique-pnacc-mesures-financement-monique-barbut-48899.php4#xtor=RSS-6",
       "published_at": "2026-12-07T17:04:14+00:00"
-    },
-    {
-      "id": "afbe7f8e0d66a5dd",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "La Conférence des Nations unies sur l'eau douce s'ouvre à Abou Dhabi",
-      "resume": "Après New York en 2023, c'est désormais Abou Dhabi qui accueillera la conférence des Nations unies sur l'eau. Dans un contexte de tensions sur la ressource, le dialogue entre États est capital. Reste à voir si le rendez-vous sera à la haute",
-      "url": "https://www.actu-environnement.com/ae/news/conference-nations-unis-eau-douce-abou-dhabi-ouverture-48898.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T17:03:26+00:00"
     },
     {
       "id": "28549755f24f6544",
@@ -87,18 +321,9 @@
       "source": "GreenUnivers",
       "categorie": "Climat",
       "titre": "Eolien en mer : la révision des contrats est un enjeu pour RTE",
-      "resume": "« On réduit la contribution nette au budget de l’Etat de ces appels d’offres pour tenir compte de l’augmentation des coûts », générée notamment par la guerre en Ukraine. C’est ainsi que L’article Eolien en mer : la révision des contrats est",
+      "resume": "Article publié par erreur sans la partie consacrée au réseau et actualisé le 8 décembre dans sa version complète – « On réduit la contribution nette au budget de l’Etat de ces appels d’offres pour tenir compte de l’augmentation des coûts »,",
       "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-contrats-est-un-enjeu-pour-rte-440821/",
       "published_at": "2026-12-07T16:36:48+00:00"
-    },
-    {
-      "id": "8c1b0a9bae834811",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Neva Process prépare la première usine de recyclage industriel en France",
-      "resume": "Explorées depuis plusieurs années, les alternatives à l'enfouissement des déchets amiantés tardent à prendre forme. Dans ce contexte, Neva Process prépare sa percée opérationnelle avec l'implantation d'une première unité industrielle de rec",
-      "url": "https://www.actu-environnement.com/ae/news/neva-process-detruit-fibres-amiante-dans-dechets-avec-charges-minerales-48893.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T16:21:58+00:00"
     },
     {
       "id": "93595a9efc6d4fe3",
@@ -110,69 +335,6 @@
       "published_at": "2026-12-07T16:19:46+00:00"
     },
     {
-      "id": "6abd934d0dd02736",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "La révision d'un PLU annulée pour défaut d'évaluation environnementale malgré la dispense de la MRAe",
-      "resume": "Par une décision du 24 novembre 2026, la cour administrative d'appel de Versailles a annulé la révision du plan local d'urbanisme (PLU) de la commune de Septeuil (Yvelines) pour défaut d'évaluation environnementale. Le conseil municipal ava",
-      "url": "https://www.actu-environnement.com/ae/news/plu-revision-annulation-evaluation-environnementale-mrae-48897.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T16:14:52+00:00"
-    },
-    {
-      "id": "ce48104fcc468d98",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
-      "resume": "Les participants à Un Commun accord, l'assemblée citoyenne lancée par Jean-Marc Jancovici, décrivent une expérience passionnante mais craignent que leurs travaux ne soient pas pris en compte par les politiques. Paris (reportage) La configur",
-      "url": "https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores",
-      "published_at": "2026-12-07T16:07:00+00:00"
-    },
-    {
-      "id": "7bdcbb6d879268dd",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Une semaine déterminante pour la relance du nucléaire",
-      "resume": "Emmanuel Macron se penche à nouveau sur le nucléaire. Ce 8 décembre, le Président de la République organisera à l’Élysée un Conseil de politique nucléaire, vraisemblablement le dernier de son mandat. L’évènement, qui réunira les ministres c",
-      "url": "https://www.greenunivers.com/2026/12/une-semaine-determinante-pour-la-relance-du-nucleaire-440815/",
-      "published_at": "2026-12-07T15:53:58+00:00"
-    },
-    {
-      "id": "e15d7cf6d24f9af6",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "GRI Calls for Global Sustainability Reporting System Based on “GRI+ISSB” Model",
-      "resume": "The Global Reporting Initiative (GRI) issued a paper advocating for countries to support a global […]",
-      "url": "https://www.esgtoday.com/gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model",
-      "published_at": "2026-12-07T15:39:41+00:00"
-    },
-    {
-      "id": "392c8ac5a1547786",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'UE étend son ajustement carbone aux frontières à 417 produits dérivés de l'acier et de l'aluminium",
-      "resume": "Les produits finis riches en acier ou en aluminium n'échapperont plus au prix du carbone à l'entrée du marché européen. Dans la nuit du 30 novembre au 1er décembre, les négociateurs du Parlement européen et des États membres se sont entendu",
-      "url": "https://www.actu-environnement.com/ae/news/macf-extension-produits-acier-aluminium-48896.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T15:21:15+00:00"
-    },
-    {
-      "id": "7b34493a164d6f11",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Le Québec privé de neige",
-      "resume": "Montréal vient de connaître son mois de novembre le plus chaud jamais enregistré et la neige se fait attendre. Un raccourcissement de la saison neigeuse aux multiples conséquences pour les écosystèmes. Montréal (Canada) correspondance Un ma",
-      "url": "https://reporterre.net/Au-Quebec-un-hiver-sans-neige",
-      "published_at": "2026-12-07T15:15:01+00:00"
-    },
-    {
-      "id": "ce145eaf01b5934d",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Une usine de pesticides mise à l'arrêt par 200 militants",
-      "resume": "200 personnes ont bloqué l'usine de Syngenta, dans le Gard lundi 7 décembre, à l'appel de trois organisations. Le but, dénoncer la production de produits cancérogènes et leur utilisation massive dans l'agriculture. Lundi 7 décembre au matin",
-      "url": "https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard",
-      "published_at": "2026-12-07T15:05:40+00:00"
-    },
-    {
       "id": "e86cf38adbffbabb",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -182,42 +344,6 @@
       "published_at": "2026-12-07T15:02:08+00:00"
     },
     {
-      "id": "2fcca9435e7569c1",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "La dérogation espèces protégées s'impose en cas de risque suffisamment caractérisé",
-      "resume": "Le préfet doit mettre en demeure le porteur de projet de déposer une demande de dérogation « espèces protégées » en présence de risques suffisamment caractérisés même si les travaux de construction n'ont pas encore débuté.",
-      "url": "https://www.actu-environnement.com/ae/news/derogation-especes-protegees-photovoltaique-flottant-prefet-48895.php4#xtor=RSS-6",
-      "published_at": "2026-12-07T14:46:42+00:00"
-    },
-    {
-      "id": "4e08df878dd9ce4b",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Présidentielle : l’état-major « énergie » de David Lisnard",
-      "resume": "Article modifié le 07/12/2026* Nucléaire, hydroélectricité, énergies renouvelables, géothermie, prix de l’électricité. Plus le candidat à l’élection présidentielle David Lisnard avance dans les sondages, plus son programme est attendu. Gree",
-      "url": "https://www.greenunivers.com/2026/12/presidentielle-letat-major-energie-de-david-lisnard-440767/",
-      "published_at": "2026-12-07T14:35:23+00:00"
-    },
-    {
-      "id": "66363ae62aea8a3e",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "L'Agence bio pourrait ne plus être en mesure de payer ses salariés",
-      "resume": "L'Agence bio de nouveau sur la sellette. Lors de la discussion sur le budget 2027, le 4 décembre, les sénateurs ont adopté un amendement supprimant le budget de fonctionnement 2027 de l'agence, qui promeut l'agriculture sans pesticides. Pro",
-      "url": "https://reporterre.net/L-Agence-bio-pourrait-ne-plus-etre-en-mesure-de-payer-ses-salaries",
-      "published_at": "2026-12-07T14:04:44+00:00"
-    },
-    {
-      "id": "e8bef0338a1eba31",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "LGT Capital Partners Raises Over $600 Million for Private Equity Impact Fund",
-      "resume": "Alternative investment specialist LGT Capital Partners announced that it has raised over $600 million at […]",
-      "url": "https://www.esgtoday.com/lgt-raises-over-600-million-for-private-equity-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=lgt-raises-over-600-million-for-private-equity-impact-fund",
-      "published_at": "2026-12-07T13:39:08+00:00"
-    },
-    {
       "id": "f238e02a9450e891",
       "source": "Novethic",
       "categorie": "Presse",
@@ -225,51 +351,6 @@
       "resume": "Chez Dassault Systèmes, la transition repose sur deux jambes. La première, assez classique, s’appuie sur la réduction de l’empreinte carbone du groupe sur ses trois scopes, avec des objectifs à court-terme validés par l’initiative Science b",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-des-objectifs-alignes-sur-la-taxonomie-chez-dassault-systemes-2-3",
       "published_at": "2026-12-07T13:10:58+00:00"
-    },
-    {
-      "id": "024a02c4aa838088",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Mars, Barry Callebaut Launch Program to Decarbonize Cocoa Supply Chain",
-      "resume": "Snacking, food, and pet care products provider Mars and chocolate and cocoa products manufacturer Barry […]",
-      "url": "https://www.esgtoday.com/mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain/?utm_source=rss&utm_medium=rss&utm_campaign=mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain",
-      "published_at": "2026-12-07T12:38:54+00:00"
-    },
-    {
-      "id": "52f9d8fe73cbd802",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dans le Gard, des militants s’introduisent dans une usine de pesticides pour dénoncer le projet européen Omnibus X et la loi d’urgence agricole",
-      "resume": "Une centaine de militants, parmi lesquels des agriculteurs et des malades du sud-est de la France, ont bloqué l’accès du site avec des tracteurs, lundi, avant de s’y introduire pour épandre du « purin d’orties sur les ordinateurs ».",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/07/dans-le-gard-des-militants-s-introduisent-dans-une-usine-de-pesticides-pour-denoncer-le-projet-europeen-omnibus-x-et-la-loi-d-urgence-agricole_6819112_3224.html",
-      "published_at": "2026-12-07T12:35:20+00:00"
-    },
-    {
-      "id": "1baac9ff2260bc4a",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Impact Fund Denmark Launches Program to Open Developing Markets Opportunities to Wider Investor Base",
-      "resume": "Danish development finance institution Impact Fund Denmark announced the launch of Impact Investor Partnership, a […]",
-      "url": "https://www.esgtoday.com/impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base/?utm_source=rss&utm_medium=rss&utm_campaign=impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base",
-      "published_at": "2026-12-07T11:55:56+00:00"
-    },
-    {
-      "id": "bef4e5936d341dd1",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Le Giec reste en crise, aucun accord n'ayant été trouvé sur l'agenda de publication",
-      "resume": "La 65 e session plénière de travail du Giec, suspendue après de vives tensions le 16 octobre, s'est finalement achevée, vendredi 4 décembre, sans que rien ou presque ne soit résolu. Les 195 États membres de l'institution n'ont trouvé aucun ",
-      "url": "https://reporterre.net/Le-Giec-reste-en-crise-aucun-accord-n-ayant-ete-trouve-sur-l-agenda-de-publication",
-      "published_at": "2026-12-07T11:38:37+00:00"
-    },
-    {
-      "id": "f4b34cb253d81852",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "EU Commission Launches €5.2 Billion in Funding for Clean Tech, Industrial Decarbonization Projects",
-      "resume": "The European Commission announced the launch of a series of new calls for proposals under […]",
-      "url": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects",
-      "published_at": "2026-12-07T11:20:48+00:00"
     },
     {
       "id": "6634c5232f6fa0ed",
@@ -290,15 +371,6 @@
       "published_at": "2026-12-07T11:00:09+00:00"
     },
     {
-      "id": "06707358c066510c",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« C'est toujours sur nous qu'on s'essuie les pieds » : la colère des Hauts-de-France contre les data centers",
-      "resume": "Plusieurs collectifs opposés à la construction de data centers dans les Hauts-de-France se sont réunis dans le Pas-de-Calais, le 5 décembre. Une première étape préalable à un combat de longue haleine, dans l'une des régions les plus concern",
-      "url": "https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les",
-      "published_at": "2026-12-07T08:05:53+00:00"
-    },
-    {
       "id": "3732f2a0c042fdf6",
       "source": "Novethic",
       "categorie": "Presse",
@@ -306,42 +378,6 @@
       "resume": "Dans quelques jours, le groupe LDC, leader européen et français de la volaille, devra aiguiser ses arguments devant le juge au sujet du nouveau logo qu’il vient de lancer. LDC, ce nom ne vous dit peut-être rien, mais ses produits sont ultra",
       "url": "https://www.novethic.fr/environnement/biodiversite/turbopoulets-le-double-discours-de-ldc-sur-le-bien-etre-animal-devant-la-justice",
       "published_at": "2026-12-07T06:00:00+00:00"
-    },
-    {
-      "id": "9746f943578c96a3",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "ESG Today: Week in Review",
-      "resume": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG […]",
-      "url": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-286",
-      "published_at": "2026-12-06T08:15:00+00:00"
-    },
-    {
-      "id": "379f9903d0ec3121",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Réforme des contrats solaires : le Sénat désavoue le gouvernement - Les Echos",
-      "resume": "Réforme des contrats solaires : le Sénat désavoue le gouvernement Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTW9NY0w5S0JTVzR5bUp3V2Y5YWg1dzdtVUhJR2hRRnlhN0VxZ01mV1VyUFVDM183aUxlbV9IeGpqWVhLYnVETC1BUjkySm5Fa1lPa2FvUzBYMy1Pdl9fdnhTYzdaaGNiXy1ib2xJYjcxbkVzM3ozcUt6SmJ4T2ZQcEdPblo5TDJPNU5aX2dOeEVDNm9QZFZvX1V5LXE1dFdITjVyZE9HR280dmJDUUlYS3llYWlqTVVNY29waGtzQWdhYV91dC1Na0wxVjVWUDVjT0V1VjlYNzRLRzlXZFdaSmUtS0psbWxqbE5XckRlT3BSWExXSU1rUGgtQndvR2R2c0NaOEpFejNMVzdyeTZxUU13?oc=5",
-      "published_at": "2026-12-04T17:05:28+00:00"
-    },
-    {
-      "id": "048f8b049a1f405f",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "L’Europe n’a pas à choisir entre \"la tech et la vertu\" : elle doit faire les deux !",
-      "resume": "La frénésie des investisseurs spéculatifs dans l’IA n’a d’égale que notre incapacité collective à organiser sa régulation au nom d’un intérêt général de l’humanité. Il est devenu de bon ton dans la communauté économique de considérer que l’",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/tribune-europe-dilemme-competitivite-durabilite",
-      "published_at": "2026-12-04T13:37:00+00:00"
-    },
-    {
-      "id": "59c683669eed1bb9",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Démocratie actionnariale : vent de révolte des investisseurs contre la SEC",
-      "resume": "Fini les résolutions ESG aux assemblées générales américaines ? La proposition de la Securities and exchange commission (SEC) d’abroger la règle sur les dépôts de résolutions actionnariales entre dans sa dernière ligne droite, après la fin ",
-      "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/democratie-actionnariale-vent-de-revolte-des-investisseurs-contre-la-sec",
-      "published_at": "2026-12-04T11:24:31+00:00"
     },
     {
       "id": "097ab06e766e824c",
@@ -360,24 +396,6 @@
       "resume": "Depuis le Maroc, Semosia part à la conquête du marché africain des services pour l'environnement Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVpLcUVZRDV1bFVoVGQ4TmVTc3NPdnNBRlJ4Y3lpS2V4b1pibVdJMHV5M2UxelJidWdqTzVGZWZMTHJYMktWT2F4UlVZVFlBZzBxdUhlbkJkNWtDdnBwS2wwTk5aY3RxeHRWeFZhNURSSWg3M0FUSlZmSm9oU1VRek1ndGdwbWk5QjhUVm12RVNjaC0wN2NDZ2FzTTZqWXdURWg1Y0dFT1FEYnZKQS13b2lQV0xLQmVCNmlxT2ZVUFJWb0kxZnRVSi1NZVJCS3YyWWFUaFFUd3A0ejBSaTA4RUVxRjZtejUxMm84?oc=5",
       "published_at": "2026-12-04T09:10:33+00:00"
-    },
-    {
-      "id": "7b9096c519dde7fd",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "TotalEnergies pousse ses pions dans l'électricité verte et le gaz - Les Echos",
-      "resume": "TotalEnergies pousse ses pions dans l'électricité verte et le gaz Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY1hLdkRNNndwWVZrVEhHek5VVkpaMEViM2duS1Q0a1ZucjBQNVRnY1VTZ2xOeGsyNmlzYmEtLVNpY2hJUGoxanhpVnVfallwMWttUGRxWjZJRG1CTnBpVl8yUm41R0hTaUJPdlBhZkJKd29Rdk5MVUxmQThhTWxxa3JFektwbUpMWnJEaFNZNUJUampOQm11UnhVN2l1cEN2SU43cHJtVE5va2pNTnB3SXMwLVBIMWJ5M1VuSm1LV2VyTzdMUnRaMUlFdXRjNFcwMVZr?oc=5",
-      "published_at": "2026-12-04T08:15:07+00:00"
-    },
-    {
-      "id": "0816e62a178baa1d",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Présidentielles : derrière les propositions de dérégulation, l'industrie verte absente",
-      "resume": "Mercredi 2 décembre avait lieu à Paris le grand oral de France Industrie avec les principaux candidats à l'élection présidentielle. Devant plus de 200 industriels étaient réunis Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann, Marine",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/debat-presidentielle-propositions-industrie-deregulation-transition-ecologie",
-      "published_at": "2026-12-04T05:45:00+00:00"
     },
     {
       "id": "9cba8da6f3062704",
@@ -632,15 +650,6 @@
       "published_at": "2026-11-19T09:37:07+00:00"
     },
     {
-      "id": "6e43ee5b790f8247",
-      "source": "Contexte Environnement",
-      "categorie": "Réglementation",
-      "titre": "L’arsenal législatif de l’UE est dépassé par l’ampleur de la pollution par les PFAS",
-      "resume": "Procédures trop lentes, données lacunaires, contrôles insuffisants, autorégulation des entreprises… La Cour des comptes européenne estime que le cadre réglementaire européen « n’est pas adapté à la problématique des PFAS ». L’UE doit « s’y ",
-      "url": "https://www.contexte.com/fr/article/environnement/larsenal-legislatif-de-lue-est-depasse-par-lampleur-de-la-pollution-par-les-pfas_285423?source=rss",
-      "published_at": "2026-11-19T07:00:00+00:00"
-    },
-    {
       "id": "3855d8790c0967e0",
       "source": "France Stratégie",
       "categorie": "Climat",
@@ -657,15 +666,6 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/decarboner-le-fret-reussir-face-aux-incertitudes/",
       "published_at": "2026-11-17T10:06:46+00:00"
-    },
-    {
-      "id": "85479de668e60dde",
-      "source": "Contexte Environnement",
-      "categorie": "Réglementation",
-      "titre": "Catastrophes naturelles : au Parlement, la mesure qui écorne le principe de solidarité nationale",
-      "resume": "Une disposition introduite dans la proposition de loi Barusseau par le Sénat fragilise le principe de solidarité du dispositif de catastrophes naturelles entre entreprises et ménages. Elle divise le secteur de l’assurance, et les parlementa",
-      "url": "https://www.contexte.com/fr/article/environnement/catastrophes-naturelles-au-parlement-la-mesure-qui-ecorne-le-principe-de-solidarite-nationale_284452?source=rss",
-      "published_at": "2026-11-17T07:00:00+00:00"
     },
     {
       "id": "ea7f93babac9503d",
