@@ -1,23 +1,212 @@
 {
-  "generated_at": "2026-12-09T01:59:28.597425+00:00",
+  "generated_at": "2026-12-09T14:29:22.529653+00:00",
   "items": [
     {
-      "id": "1b459009b4a2b2ad",
-      "source": "Le Monde Planète",
+      "id": "d8973f622c6cfb47",
+      "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "La banquise arctique à son plus bas niveau, selon un rapport américain",
-      "resume": "La contraction de la banquise, largement due au changement climatique, s’accompagne de terres inhabituellement vertes et d’une acidification des eaux plus rapide qu’ailleurs en raison de l’absorption de quantités croissantes de dioxyde de c",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
-      "published_at": "2026-12-08T23:33:59+00:00"
+      "titre": "Lire notre dossier d'actu \"Relance du nucléaire : étapes et controverses du programme EPR2\"",
+      "resume": "Annoncée à Belfort en 2022, la construction de nouveaux EPR2 change d'échelle : le 8 décembre 2026, Emmanuel Macron a validé quatre paires supplémentaires à Chinon, Nogent-sur-Seine, Blayais et Creys-Mépieu, portant le programme à 14 réacte",
+      "url": "https://www.actu-environnement.com/dossier-actu/relance-nouveau-nucleaire-epr2-97#xtor=RSS-6",
+      "published_at": "2026-12-09T14:07:36+00:00"
     },
     {
-      "id": "733879373b1fce33",
+      "id": "8eea58a376c1c912",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le décret autorisant la création des EPR2 à Penly est paru",
+      "resume": "Ce mardi 8 décembre, alors qu'Emmanuel Macron annonçait la création de huit nouveaux réacteurs nucléaires de type « EPR2 », paraissait au Journal officiel le décret autorisant la création des deux EPR2 sur le site de la centrale de Penly, q",
+      "url": "https://www.actu-environnement.com/ae/news/decret-creation-epr2-penly-nucleaire-48908.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T14:06:54+00:00"
+    },
+    {
+      "id": "05cfee879cbe580f",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Rivan Raises $100 Million to Build Supply Chain for Low-Cost Synthetic Fuels",
+      "resume": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a […]",
+      "url": "https://www.esgtoday.com/rivan-raises-100-million-to-build-supply-chain-for-low-cost-synthetic-fuels/?utm_source=rss&utm_medium=rss&utm_campaign=rivan-raises-100-million-to-build-supply-chain-for-low-cost-synthetic-fuels",
+      "published_at": "2026-12-09T13:43:07+00:00"
+    },
+    {
+      "id": "34253739c390aa57",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
-      "resume": "Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html",
-      "published_at": "2026-12-08T19:25:31+00:00"
+      "titre": "Nucléaire : l’enjeu incontournable de la maîtrise des coûts et des délais",
+      "resume": "La volonté d’Emanuel Macron d’inscrire son action dans l’histoire énergétique du pays avec l’annonce, mardi, de la construction de huit nouveaux réacteurs, sans chiffrage ni financement présentés à ce stade, ne justifie pas de brûler les ét",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/09/nucleaire-l-enjeu-incontournable-de-la-maitrise-des-couts-et-des-delais_6819799_3232.html",
+      "published_at": "2026-12-09T13:36:38+00:00"
+    },
+    {
+      "id": "09e666790c6fe5a5",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Les emballages plastiques en forte augmentation malgré les promesses d'Emmanuel Macron",
+      "resume": "Trois associations de défense de l'environnement dressent un bilan sévère des deux mandats d'Emmanuel Macron sur le front des emballages plastiques à usage unique. Ils devaient disparaître à l'horizon 2040, en vertu d'une loi votée au Parle",
+      "url": "https://reporterre.net/Les-emballages-plastiques-en-forte-augmentation-malgre-les-promesses",
+      "published_at": "2026-12-09T13:23:49+00:00"
+    },
+    {
+      "id": "3054e4e7e1374fb4",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "COP31 : « La moitié des concessions minières et un quart de l’emprise des renouvelables chevauchent des terres de peuples autochtones ou de communautés locales »",
+      "resume": "Alors que la conférence internationale sur le climat d’Antalya s’est achevée sans avancée sur le mécanisme consacré à la transition juste, le géographe Jérémy Bourgoin et l’anthropologue Antoine Hochet appellent, dans une tribune au « Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/09/cop31-la-moitie-des-concessions-minieres-et-un-quart-de-l-emprise-des-renouvelables-chevauchent-des-terres-de-peuples-autochtones-ou-de-communautes-locales_6819792_3232.html",
+      "published_at": "2026-12-09T13:00:17+00:00"
+    },
+    {
+      "id": "01e0d9be7ec677b6",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
+      "resume": "Ford Motor Company announced the appointment of Emily Frascaroli as named Chief Sustainability Officer and […]",
+      "url": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss&utm_medium=rss&utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
+      "published_at": "2026-12-09T12:51:43+00:00"
+    },
+    {
+      "id": "07374924334a2b25",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Taxes, publicité, indicateurs... : comment le Haut-commissariat au plan veut pousser la sobriété",
+      "resume": "\"Et si la sobriété devenait enfin une politique publique ?\" La question n'émane pas d'une ONG écologiste, mais bel et bien de Clément Beaune, dirigeant du Haut commissariat à la stratégie et au plan (HCSP). L'organe de prospective stratégiq",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/haut-commissariat-strategie-plan-recommandations-sobriete-economie",
+      "published_at": "2026-12-09T12:45:00+00:00"
+    },
+    {
+      "id": "7d30933dc69682bd",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Photovoltaïque et biodiversité : Ademe, OFB et syndicats professionnels proposent une boîte à outils",
+      "resume": "Une boîte à outils pour concilier développement du photovoltaïque et préservation de la biodiversité. Telle est la promesse affichée par l'Office français de la biodiversité (OFB), l'Agence de la transition écologique (Ademe), Enerplan et l",
+      "url": "https://www.actu-environnement.com/ae/news/biodivoltaique-photovoltaique-biodiversite-protocoles-ofb-ademe-48907.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T11:30:49+00:00"
+    },
+    {
+      "id": "79a2fc43ff4811fd",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "L'annulation d'un projet de méthanisation pour risque d'atteinte à la sécurité publique confirmée",
+      "resume": "Par une décision du 19 novembre 2026, la cour administrative d'appel de Toulouse a confirmé l'annulation du permis de construire d'une unité de méthanisation en raison du risque d'atteinte à la sécurité publique. Le projet en question, port",
+      "url": "https://www.actu-environnement.com/ae/news/annulation-methanisation-securite-publique-desserte-48906.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T11:09:37+00:00"
+    },
+    {
+      "id": "303a0c221cde3729",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Climat : un milliard de personnes ont connu leur mois de novembre le plus chaud jamais enregistré",
+      "resume": "La moitié des personnes touchées vivent en Afrique mais d’autres zones, comme les Caraïbes et l’Amérique du Sud, sont concernées. Ces températures inhabituellement élevées sont notamment dues au phénomène El Niño, le plus intense jamais obs",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/09/climat-un-milliard-de-personnes-a-travers-le-monde-ont-connu-leur-mois-de-novembre-le-plus-chaud-jamais-enregistre_6819775_1652612.html",
+      "published_at": "2026-12-09T11:08:00+00:00"
+    },
+    {
+      "id": "9e46f94c2f653d94",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
+      "resume": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy, […]",
+      "url": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
+      "published_at": "2026-12-09T10:58:01+00:00"
+    },
+    {
+      "id": "6872b882faff108d",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Câbles : le français Nexans veut surfer sur le boom de l'électrification aux Etats-Unis en acquérant Viakable - Les Echos",
+      "resume": "Câbles : le français Nexans veut surfer sur le boom de l'électrification aux Etats-Unis en acquérant Viakable Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZXJ4Tm5pSjhOY0RaVFVTN0dTTU0tYnZ2ZWxXTVphUlNQN0dBQ3BCMGt5WGNlcTZTWnV6clpNWkd1NVN6MnBJUUtSLTdXR0lCcS1iU3R1eE9idlR3a3ExdWJBeGJtazVqcksyZFZnLUdsR3p6MXhIV1pRVnF3aEM1ZXN3US1hRDhGZHgzSndHekpndmhkMDZpeFphTm9QZG5nMjk2YlROYlJJVHo2R0IySEI0djd4OHpNNXhJcHNCODhvNzVFQVF3bmdMazFFQWFUSDJZeHJjaTlITFB6bVZ4ODB3OV92QTB5TTl5d1pmZVYzalZvZ1NmM0lxRnZvcHBYb3gxdkhNT2pOUWs?oc=5",
+      "published_at": "2026-12-09T10:32:38+00:00"
+    },
+    {
+      "id": "050e96cd502541a5",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Ares Acquires Stake in Copenhagen Infrastructure Partners to Expand Energy Transition Investing",
+      "resume": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced […]",
+      "url": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss&utm_medium=rss&utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
+      "published_at": "2026-12-09T10:17:49+00:00"
+    },
+    {
+      "id": "11b6d1eed34b082a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
+      "resume": "Téhéran connaît depuis longtemps des pénuries de gaz naturel, accentuées par le conflit avec Israël et les Etats-Unis. Le pays avait déjà annoncé des mesures similaires au cours des années précédentes.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html",
+      "published_at": "2026-12-09T10:14:56+00:00"
+    },
+    {
+      "id": "b80aa2a0c5f691d8",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Les emballages en plastique à usage unique sont aujourd’hui « beaucoup plus nombreux » qu’au début des deux mandats d’Emmanuel Macron, dénoncent des ONG",
+      "resume": "Trois associations de défense de l’environnement estiment que le poids total de ce type d’emballage a augmenté de 4 % entre 2018 et 2025.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/09/les-emballages-en-plastique-a-usage-unique-sont-aujourd-hui-beaucoup-plus-nombreux-qu-au-debut-des-deux-mandats-d-emmanuel-macron-denoncent-des-ong_6819762_3244.html",
+      "published_at": "2026-12-09T09:02:43+00:00"
+    },
+    {
+      "id": "34f62e3fd71e9c41",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« C'est l'endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon",
+      "resume": "Macron a annoncé vouloir construire une nouvelle paire d' EPR2 à Creys-Malville, l'endroit même où le militant écologiste Vital Michalon a été tué en 1977 par les forces de l'État lors d'une manifestation antinucléaire. Un symbole fort qui ",
+      "url": "https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant",
+      "published_at": "2026-12-09T08:42:41+00:00"
+    },
+    {
+      "id": "e3292ea05b883df2",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "La compatibilité SMR-Data centers reste « à démontrer » [CSF]",
+      "resume": "Exclusif — La séquence nucléaire se poursuit. Après les 14 projets de réacteurs EPR2 engagés par l’Etat, les six supplémentaires envisagés, la validation de la phase 2 de France 2030 pour les petits réacteurs innovants (SMR) et les premiers",
+      "url": "https://www.greenunivers.com/2026/12/la-compatibilite-smr-datacenters-reste-a-demontrer-csf-441101/",
+      "published_at": "2026-12-09T07:07:15+00:00"
+    },
+    {
+      "id": "bce2a4b3fa565ca2",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« J'ai déjà perdu 60 000 euros » : El Niño met des milliers d'agriculteurs martiniquais sous pression",
+      "resume": "Le phénomène climatique El Niño en provenance du Pacifique frappe le département, placé en alerte sécheresse depuis le mois de juin. Une situation qui met l'ensemble des filières agricoles de l'île dans la détresse. Vauclin (Martinique) rep",
+      "url": "https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais",
+      "published_at": "2026-12-09T06:05:00+00:00"
+    },
+    {
+      "id": "2076cc61938e26e9",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Mettre le feu à l'Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre l'État",
+      "resume": "Le militant écologiste Ritchy Thibault comparaît le 9 décembre pour avoir appelé à « mettre le feu à l'Élysée » en marge d'un rassemblement lycéen. Après un mois en détention provisoire, il voit ses convictions politiques « renforcées » et ",
+      "url": "https://reporterre.net/Mettre-le-feu-a-l-Elysee-a-22-ans-le-militant-ecologiste-Ritchy-Thibault-en-proces-pour",
+      "published_at": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "id": "009b8533cf76431a",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Decathlon : 249 controverses en dix ans, le prix d'une croissance record",
+      "resume": "Decathlon ne quitte pas le palmarès des entreprises préférées des Français, elle se hissait encore cette année à la troisième place du podium de l’étude annuelle réalisée par EY sur les groupes de distribution. Mais derrière l’engouement du",
+      "url": "https://www.novethic.fr/finance-durable/tendances-de-marche/decathlon-249-controverses-en-dix-ans-le-prix-dune-croissance-record",
+      "published_at": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "id": "7b3233e4b400c318",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« On gagne deux ans de développement commercial » : pourquoi la deeptech Fairmat rachète un équipementier - Les Echos",
+      "resume": "« On gagne deux ans de développement commercial » : pourquoi la deeptech Fairmat rachète un équipementier Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWTA3RXFyVWUtTWdTRjBZcUZHSl94V1lvV2M0c0wyU1pXRDVCMUxlQ1FlUHVMTUUwbFRoampkTGc3em4tRGNyWDd1dWo5OG1wcVBGd01nZkxnMnFjejJ1YXMyUkVOYkg1NDlER0VxZURtbmJRMkVRNXRNSW1ud2tjMEg3Vy16MFRKcjh2VTZvMmRzeE00TWUxM0FqZkgzZzJNRzFXdXRmMGZtU0c0WFd6WGxndzVhTDNOelVKRFV0bDVJOUw2RUFObGNmd1U0OGVkdF9lQlhwNTlCUDBzNXFvZQ?oc=5",
+      "published_at": "2026-12-09T05:45:08+00:00"
+    },
+    {
+      "id": "58f3072be5a28cdb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Palaces volants, grands crus, salons exclusifs… La folle course au haut de gamme du transport aérien",
+      "resume": "D’Air France à Emirates, les compagnies aériennes investissent des milliards d’euros pour séduire les voyageurs les plus fortunés. Si cette tendance augmente la rentabilité des vols long-courriers et les a aidés à surmonter la hausse du coû",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/palaces-volants-grands-crus-salons-exclusifs-la-folle-course-au-haut-de-gamme-du-transport-aerien_6819735_3234.html",
+      "published_at": "2026-12-09T05:30:05+00:00"
     },
     {
       "id": "5ffe8b8c19d47561",
@@ -29,15 +218,6 @@
       "published_at": "2026-12-08T19:03:19+00:00"
     },
     {
-      "id": "d8973f622c6cfb47",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Lire notre dossier d'actu \"Relance du nucléaire : étapes et controverses du programme EPR2\"",
-      "resume": "Annoncée à Belfort en 2022, la construction de nouveaux EPR2 change d'échelle : le 8 décembre 2026, Emmanuel Macron a validé quatre paires supplémentaires à Chinon, Nogent-sur-Seine, Blayais et Creys-Mépieu, portant le programme à 14 réacte",
-      "url": "https://www.actu-environnement.com/dossier-actu/relance-nouveau-nucleaire-epr2-97#xtor=RSS-6",
-      "published_at": "2026-12-08T18:11:22+00:00"
-    },
-    {
       "id": "26449320db2e3c23",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -47,31 +227,13 @@
       "published_at": "2026-12-08T18:06:30+00:00"
     },
     {
-      "id": "c1a86ec084dd49e2",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
-      "resume": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est tou",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
-      "published_at": "2026-12-08T17:52:26+00:00"
-    },
-    {
-      "id": "167b520c2b4438a0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La situation des nappes phréatiques toujours dégradée",
-      "resume": "Selon le bureau de recherches géologiques et minières, 60 % des points d’observation sont sous la normale. Des pluies excédentaires seront nécessaires tout l’hiver pour retrouver des niveaux proches de la normale, estime-t-il.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html",
-      "published_at": "2026-12-08T17:10:14+00:00"
-    },
-    {
-      "id": "217acb278ee8980f",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Neige et verglas : quatre départements du nord-est de la France seront placés en vigilance orange mercredi",
-      "resume": "L’événement commencera mercredi matin en Haute-Marne, en Meurthe-et-Moselle et en Haute-Saône, où 1 à 3 centimètres de neige sont possibles. Il pourrait en tomber jusqu’à 5 dans les Vosges, également concernées par la vigilance.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
-      "published_at": "2026-12-08T17:03:42+00:00"
+      "id": "ee887ea460bb0ea0",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Le volume de l’appel d’offres « super neutre » suspendu au vote du budget",
+      "resume": "« Nous avons pour objectif d’appeler 1,5 GW mais ce volume ne pourra être soutenu que si les marges budgétaires sont dégagées », affirme le cabinet du ministère de l’Energie, interrogé par GreenUnivers. La Commission de régulation de l’éner",
+      "url": "https://www.greenunivers.com/2026/12/le-volume-de-lappel-doffres-super-neutre-suspendu-au-vote-du-budget-441050/",
+      "published_at": "2026-12-08T16:39:36+00:00"
     },
     {
       "id": "f73f69888d03cfae",
@@ -83,10 +245,28 @@
       "published_at": "2026-12-08T16:36:50+00:00"
     },
     {
+      "id": "ae310ddb6e42d912",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Le gouvernement s’attaque à la surchauffe des bâtiments",
+      "resume": "Missionnée par le Premier ministre après un été caniculaire, la ministre de la Transition écologique, Monique Barbut, a . L’article Le gouvernement s’attaque à la surchauffe des bâtiments est apparu en premier sur GreenUnivers .",
+      "url": "https://www.greenunivers.com/2026/12/le-gouvernement-sattaque-a-la-surchauffe-des-batiments-441010/",
+      "published_at": "2026-12-08T16:36:50+00:00"
+    },
+    {
+      "id": "67d601500a8c844b",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Un fort déséquilibre électrique fait la fortune des centrales flexibles",
+      "resume": "La consommation et la production d’électricité se sont écartées des prévisions hier, provoquant un déséquilibre significatif sur les réseaux européens. En France, la demande s’est révélée L’article Un fort déséquilibre électrique fait la fo",
+      "url": "https://www.greenunivers.com/2026/12/un-desequilibre-electrique-fait-la-fortune-des-centrales-flexibles-440988/",
+      "published_at": "2026-12-08T16:26:36+00:00"
+    },
+    {
       "id": "ef00322fc8d315d3",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon en Savoie mise toujours sur de la neige acheminée par la route",
+      "titre": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la route",
       "resume": "Le Grand-Bornand accueille pour la 8 e fois la seule étape française de Coupe du monde de biathlon. À 920 m d'altitude, l'événement, arrosé d'argent public, est sous perfusion de tonnes de neige artificielle transportée par camion-bennes. L",
       "url": "https://reporterre.net/Arretez-de-parler-de-camions-la-Coupe-du-monde-de-biathlon-en-Savoie-mise-toujours-sur-de",
       "published_at": "2026-12-08T16:25:56+00:00"
@@ -110,13 +290,13 @@
       "published_at": "2026-12-08T16:17:44+00:00"
     },
     {
-      "id": "e5f11a7fc0f3cf6f",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines",
-      "resume": "Deux ans après la chute du régime Assad, l'heure est à la reconstruction. Alors que le gouvernement veut attirer des projets immobiliers de luxe et en béton, des Syriens misent sur les maisons traditionnelles en terre, plus résilientes. Ale",
-      "url": "https://reporterre.net/Elles-me-protegent-du-froid-ils-font-revivre-les-maisons-en-argile-au-milieu-des-ruines",
-      "published_at": "2026-12-08T15:57:53+00:00"
+      "id": "be1cf7f7b262b70e",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Présidentielle : les premiers repères du programme « énergie » de David Lisnard",
+      "resume": "Après un premier article sur l’équipe d’experts de l’énergie qui entoure le candidat à l’élection présidentielle David Lisnard, GreenUnivers dispose de quelques précisions sur le travail rendu par ces derniers. Leur livret thématique est ac",
+      "url": "https://www.greenunivers.com/2026/12/presidentielle-les-premiers-reperes-du-programme-energie-de-david-lisnard-441018/",
+      "published_at": "2026-12-08T16:02:05+00:00"
     },
     {
       "id": "4ee2dd0b08957396",
@@ -128,60 +308,6 @@
       "published_at": "2026-12-08T15:46:12+00:00"
     },
     {
-      "id": "307ebaa4c6654cc5",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Nouveau nucléaire : une relance à tout prix",
-      "resume": "À six mois de son départ, Emmanuel Macron annonce la décision de construire quatre nouvelles paires d'EPR2, portant à 14 le nombre de réacteurs lancés. Le « plus grand chantier énergétique » du siècle ne fait pourtant pas l'unanimité.",
-      "url": "https://www.actu-environnement.com/ae/news/relance-nucleaire-epr2-macron-sites-48903.php4#xtor=RSS-6",
-      "published_at": "2026-12-08T15:28:56+00:00"
-    },
-    {
-      "id": "1e112adaa60a7977",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
-      "resume": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its […]",
-      "url": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss&utm_medium=rss&utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
-      "published_at": "2026-12-08T15:24:33+00:00"
-    },
-    {
-      "id": "6ba32805dbbf18ad",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Reconstruction des campings de la dune du Pilat : l'un des trois permis d'aménager partiellement annulé",
-      "resume": "Le tribunal administratif de Bordeaux a rendu trois jugements le 1er décembre portant sur la reconstruction des campings dans le site classé de la dune du Pilat (Gironde) à la suite des incendies de l'été 2022. Les associations Vive la forê",
-      "url": "https://www.actu-environnement.com/ae/news/campings-dune-pilat-permis-amenager-annulation-48902.php4#xtor=RSS-6",
-      "published_at": "2026-12-08T14:25:42+00:00"
-    },
-    {
-      "id": "cacf0f721c6c5051",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
-      "resume": "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Cre",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
-      "published_at": "2026-12-08T14:06:55+00:00"
-    },
-    {
-      "id": "f5f85ba72c103262",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Chaudière industrielle électrique : la fiche CEE révisée intègre l'hybridation",
-      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), un projet d'arrêté prévoit de réviser la fiche d'opération standardisée IND-UT-141 visant à soutenir l'installation de chaudières électriques industrielles. Le ministère de la Trans",
-      "url": "https://www.actu-environnement.com/ae/news/cee-fiche-ind-ut-141-chaudieres-electriques-hybrides-48901.php4#xtor=RSS-6",
-      "published_at": "2026-12-08T13:41:53+00:00"
-    },
-    {
-      "id": "be667b4dd3fc750b",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
-      "resume": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year […]",
-      "url": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
-      "published_at": "2026-12-08T13:32:35+00:00"
-    },
-    {
       "id": "0a903d74be145497",
       "source": "Novethic",
       "categorie": "Presse",
@@ -191,22 +317,13 @@
       "published_at": "2026-12-08T13:27:03+00:00"
     },
     {
-      "id": "1b3cc0c98e3cc40c",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
-      "resume": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote, […]",
-      "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss&utm_medium=rss&utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
-      "published_at": "2026-12-08T12:34:35+00:00"
-    },
-    {
-      "id": "e6ef3a2d24dd6563",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau",
-      "resume": "Emmanuel Macron a révélé le 8 décembre les noms des sites qui accueilleront les futurs huit EPR2 : Chinon, Nogent-sur-Seine, le Blayais et Creys-Mépieu. Il a également annoncé vouloir créer au total entre 11 et 14 réacteurs supplémentaires,",
-      "url": "https://reporterre.net/Les-8-EPR2-seront-a-Chinon-Nogent-sur-Seine-le-Blayais-et-Creys-Mepieu-et-Macron-en-prevoit-jusqu-a-6-de-plus",
-      "published_at": "2026-12-08T12:32:31+00:00"
+      "id": "03bc10029bff0f48",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Huit nouveaux EPR2 confirmés, une troisième salve préparée",
+      "resume": "Article complété le 08/12/2026 – « C’est une vraie révolution comme on n’en a pas faite depuis les années 1960-70. » Le Président de la République s’est exprimé à la sortie du Conseil de politique nucléaire ce matin. Emmanuel Macron a non s",
+      "url": "https://www.greenunivers.com/2026/12/les-8-nouveaux-epr2-confirmes-une-troisieme-salve-preparee-440980/",
+      "published_at": "2026-12-08T13:10:15+00:00"
     },
     {
       "id": "2501f428665bf96a",
@@ -215,7 +332,7 @@
       "titre": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 - Les Echos",
       "resume": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 Les Echos",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOTUlIVGFIT052Qk05S3RpMmxnYkhXX2RwWXBJd3lGY25Ua2JYN0w3SXFLRV9fQy1MNXZ5TFpQd2JSc0QzTEFwTWt4M2dkbFhFSFNGRExHTU5SUzBNZThMeTd5b2toMWEyTnRmWEx0LW8yZy1tN3ozSG9kNWl2cjRtenNlWDV6aF9Cd3VoNnNYOGVwSmFQY0gwYkFSdk5NcFFzcHowaThINldCODA5SnRQb2R3eTg0bHBlWXRMeThtMzdDQ3hzTjNYYlFXWF9YcHBWdmFFTXFuNGRWWTFBdllYT1BWWHcxRFc3NDJIS3p3Um92UWk5Ym1uM1dqOXRObmZqcUljODdRQW0wQzZlOHV6NFJ3empZdjF3Z3d3QmpsWHFRY3ZwN1dKbUJCd0UxbDBjX0RlWElLMA?oc=5",
-      "published_at": "2026-12-08T12:13:56+00:00"
+      "published_at": "2026-12-08T12:14:03+00:00"
     },
     {
       "id": "7e9884db5eb806a2",
@@ -225,42 +342,6 @@
       "resume": "New York ne veut pas faire mentir sa réputation de ville qui ne dort jamais. Les deux marchés boursiers américains ont décidé, depuis le 6 décembre, de rester ouverts 23 heures sur 24, cinq jours sur sept. Les traders pourront donc échanger",
       "url": "https://www.novethic.fr/finance-durable/tendances-de-marche/wall-street-ne-dort-plus-les-bourses-americaines-passent-au-23h-sur-24-symbole-des-derives-des-marches",
       "published_at": "2026-12-08T11:40:29+00:00"
-    },
-    {
-      "id": "177b14358cc41cb2",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "ChainCraft Raises $170 Million to Replace Fossil Fuels, Palm Oil with Green Chemicals",
-      "resume": "Sustainable chemicals producer ChainCraft announced today that it has raised more than €158 million (USD$171 […]",
-      "url": "https://www.esgtoday.com/chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals/?utm_source=rss&utm_medium=rss&utm_campaign=chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals",
-      "published_at": "2026-12-08T11:22:39+00:00"
-    },
-    {
-      "id": "f8375e2de37999f1",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Bruxelles donne un premier feu vert au programme de relance du nucléaire français",
-      "resume": "La Commission européenne a transmis, lundi 7 décembre, une « lettre de confort » à la France, qui confirme un accord politique sur la compatibilité du montage financier proposé par Paris avec les règles européennes sur les aides d'État. L'i",
-      "url": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais",
-      "published_at": "2026-12-08T11:04:42+00:00"
-    },
-    {
-      "id": "35fcdfbe6fda5b36",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Loup d'Intermarché : l'enseigne mise sur l'émotion... pour faire oublier le prix du caddie",
-      "resume": "La pub à succès d'Intermarché fait son retour. Derrière le slogan incitant à « mieux manger », l'enseigne cherche à vendre quantité de produits dérivés et à s'acheter, à bon compte, une image vertueuse. Son film publicitaire avait attendri ",
-      "url": "https://reporterre.net/Loup-d-Intermarche-l-enseigne-mise-sur-l-emotion-pour-faire-oublier-le-prix-du-caddie",
-      "published_at": "2026-12-08T11:00:04+00:00"
-    },
-    {
-      "id": "711c72c2018c1b35",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Rubis : la fin de la forteresse familiale aiguise l'appétit des acquéreurs pour cette pépite pétrolière - Les Echos",
-      "resume": "Rubis : la fin de la forteresse familiale aiguise l'appétit des acquéreurs pour cette pépite pétrolière Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVVZrUjVFOHVMX2E0Wk03SFJqb1VqRDNXTFJLLWxBWHpaN3c1QXRJM2ZRT2dSTFhOYkkxXzVMcGQzeEVNTnFGZHdGRkgxTVhuQVgwN0JWZkRkSVQ4YWh1OGZiQl9ScEYzRkR4YlRmZV9MWGtFVnRCZFJmZ2VrTWhWN2hpU01kZGxianl4cWxzTThTdEUzd1ZhRlpXTW1QcmhwM011QWR2Qi03eGFBeC1BSkk1SGdrbmJzTXcwZjhwM21KS1B1NDdUS1pyRVI3RmdGVU5EUWMxSUN1OUxpRXJ3WTFVc015ajc4Y1cxb00xMzdIR2NSOTBVVi1DdmNkeWxwSEFN?oc=5",
-      "published_at": "2026-12-08T07:54:45+00:00"
     },
     {
       "id": "951b0416c1d1e9a4",
@@ -308,15 +389,6 @@
       "published_at": "2026-12-07T13:10:58+00:00"
     },
     {
-      "id": "6634c5232f6fa0ed",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Say on climate : l’essoufflement d’un dispositif pourtant apprécié des investisseurs",
-      "resume": "Le soufflé semble retomber peu à peu. De moins en moins d’entreprises proposent à leurs actionnaires de voter sur leurs plans de transition, avec seulement 18 résolutions Say on climate déposées lors de la saison des assemblées générales 20",
-      "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/say-on-climate-lessoufflement-dun-dispositif-pourtant-apprecie-des-investisseurs",
-      "published_at": "2026-12-07T11:15:32+00:00"
-    },
-    {
       "id": "d93f786f52362075",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -326,15 +398,6 @@
       "published_at": "2026-12-07T11:00:09+00:00"
     },
     {
-      "id": "3732f2a0c042fdf6",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Turbopoulets : le double discours de LDC sur le bien-être animal devant la justice",
-      "resume": "Dans quelques jours, le groupe LDC, leader européen et français de la volaille, devra aiguiser ses arguments devant le juge au sujet du nouveau logo qu’il vient de lancer. LDC, ce nom ne vous dit peut-être rien, mais ses produits sont ultra",
-      "url": "https://www.novethic.fr/environnement/biodiversite/turbopoulets-le-double-discours-de-ldc-sur-le-bien-etre-animal-devant-la-justice",
-      "published_at": "2026-12-07T06:00:00+00:00"
-    },
-    {
       "id": "097ab06e766e824c",
       "source": "I4CE",
       "categorie": "Climat",
@@ -342,15 +405,6 @@
       "resume": "En dépit de prolongations, la COP31 s'est terminée sans aboutir à un accord global. L’article Éviter les écueils et maintenir le cap vers la mise en oeuvre est apparu en premier sur I4CE .",
       "url": "https://www.i4ce.org/eviter-ecueils-maintenir-cap-mise-en-oeuvre-climat-cop31/",
       "published_at": "2026-12-04T09:44:38+00:00"
-    },
-    {
-      "id": "d8eb96118d56faeb",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Depuis le Maroc, Semosia part à la conquête du marché africain des services pour l'environnement - Les Echos",
-      "resume": "Depuis le Maroc, Semosia part à la conquête du marché africain des services pour l'environnement Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVpLcUVZRDV1bFVoVGQ4TmVTc3NPdnNBRlJ4Y3lpS2V4b1pibVdJMHV5M2UxelJidWdqTzVGZWZMTHJYMktWT2F4UlVZVFlBZzBxdUhlbkJkNWtDdnBwS2wwTk5aY3RxeHRWeFZhNURSSWg3M0FUSlZmSm9oU1VRek1ndGdwbWk5QjhUVm12RVNjaC0wN2NDZ2FzTTZqWXdURWg1Y0dFT1FEYnZKQS13b2lQV0xLQmVCNmlxT2ZVUFJWb0kxZnRVSi1NZVJCS3YyWWFUaFFUd3A0ejBSaTA4RUVxRjZtejUxMm84?oc=5",
-      "published_at": "2026-12-04T09:10:33+00:00"
     },
     {
       "id": "9cba8da6f3062704",
@@ -666,42 +720,6 @@
       "resume": "Le 4 juin dernier, l’Assemblée Générale de la FEP était organisée par le SPENRA à Lyon. Près de 200 chefs d’entreprises et représentants ont participé à cet évènement convivial et riche d’informations. Vincent Fischer, Président du SPENRA e",
       "url": "https://www.federation-proprete.com/retours-ag-de-la-fep-2026/",
       "published_at": "2026-07-20T10:36:40+00:00"
-    },
-    {
-      "id": "6bbee6a77e90f346",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "La FEP dévoile les 26 propositions de son Livre Bleu 2026",
-      "resume": "La Fédération des entreprises de propreté (FEP) publie une nouvelle édition de son Livre Bleu, qui rassemble cette année 26 propositions destinées à répondre aux enjeux économiques et sociaux du secteur. Fruit du travail collectif des chamb",
-      "url": "https://www.federation-proprete.com/la-fep-devoile-les-26-propositions-de-son-livre-bleu-2026/",
-      "published_at": "2026-03-17T13:58:52+00:00"
-    },
-    {
-      "id": "1237b5403c9b7828",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "La FEP félicite Avril McCarthy pour son élection à la présidence de l’EFCI",
-      "resume": "L’EFCI (European Cleaning and Facility Services Industry) est l’instance représentative de la profession à l’échelle européenne. Créée en 1988, l’EFCI est le partenaire social reconnu par la Commission européenne pour le secteur. Elle repré",
-      "url": "https://www.federation-proprete.com/election-efci-avril-mccarthy/",
-      "published_at": "2025-07-10T08:52:23+00:00"
-    },
-    {
-      "id": "56f325f18747b701",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "IMPACT PME : échange avec la Ministre du Travail Astrid PANOSYAN-BOUVET",
-      "resume": "La FEP était présente le mardi 24 juin pour la 6ème édition du Salon Impact PME organisé par la CPME. Cette journée dédiée aux solutions et au réseau des chefs d’entreprises a été l’occasion pour la fédération d’être présente par le biais d",
-      "url": "https://www.federation-proprete.com/impact-pme-echange-ministre-travail/",
-      "published_at": "2025-06-27T09:07:33+00:00"
-    },
-    {
-      "id": "9b7040341beeb4f1",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "Europropre 2025 : une 18ème édition marquée par trois temps forts institutionnels",
-      "resume": "La 18ème édition du Salon Europropre, qui s’est tenue du 25 au 27 mars 2025 Porte de Versailles à Paris, a été l’occasion pour la FEP de convier trois personnalités publiques de premier plan. Mardi matin, après la conférence média au cours ",
-      "url": "https://www.federation-proprete.com/europropre-temps-forts-institutionnels/",
-      "published_at": "2025-04-03T15:12:36+00:00"
     }
   ]
 }
