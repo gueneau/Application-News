@@ -1,6 +1,186 @@
 {
-  "generated_at": "2026-12-09T14:29:22.529653+00:00",
+  "generated_at": "2026-12-10T05:12:04.046318+00:00",
   "items": [
+    {
+      "id": "62a7aa87b692ae68",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
+      "resume": "La sidérurgie italienne a suspendu sa production jusqu’au 15 janvier, face à l’envolée des prix de l’énergie. Les entreprises du secteur demandent aussi une meilleure protection contre les importations extra-européennes.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html",
+      "published_at": "2026-12-10T05:00:27+00:00"
+    },
+    {
+      "id": "35777cd317458cb6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "1/4 des terres agricoles sont dégradées, et cela menace notre alimentation, selon l'ONU",
+      "resume": "Près d'un quart des terres agricoles sont dégradées, estime l' ONU dans sa 3 e évaluation planétaire (« Global Land Outlook »), parue le 10 décembre, et le fléau s'étend à la vitesse d'un terrain de football par seconde (100 millions d'hect",
+      "url": "https://reporterre.net/1-4-des-terres-agricoles-sont-degradees-et-cela-menace-notre-alimentation-selon-l-ONU",
+      "published_at": "2026-12-10T04:00:00+00:00"
+    },
+    {
+      "id": "906ed4e16e48174a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Bien-être animal : la Commission européenne engage une interdiction historique des cages pour les volailles mais ne s’attaque pas aux densités des élevages",
+      "resume": "Les associations de défense animale saluent une avancée majeure mais relèvent l’absence de mesures contre le recours aux poulets à croissance rapide.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/09/bien-etre-animal-la-commission-europeenne-engage-une-interdiction-historique-des-cages-pour-les-volailles-mais-ne-s-attaque-pas-aux-densites-des-elevages_6819850_3244.html",
+      "published_at": "2026-12-09T21:30:08+00:00"
+    },
+    {
+      "id": "b5c8ae6d2f5635f3",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
+      "resume": "La détérioration des bâtiments, sous le coup de la sécheresse, représente une facture comprise entre 5,9 à 6,7 milliards d’euros. Le coût des inondations est quant à lui estimé à 1,3 milliard d’euros.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+      "published_at": "2026-12-09T20:29:38+00:00"
+    },
+    {
+      "id": "fa992761b8f6b11c",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Plastiques à usage unique : les ONG dressent un bilan accablant de la stratégie 3R",
+      "resume": "Faute de chiffres officiels, Zero Waste France, Surfrider et No Plastic In My Sea ont dressé un bilan plutôt mauvais des objectifs de réduction, réemploi et recyclage des emballages. Et les premiers éléments de la future stratégie 3R ne les",
+      "url": "https://www.actu-environnement.com/ae/news/plastiques-usage-unique-bilan-ong-strategie-3r-48911.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T17:59:23+00:00"
+    },
+    {
+      "id": "94f977e349c7cb90",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+      "resume": "Concernant les rénovations globales, l’enveloppe de subventions pour les maisons individuelles (872 millions d’euros) est presque réduite de moitié et ne pourra aider que 31 130 foyers modestes à rénover leur logement.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
+      "published_at": "2026-12-09T17:45:52+00:00"
+    },
+    {
+      "id": "e6b1209ea1c18938",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Un cadrage 2028-2033 aux orientations contradictoires",
+      "resume": "Un nouveau cadre est posé pour la période 2028-2033, post échéance de la Directive cadre sur l'eau. Il intègre notamment les évolutions dans la surveillance des eaux européennes mais aussi de la loi de protection et souveraineté agricole.",
+      "url": "https://www.actu-environnement.com/ae/news/Sdage-dce-2028-2033-orientations-directives-surveillance-loi-upsa-48910.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T17:10:14+00:00"
+    },
+    {
+      "id": "1bf07e6a24b9f676",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« C'est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique",
+      "resume": "La réorganisation du ministère de la Transition écologique portée par Monique Barbut ne passe pas auprès des syndicats. Ils dénoncent une réforme précipitée, tant pour les salariés que pour l'écologie, qui signe la fin d'un grand ministère.",
+      "url": "https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition",
+      "published_at": "2026-12-09T16:58:02+00:00"
+    },
+    {
+      "id": "fe7c1a5a7ecc7d3f",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Nexans : « Cette acquisition de Viakable génère de la croissance, de la marge et du cash » - Les Echos",
+      "resume": "Nexans : « Cette acquisition de Viakable génère de la croissance, de la marge et du cash » Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNTVTVXlBWHFqSEtUd19PeWhtRjMxdmMzeGVCOXFocjhaaWNHVkxadVdPVG5BTWpwZ1VHYWJoLWFNcFhaUDZjek4xRmxpUWtCSUJCSzdvSXgyS2dORGk0RFJwd05vVEhQcW1aM2cyRFRybmctb0M3R0dkdWdpbFExQkJ2SE9CbTR3VHFPOEljRnA3bHliSEhQR2lCLTl0QXhUdjVSNlpJNFFqRnVxTmZzY2hGbm9pWkhkYnp3RnFlUkRaUDVZbU44Y2tRZW5jb2pIemZDU2FpN2NwVWYya0JkOVo3V3E1NDFtVVh0Sw?oc=5",
+      "published_at": "2026-12-09T16:54:57+00:00"
+    },
+    {
+      "id": "3955a5c490e86d7a",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Seya accélère sa commercialisation de biométhane",
+      "resume": "La méthanisation arrive à un tournant et le groupe Seya compte sur son positionnement sur toutes les phases des projets pour « trouver des solutions » face au changement radical du cadre de soutien. D’ici 2029, l’entreprise basée à Villeurb",
+      "url": "https://www.greenunivers.com/2026/12/seya-accelere-sa-commercialisation-de-biomethane-441160/",
+      "published_at": "2026-12-09T16:54:10+00:00"
+    },
+    {
+      "id": "9d3743c809fec4ef",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "ClientEarth et Greenpeace Nordic lancent une action en justice contre Equinor",
+      "resume": "« Nous demandons à l'entreprise de se conformer à la loi et de cesser de développer de nouveaux projets pétroliers et gaziers qui ne feraient que qu'aggraver le dérèglement climatique que nous constatons tous », résume Maria Petzch, juriste",
+      "url": "https://www.actu-environnement.com/ae/news/clientearth-greenpeace-equinor-justice-fossiles-48909.php4#xtor=RSS-6",
+      "published_at": "2026-12-09T16:28:14+00:00"
+    },
+    {
+      "id": "26115ca527737870",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+      "resume": "Un consortium de médias, dont « Le Monde », a analysé des dizaines de milliers de publicités douteuses pour des produits miracles qui renvoient vers l’écosystème de Kilo.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+      "published_at": "2026-12-09T16:15:08+00:00"
+    },
+    {
+      "id": "7c980d46410f720f",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d’euros en 2026, un « record » selon le ministre de l’économie",
+      "resume": "La sécheresse représenterait à elle seule 6 milliards d’euros, a précisé Roland Lescure, du fait du phénomène dévastateur de retrait-gonflement des argiles (RGA), qui fragilise les maisons.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html",
+      "published_at": "2026-12-09T16:07:35+00:00"
+    },
+    {
+      "id": "01464552a563d326",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Engie signe pour fournir 470 GWh de biométhane sur dix ans",
+      "resume": "Arkema, BASF et maintenant le groupe Oléon. Alors que les prix du gaz naturel ont fortement monté sur les marchés, Engie signe L’article Engie signe pour fournir 470 GWh de biométhane sur dix ans est apparu en premier sur GreenUnivers .",
+      "url": "https://www.greenunivers.com/2026/12/engie-signe-pour-fournir-470-gwh-de-biomethane-sur-dix-ans-441169/",
+      "published_at": "2026-12-09T15:57:39+00:00"
+    },
+    {
+      "id": "b25df5466a456915",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Global Sustainability Reporting Adoption Hits Record 83% Among Large Companies: KPMG Survey",
+      "resume": "Sustainability reporting rates among large companies globally continued to increase over the past two years, […]",
+      "url": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/?utm_source=rss&utm_medium=rss&utm_campaign=use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey",
+      "published_at": "2026-12-09T15:48:57+00:00"
+    },
+    {
+      "id": "98c68b84f703627f",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Innergex crée un fonds de dotation associé à une centrale agrivoltaïque",
+      "resume": "Le premier projet photovoltaïque en France du canadien Innergex sera agrivoltaïque et ce sera sur une assez grande surface. En l’occurrence 93 MW dans une centaine d’hectares près de Joux-la-Ville à 50 km d’Auxerre (Yonne). La centrale sera",
+      "url": "https://www.greenunivers.com/2026/12/innergex-cree-un-fonds-de-dotation-associe-a-une-centrale-agrivoltaique-440990/",
+      "published_at": "2026-12-09T15:43:18+00:00"
+    },
+    {
+      "id": "48ebcb92b633ae99",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "MaPrimeRénov' amputée de 1 milliard d'euros : « L'État abandonne la rénovation des maisons individuelles »",
+      "resume": "Selon les informations obtenues par Reporterre, l'Agence nationale de l'habitat (Anah), qui pilote le plan de rénovation des logements MaPrimeRénov', doit voter le 9 décembre après-midi un budget en forte baisse (2,9 milliards d'enveloppe d",
+      "url": "https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles",
+      "published_at": "2026-12-09T15:18:37+00:00"
+    },
+    {
+      "id": "905399f4bdc25c4f",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "De CNews aux Relay, pourquoi des activistes s'en prennent à Bolloré ?",
+      "resume": "Une campagne d'actions contre la chaîne CNews, les magasins Relay et les cinémas UGC a été lancée par le collectif Désarmer Bolloré. Le but : dénoncer l'empire médiatique du milliardaire d'extrême droite Vincent Bolloré. « Les fachos, vous ",
+      "url": "https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore",
+      "published_at": "2026-12-09T15:16:53+00:00"
+    },
+    {
+      "id": "30edb8c0cf5d11d2",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les data centers, un nouveau défi pour l’énergie [Compte rendu]",
+      "resume": "Quels sont les besoins réels en électrons des data centers ? Quels sont leurs profils de consommation ? Comment accélérer leur raccordement au réseau, frein majeur à leur implantation ? … Ces questions ont été abordées en ouverture de la pr",
+      "url": "https://www.greenunivers.com/2026/12/les-data-centers-un-nouveau-defi-pour-lenergie-compte-rendu-441141/",
+      "published_at": "2026-12-09T15:07:27+00:00"
+    },
+    {
+      "id": "cfff96c9c8e1ad41",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Réussir la transition écologique européenne sans « Buy China Act » - Les Echos",
+      "resume": "Réussir la transition écologique européenne sans « Buy China Act » Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlAyT1YwM1k1akFXVV91Q05nTF9JVU1JOE03S19kTjhmS2hWWmVsdENhbHlHclN5YWJGc0ROVzdON2YxMmlMeUk2eFgxa2k5WjYtOEQwQnExOVQwY0JJTDZad25neUxlT1RTa04wWUhvcjlLRmZMRGdVbzlKaXhCYXN0R2lhUVdtRkNDV1hESmNqU014Zkp6VWlRVDNHUDF1ZThtcTdEVVhwUE5sOGlVclVGN3lUN1d6a3I5VGtUVDU?oc=5",
+      "published_at": "2026-12-09T14:45:09+00:00"
+    },
     {
       "id": "d8973f622c6cfb47",
       "source": "Actu-Environnement",
@@ -29,15 +209,6 @@
       "published_at": "2026-12-09T13:43:07+00:00"
     },
     {
-      "id": "34253739c390aa57",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Nucléaire : l’enjeu incontournable de la maîtrise des coûts et des délais",
-      "resume": "La volonté d’Emanuel Macron d’inscrire son action dans l’histoire énergétique du pays avec l’annonce, mardi, de la construction de huit nouveaux réacteurs, sans chiffrage ni financement présentés à ce stade, ne justifie pas de brûler les ét",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/09/nucleaire-l-enjeu-incontournable-de-la-maitrise-des-couts-et-des-delais_6819799_3232.html",
-      "published_at": "2026-12-09T13:36:38+00:00"
-    },
-    {
       "id": "09e666790c6fe5a5",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -45,15 +216,6 @@
       "resume": "Trois associations de défense de l'environnement dressent un bilan sévère des deux mandats d'Emmanuel Macron sur le front des emballages plastiques à usage unique. Ils devaient disparaître à l'horizon 2040, en vertu d'une loi votée au Parle",
       "url": "https://reporterre.net/Les-emballages-plastiques-en-forte-augmentation-malgre-les-promesses",
       "published_at": "2026-12-09T13:23:49+00:00"
-    },
-    {
-      "id": "3054e4e7e1374fb4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "COP31 : « La moitié des concessions minières et un quart de l’emprise des renouvelables chevauchent des terres de peuples autochtones ou de communautés locales »",
-      "resume": "Alors que la conférence internationale sur le climat d’Antalya s’est achevée sans avancée sur le mécanisme consacré à la transition juste, le géographe Jérémy Bourgoin et l’anthropologue Antoine Hochet appellent, dans une tribune au « Monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/09/cop31-la-moitie-des-concessions-minieres-et-un-quart-de-l-emprise-des-renouvelables-chevauchent-des-terres-de-peuples-autochtones-ou-de-communautes-locales_6819792_3232.html",
-      "published_at": "2026-12-09T13:00:17+00:00"
     },
     {
       "id": "01e0d9be7ec677b6",
@@ -83,24 +245,6 @@
       "published_at": "2026-12-09T11:30:49+00:00"
     },
     {
-      "id": "79a2fc43ff4811fd",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'annulation d'un projet de méthanisation pour risque d'atteinte à la sécurité publique confirmée",
-      "resume": "Par une décision du 19 novembre 2026, la cour administrative d'appel de Toulouse a confirmé l'annulation du permis de construire d'une unité de méthanisation en raison du risque d'atteinte à la sécurité publique. Le projet en question, port",
-      "url": "https://www.actu-environnement.com/ae/news/annulation-methanisation-securite-publique-desserte-48906.php4#xtor=RSS-6",
-      "published_at": "2026-12-09T11:09:37+00:00"
-    },
-    {
-      "id": "303a0c221cde3729",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Climat : un milliard de personnes ont connu leur mois de novembre le plus chaud jamais enregistré",
-      "resume": "La moitié des personnes touchées vivent en Afrique mais d’autres zones, comme les Caraïbes et l’Amérique du Sud, sont concernées. Ces températures inhabituellement élevées sont notamment dues au phénomène El Niño, le plus intense jamais obs",
-      "url": "https://www.lemonde.fr/climat/article/2026/12/09/climat-un-milliard-de-personnes-a-travers-le-monde-ont-connu-leur-mois-de-novembre-le-plus-chaud-jamais-enregistre_6819775_1652612.html",
-      "published_at": "2026-12-09T11:08:00+00:00"
-    },
-    {
       "id": "9e46f94c2f653d94",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -110,15 +254,6 @@
       "published_at": "2026-12-09T10:58:01+00:00"
     },
     {
-      "id": "6872b882faff108d",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Câbles : le français Nexans veut surfer sur le boom de l'électrification aux Etats-Unis en acquérant Viakable - Les Echos",
-      "resume": "Câbles : le français Nexans veut surfer sur le boom de l'électrification aux Etats-Unis en acquérant Viakable Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZXJ4Tm5pSjhOY0RaVFVTN0dTTU0tYnZ2ZWxXTVphUlNQN0dBQ3BCMGt5WGNlcTZTWnV6clpNWkd1NVN6MnBJUUtSLTdXR0lCcS1iU3R1eE9idlR3a3ExdWJBeGJtazVqcksyZFZnLUdsR3p6MXhIV1pRVnF3aEM1ZXN3US1hRDhGZHgzSndHekpndmhkMDZpeFphTm9QZG5nMjk2YlROYlJJVHo2R0IySEI0djd4OHpNNXhJcHNCODhvNzVFQVF3bmdMazFFQWFUSDJZeHJjaTlITFB6bVZ4ODB3OV92QTB5TTl5d1pmZVYzalZvZ1NmM0lxRnZvcHBYb3gxdkhNT2pOUWs?oc=5",
-      "published_at": "2026-12-09T10:32:38+00:00"
-    },
-    {
       "id": "050e96cd502541a5",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -126,24 +261,6 @@
       "resume": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced […]",
       "url": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss&utm_medium=rss&utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
       "published_at": "2026-12-09T10:17:49+00:00"
-    },
-    {
-      "id": "11b6d1eed34b082a",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
-      "resume": "Téhéran connaît depuis longtemps des pénuries de gaz naturel, accentuées par le conflit avec Israël et les Etats-Unis. Le pays avait déjà annoncé des mesures similaires au cours des années précédentes.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html",
-      "published_at": "2026-12-09T10:14:56+00:00"
-    },
-    {
-      "id": "b80aa2a0c5f691d8",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Les emballages en plastique à usage unique sont aujourd’hui « beaucoup plus nombreux » qu’au début des deux mandats d’Emmanuel Macron, dénoncent des ONG",
-      "resume": "Trois associations de défense de l’environnement estiment que le poids total de ce type d’emballage a augmenté de 4 % entre 2018 et 2025.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/09/les-emballages-en-plastique-a-usage-unique-sont-aujourd-hui-beaucoup-plus-nombreux-qu-au-debut-des-deux-mandats-d-emmanuel-macron-denoncent-des-ong_6819762_3244.html",
-      "published_at": "2026-12-09T09:02:43+00:00"
     },
     {
       "id": "34f62e3fd71e9c41",
@@ -158,28 +275,10 @@
       "id": "e3292ea05b883df2",
       "source": "GreenUnivers",
       "categorie": "Climat",
-      "titre": "La compatibilité SMR-Data centers reste « à démontrer » [CSF]",
+      "titre": "La compatibilité entre SMR et data centers reste « à démontrer » [CSF]",
       "resume": "Exclusif — La séquence nucléaire se poursuit. Après les 14 projets de réacteurs EPR2 engagés par l’Etat, les six supplémentaires envisagés, la validation de la phase 2 de France 2030 pour les petits réacteurs innovants (SMR) et les premiers",
       "url": "https://www.greenunivers.com/2026/12/la-compatibilite-smr-datacenters-reste-a-demontrer-csf-441101/",
       "published_at": "2026-12-09T07:07:15+00:00"
-    },
-    {
-      "id": "bce2a4b3fa565ca2",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« J'ai déjà perdu 60 000 euros » : El Niño met des milliers d'agriculteurs martiniquais sous pression",
-      "resume": "Le phénomène climatique El Niño en provenance du Pacifique frappe le département, placé en alerte sécheresse depuis le mois de juin. Une situation qui met l'ensemble des filières agricoles de l'île dans la détresse. Vauclin (Martinique) rep",
-      "url": "https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais",
-      "published_at": "2026-12-09T06:05:00+00:00"
-    },
-    {
-      "id": "2076cc61938e26e9",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Mettre le feu à l'Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre l'État",
-      "resume": "Le militant écologiste Ritchy Thibault comparaît le 9 décembre pour avoir appelé à « mettre le feu à l'Élysée » en marge d'un rassemblement lycéen. Après un mois en détention provisoire, il voit ses convictions politiques « renforcées » et ",
-      "url": "https://reporterre.net/Mettre-le-feu-a-l-Elysee-a-22-ans-le-militant-ecologiste-Ritchy-Thibault-en-proces-pour",
-      "published_at": "2026-12-09T06:00:00+00:00"
     },
     {
       "id": "009b8533cf76431a",
@@ -198,15 +297,6 @@
       "resume": "« On gagne deux ans de développement commercial » : pourquoi la deeptech Fairmat rachète un équipementier Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWTA3RXFyVWUtTWdTRjBZcUZHSl94V1lvV2M0c0wyU1pXRDVCMUxlQ1FlUHVMTUUwbFRoampkTGc3em4tRGNyWDd1dWo5OG1wcVBGd01nZkxnMnFjejJ1YXMyUkVOYkg1NDlER0VxZURtbmJRMkVRNXRNSW1ud2tjMEg3Vy16MFRKcjh2VTZvMmRzeE00TWUxM0FqZkgzZzJNRzFXdXRmMGZtU0c0WFd6WGxndzVhTDNOelVKRFV0bDVJOUw2RUFObGNmd1U0OGVkdF9lQlhwNTlCUDBzNXFvZQ?oc=5",
       "published_at": "2026-12-09T05:45:08+00:00"
-    },
-    {
-      "id": "58f3072be5a28cdb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Palaces volants, grands crus, salons exclusifs… La folle course au haut de gamme du transport aérien",
-      "resume": "D’Air France à Emirates, les compagnies aériennes investissent des milliards d’euros pour séduire les voyageurs les plus fortunés. Si cette tendance augmente la rentabilité des vols long-courriers et les a aidés à surmonter la hausse du coû",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/09/palaces-volants-grands-crus-salons-exclusifs-la-folle-course-au-haut-de-gamme-du-transport-aerien_6819735_3234.html",
-      "published_at": "2026-12-09T05:30:05+00:00"
     },
     {
       "id": "5ffe8b8c19d47561",
@@ -236,78 +326,6 @@
       "published_at": "2026-12-08T16:39:36+00:00"
     },
     {
-      "id": "f73f69888d03cfae",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Les 110 monuments nationaux seront tous menacés par le climat de 2050",
-      "resume": "Le Centre des monuments nationaux (CMN) a analysé les vulnérabilités de leur conservation et de leurs activités face aux aléas climatiques, dans une France à +4°C. Résultats : à horizon 2050, la totalité des 110 monuments du réseau seraient",
-      "url": "https://www.actu-environnement.com/ae/news/monuments-nationaux-vulnerabilite-aleas-climatiques-adaptation-plan-fortes-chaleur-48905.php4#xtor=RSS-6",
-      "published_at": "2026-12-08T16:36:50+00:00"
-    },
-    {
-      "id": "ae310ddb6e42d912",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Le gouvernement s’attaque à la surchauffe des bâtiments",
-      "resume": "Missionnée par le Premier ministre après un été caniculaire, la ministre de la Transition écologique, Monique Barbut, a . L’article Le gouvernement s’attaque à la surchauffe des bâtiments est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/le-gouvernement-sattaque-a-la-surchauffe-des-batiments-441010/",
-      "published_at": "2026-12-08T16:36:50+00:00"
-    },
-    {
-      "id": "67d601500a8c844b",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Un fort déséquilibre électrique fait la fortune des centrales flexibles",
-      "resume": "La consommation et la production d’électricité se sont écartées des prévisions hier, provoquant un déséquilibre significatif sur les réseaux européens. En France, la demande s’est révélée L’article Un fort déséquilibre électrique fait la fo",
-      "url": "https://www.greenunivers.com/2026/12/un-desequilibre-electrique-fait-la-fortune-des-centrales-flexibles-440988/",
-      "published_at": "2026-12-08T16:26:36+00:00"
-    },
-    {
-      "id": "ef00322fc8d315d3",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la route",
-      "resume": "Le Grand-Bornand accueille pour la 8 e fois la seule étape française de Coupe du monde de biathlon. À 920 m d'altitude, l'événement, arrosé d'argent public, est sous perfusion de tonnes de neige artificielle transportée par camion-bennes. L",
-      "url": "https://reporterre.net/Arretez-de-parler-de-camions-la-Coupe-du-monde-de-biathlon-en-Savoie-mise-toujours-sur-de",
-      "published_at": "2026-12-08T16:25:56+00:00"
-    },
-    {
-      "id": "3e8267f48dca8f52",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Neutralité carbone : ce que les organisations peuvent (et ne peuvent plus) dire",
-      "resume": "L'Ademe redéfinit la neutralité carbone et encadre la valorisation des émissions évitées. Des repères attendus par les entreprises et les collectivités, alors qu'une directive européenne bannit les allégations de neutralité fondées sur la c",
-      "url": "https://www.actu-environnement.com/ae/news/neutralite-carbone-ademe-allegations-emissions-evitees-48904.php4#xtor=RSS-6",
-      "published_at": "2026-12-08T16:24:15+00:00"
-    },
-    {
-      "id": "9f1f131f3ee74a8a",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "L'acidification de l'océan affecte la reproduction des poissons",
-      "resume": "Coraux, mollusques et crustacés ne sont pas les seuls organismes marins affectés par l'acidification de l'océan. Une étude menée par l'Ifremer, et publiée le 8 décembre dans la revue scientifique Marine Pollution Bulletin, montre que ce phé",
-      "url": "https://reporterre.net/L-acidification-de-l-ocean-affecte-la-reproduction-des-poissons",
-      "published_at": "2026-12-08T16:17:44+00:00"
-    },
-    {
-      "id": "be1cf7f7b262b70e",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Présidentielle : les premiers repères du programme « énergie » de David Lisnard",
-      "resume": "Après un premier article sur l’équipe d’experts de l’énergie qui entoure le candidat à l’élection présidentielle David Lisnard, GreenUnivers dispose de quelques précisions sur le travail rendu par ces derniers. Leur livret thématique est ac",
-      "url": "https://www.greenunivers.com/2026/12/presidentielle-les-premiers-reperes-du-programme-energie-de-david-lisnard-441018/",
-      "published_at": "2026-12-08T16:02:05+00:00"
-    },
-    {
-      "id": "4ee2dd0b08957396",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
-      "resume": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements […]",
-      "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss&utm_medium=rss&utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
-      "published_at": "2026-12-08T15:46:12+00:00"
-    },
-    {
       "id": "0a903d74be145497",
       "source": "Novethic",
       "categorie": "Presse",
@@ -315,24 +333,6 @@
       "resume": "Les entreprises qui contribuent à la transition écologique sont elles aussi de plus en plus exposées aux controverses environnementales. C'est l'un des enseignements du cinquième rapport annuel de RepRisk sur le greenwashing, publié en octo",
       "url": "https://www.novethic.fr/environnement/transition-energetique/greenwashing-risque-croissant-secteur-transition-ecologique",
       "published_at": "2026-12-08T13:27:03+00:00"
-    },
-    {
-      "id": "03bc10029bff0f48",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Huit nouveaux EPR2 confirmés, une troisième salve préparée",
-      "resume": "Article complété le 08/12/2026 – « C’est une vraie révolution comme on n’en a pas faite depuis les années 1960-70. » Le Président de la République s’est exprimé à la sortie du Conseil de politique nucléaire ce matin. Emmanuel Macron a non s",
-      "url": "https://www.greenunivers.com/2026/12/les-8-nouveaux-epr2-confirmes-une-troisieme-salve-preparee-440980/",
-      "published_at": "2026-12-08T13:10:15+00:00"
-    },
-    {
-      "id": "2501f428665bf96a",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 - Les Echos",
-      "resume": "Feu vert de Bruxelles, choix des nouveaux sites : Emmanuel Macron lance le chantier nucléaire du siècle en promettant jusqu'à 20 réacteurs EPR2 Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOTUlIVGFIT052Qk05S3RpMmxnYkhXX2RwWXBJd3lGY25Ua2JYN0w3SXFLRV9fQy1MNXZ5TFpQd2JSc0QzTEFwTWt4M2dkbFhFSFNGRExHTU5SUzBNZThMeTd5b2toMWEyTnRmWEx0LW8yZy1tN3ozSG9kNWl2cjRtenNlWDV6aF9Cd3VoNnNYOGVwSmFQY0gwYkFSdk5NcFFzcHowaThINldCODA5SnRQb2R3eTg0bHBlWXRMeThtMzdDQ3hzTjNYYlFXWF9YcHBWdmFFTXFuNGRWWTFBdllYT1BWWHcxRFc3NDJIS3p3Um92UWk5Ym1uM1dqOXRObmZqcUljODdRQW0wQzZlOHV6NFJ3empZdjF3Z3d3QmpsWHFRY3ZwN1dKbUJCd0UxbDBjX0RlWElLMA?oc=5",
-      "published_at": "2026-12-08T12:14:03+00:00"
     },
     {
       "id": "7e9884db5eb806a2",
