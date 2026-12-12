@@ -1,6 +1,186 @@
 {
-  "generated_at": "2026-12-11T10:59:43.830810+00:00",
+  "generated_at": "2026-12-12T04:00:25.978478+00:00",
   "items": [
+    {
+      "id": "42153985569fe9fb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+      "resume": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+      "published_at": "2026-12-11T18:00:20+00:00"
+    },
+    {
+      "id": "fb7b0cdd119b29ea",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
+      "resume": "La sixième étape des négociations, terminée jeudi 10 décembre, n'a pas fait grand bruit. Ces discussions pendant dix jours à Nairobi (Kenya) étaient pourtant sur un sujet d'une importance considérable : la création d'un traité fiscal intern",
+      "url": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
+      "published_at": "2026-12-11T17:54:07+00:00"
+    },
+    {
+      "id": "e40c98586d60072d",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
+      "resume": "Le Sénat prépare son cadeau de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Adopté en commission des affaires",
+      "url": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
+      "published_at": "2026-12-11T17:41:06+00:00"
+    },
+    {
+      "id": "52b9520ab5e514e2",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "JO Alpes 2030 : la feuille de route environnementale chiffre son plafond carbone",
+      "resume": "En avril, le Gouvernement se donnait jusqu'en juin pour chiffrer l'empreinte carbone maximale des Jeux olympiques et paralympiques d'hiver Alpes 2030. La version définitive de la feuille de route environnement, adoptée lundi 7 décembre par ",
+      "url": "https://www.actu-environnement.com/ae/news/jo-hiver-alpes-2030-feuille-route-environnementale-carbone-48918.php4#xtor=RSS-6",
+      "published_at": "2026-12-11T17:20:10+00:00"
+    },
+    {
+      "id": "afb6ca6553777a99",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "L'inaction climatique, un risque majeur pour l'économie française",
+      "resume": "Alors que les catastrophes naturelles ont déjà coûté plus de 7 milliards d'euros en 2026, un rapport de la direction générale du Trésor montre qu'une adaptation anticipée et ciblée permettra de limiter la facture économique du changement cl",
+      "url": "https://www.actu-environnement.com/ae/news/rapport-inaction-climatique-economie-ministre-roland-lescure-48920.php4#xtor=RSS-6",
+      "published_at": "2026-12-11T17:18:55+00:00"
+    },
+    {
+      "id": "25c0c30909295156",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le Gouvernement cible 15 actions prioritaires pour l'eau",
+      "resume": "Des réflexions engagées à l'occasion des conférences territoriales sur l'eau, le Gouvernement a dégagé 15 actions qu'il souhaite prioriser. Elles s'inscrivent dans la continuité du plan eau, pour lequel 41 actions sont finalisées sur 53.",
+      "url": "https://www.actu-environnement.com/ae/news/gouvernement-cible-quinze-actions-prioritaires-eau-48919.php4#xtor=RSS-6",
+      "published_at": "2026-12-11T17:10:24+00:00"
+    },
+    {
+      "id": "429f52a761e37cde",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Budget : le point sur les tractations autour des EnR électriques",
+      "resume": "Le gouvernement vient d’échapper à deux motions de censure déposées sur la première partie du projet de loi de financement de la sécurité sociale (PLFSS). Il a engagé, dans la foulée, sa responsabilité sur la deuxième partie et sur la parti",
+      "url": "https://www.greenunivers.com/2026/12/budget-le-point-sur-les-tractations-autour-des-enr-electriques-441436/",
+      "published_at": "2026-12-11T16:56:04+00:00"
+    },
+    {
+      "id": "1b6ef22a4d1cd896",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Hydroélectricité : un nouveau candidat pour la Step du Lac Blanc – Lac Noir",
+      "resume": "La communauté de communes de la Vallée de Kaysersberg, les sociétés d’économie mixte SIPEnR et Grand Est Énergies, et les entreprises L’article Hydroélectricité : un nouveau candidat pour la Step du Lac Blanc – Lac Noir est apparu en premie",
+      "url": "https://www.greenunivers.com/2026/12/hydroelectricite-un-nouveau-candidat-pour-la-step-du-lac-blanc-lac-noir-441437/",
+      "published_at": "2026-12-11T16:51:56+00:00"
+    },
+    {
+      "id": "894a4c040d8a5938",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le chiffre du jour : 68 milliards d'euros",
+      "resume": "C'est le montant des pertes économiques que les onze aciéries les plus émettrices de l'Union européenne pourraient éviter au cours de la prochaine décennie, selon les travaux du Centre for Research on Energy and Clean Air (CREA) publiés le ",
+      "url": "https://www.actu-environnement.com/dit-aujourdhui/1855.html#xtor=RSS-6",
+      "published_at": "2026-12-11T16:07:24+00:00"
+    },
+    {
+      "id": "1fa6ccf669fc7ef3",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "France Renouvelables calcule des CSPE en baisse pour 2026",
+      "resume": "Il n’a échappé à personne que les prix de l’électricité pour 2027 ont beaucoup augmenté dans l’Hexagone. L’association professionnelle France Renouvelables saute sur l’occasion, pour diffuser L’article France Renouvelables calcule des CSPE ",
+      "url": "https://www.greenunivers.com/2026/12/france-renouvelables-calcule-des-cspe-en-baisse-pour-2026-441414/",
+      "published_at": "2026-12-11T15:57:54+00:00"
+    },
+    {
+      "id": "8cb58bd70c979e44",
+      "source": "Contexte Environnement",
+      "categorie": "Réglementation",
+      "titre": "Le tableau des amendements retenus sur la partie recettes du PLF 2027",
+      "resume": "Contexte publie le tableau récapitulatif des mesures retenues par le gouvernement sur la première partie du projet de loi de finances, après le déclenchement de l’article 49.3 ce 11 décembre.",
+      "url": "https://www.contexte.com/fr/article/pouvoirs/le-tableau-des-amendements-retenus-sur-la-partie-recettes-du-plf-2027_288756?source=rss",
+      "published_at": "2026-12-11T15:43:50+00:00"
+    },
+    {
+      "id": "9752cf43a6f42828",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Mode ultra-express : les critères de définition mis en consultation",
+      "resume": "Le ministère de la Transition écologique met en consultation du 9 décembre 2026 au 15 janvier 2027, un projet de décret et un projet d'arrêté qui appliquent la loi du 8 juillet 2026 visant à réduire l'impact environnemental de l'industrie t",
+      "url": "https://www.actu-environnement.com/ae/news/mode-ultra-express-criteres-definition-consultation-48917.php4#xtor=RSS-6",
+      "published_at": "2026-12-11T15:41:41+00:00"
+    },
+    {
+      "id": "2fef95aca125d5ea",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Messer passe un accord commercial et capitalistique avec Lhyfe",
+      "resume": "Lhyfe commence peut-être à voir le bout du tunnel. Le producteur d’hydrogène renouvelable concrétise l’accord amorcé cet été avec le groupe allemand Messer. Cette multinationale des gaz industriels et spéciaux investit 21 M€ dans quatre sit",
+      "url": "https://www.greenunivers.com/2026/12/messer-passe-un-accord-commercial-et-capitalistique-avec-lhyfe-441419/",
+      "published_at": "2026-12-11T15:33:29+00:00"
+    },
+    {
+      "id": "0b6572d60a2297fb",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Un sac Vuitton contre de la soupe de courges » : l'hiver 2027 vu par Alessandro Pignocchi",
+      "resume": "Et si l'hiver 2026-2027 devenait le point de départ d'un mouvement mondial qui sauve l'Humanité et préserve le vivant ? Alessandro Pignocchi imagine ce futur possible, tandis que blocages et révoltes se poursuivent. Alessandro Pignocchi est",
+      "url": "https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi",
+      "published_at": "2026-12-11T14:30:00+00:00"
+    },
+    {
+      "id": "8eb094c55335cb4e",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "À l'extrême droite, la tentation des fossiles « made in France »",
+      "resume": "Le Rassemblement national s'obstine à vouloir relancer l'exploration et l'exploitation de gisements d'hydrocarbures sur tout le territoire. Une idée qui reprend les thèmes favoris de l'extrême droite : le localisme, la souveraineté national",
+      "url": "https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France",
+      "published_at": "2026-12-11T14:23:55+00:00"
+    },
+    {
+      "id": "c71d979505aa47ea",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Le \"bien-travailler\", angle mort de la santé au travail",
+      "resume": "Année après année, les chiffres et les tendances se ressemblent. La santé au travail en France se dégrade, notamment la santé mentale. En cette fin 2026, deux nouvelles études viennent confirmer ce diagnostic. \"Par rapport à 2025, la propor",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bien-travailler-qualite-empechee-angle-mort-sante-travail-entreprise",
+      "published_at": "2026-12-11T12:45:00+00:00"
+    },
+    {
+      "id": "fd25fcdcca2d5df9",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Où stocker le graphite radioactif d'anciens réacteurs nucléaires ? 5 600 tonnes sans solution",
+      "resume": "Que faire du graphite radioactif des anciens réacteurs de la filière uranium naturel graphite gaz ( UNGG ) de Chinon, en Indre-et-Loire ? Dans un avis publié le 4 décembre, l'Autorité environnementale (Ae) examine les projets d' EDF pour ce",
+      "url": "https://reporterre.net/Ou-stocker-le-graphite-radioactif-d-anciens-reacteurs-nucleaires-5-600-tonnes-sans",
+      "published_at": "2026-12-11T12:02:39+00:00"
+    },
+    {
+      "id": "b07245c36901a064",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
+      "resume": "Le gaz radioactif, très présent dans les sols de la région, dépasse le seuil d’alerte dans nombre d’établissements scolaires. A Douarnenez, 95 parents ont choisi de porter plainte contre la municipalité, dénonçant un défaut d’information.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
+      "published_at": "2026-12-11T12:00:09+00:00"
+    },
+    {
+      "id": "312d78b3e2934470",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Chauffage au bois : une pollution mesurée jusque dans les logements",
+      "resume": "Les inserts et poêles à bûches peuvent dégrader l'air autour des maisons, et aussi celui que respirent leurs occupants. C'est ce que montre la campagne de mesures menée par l'association Respire avec le CNRS dans 53 maisons individuelles, à",
+      "url": "https://www.actu-environnement.com/ae/news/chauffage-bois-pollution-air-interieur-48916.php4#xtor=RSS-6",
+      "published_at": "2026-12-11T11:39:42+00:00"
+    },
+    {
+      "id": "3145d0dd6884e1d5",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Bovins et été caniculaire : une surmortalité de 60 % la dernière semaine de juin 2026",
+      "resume": "L'été 2026 a été mortel pour les bovins. Du 25 mai au 16 août, période marquée par des canicules particulièrement intenses en Hexagone, la mortalité bovine au niveau national est restée « constamment supérieure à la mortalité moyenne observ",
+      "url": "https://reporterre.net/Bovins-morts-de-chaud-une-surmortalite-de-60-la-derniere-semaine-de-juin-2026",
+      "published_at": "2026-12-11T11:36:16+00:00"
+    },
     {
       "id": "e149c8c73a524777",
       "source": "Novethic",
@@ -74,33 +254,6 @@
       "published_at": "2026-12-11T09:09:43+00:00"
     },
     {
-      "id": "61a6b9c40688122b",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Mort ou vif » : quatre agriculteurs probassines jugés après le saccage du domicile d'un écologiste",
-      "resume": "Le procès de quatre agriculteurs pour violences aggravées et le saccage d'un domicile d'un responsable d'une association écologiste s'est tenu à La Rochelle le 10 décembre. Absents à l'audience, ils avaient reconnu avoir agi en représailles",
-      "url": "https://reporterre.net/Mort-ou-vif-quatre-agriculteurs-probassines-juges-apres-le-saccage-du-domicile-d-un-ecologiste",
-      "published_at": "2026-12-11T09:04:53+00:00"
-    },
-    {
-      "id": "1cfe628004a0261d",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Data centers : la flexibilité pour accélérer le raccordement [Compte rendu]",
-      "resume": "Les data centers peuvent-ils répondre au besoin de flexibilité du réseau ? C’est le thème de l’intervention d’Olivier Beaufils, nouveau directeur général France d’Aurora Energy Research, société d’analyse des données sur le marché de l’éner",
-      "url": "https://www.greenunivers.com/2026/12/data-centers-la-flexibilite-pour-accelerer-le-raccordement-compte-rendu-441200/",
-      "published_at": "2026-12-11T08:15:00+00:00"
-    },
-    {
-      "id": "79ac9929362e4bfe",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Financer un Data center avec solaire + stockage [Compte rendu]",
-      "resume": "Retour d’expérience sur le financement d’un centre de données intégrant le photovoltaïque et un système de stockage d’énergie par batterie, présenté par Léo Chalon, Financial Advisory Director de Greensolver, lors de la conférence « Data ce",
-      "url": "https://www.greenunivers.com/2026/12/financer-un-data-center-avec-solaire-stockage-compte-rendu-441218/",
-      "published_at": "2026-12-11T08:00:00+00:00"
-    },
-    {
       "id": "b22b29f51c3a909a",
       "source": "Le Monde Planète",
       "categorie": "Presse",
@@ -108,24 +261,6 @@
       "resume": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
       "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
       "published_at": "2026-12-11T07:09:47+00:00"
-    },
-    {
-      "id": "24a310d9904d548b",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Tous les ingrédients d'une « crise alimentaire mondiale majeure » sont réunis",
-      "resume": "Les guerres et le blocage du détroit d'Ormuz, conjugués aux conséquences du dérèglement climatique et à un épisode El Niño de « très forte intensité », font craindre un choc sur le système alimentaire mondial. Prix des engrais qui décollent",
-      "url": "https://reporterre.net/Tous-les-ingredients-d-une-crise-alimentaire-mondiale-majeure-sont-reunis",
-      "published_at": "2026-12-11T06:05:00+00:00"
-    },
-    {
-      "id": "b76e8e8143ef1fad",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Hugues Moutouh, le préfet suspecté d'être une taupe du RN qui méprisait les défenseurs de l'environnement",
-      "resume": "L'ancien préfet du Loiret Hugues Moutouh, accusé d'être une taupe du RN , a démissionné. Homme politique, avocat, PDG ... Il a marqué le milieu écologiste pour avoir défendu, ou dirigé, des entreprises faisant fi des normes environnementale",
-      "url": "https://reporterre.net/RN-bolcheviques-Bollore-Hugues-Moutouh-l-ex-prefet-pousse-a-la-demission-qui-intimide-des",
-      "published_at": "2026-12-11T06:00:00+00:00"
     },
     {
       "id": "25913cd7cd16a712",
@@ -164,33 +299,6 @@
       "published_at": "2026-12-10T18:48:57+00:00"
     },
     {
-      "id": "5b873067c04a103a",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La Chine découvre les nouveaux dilemmes de la décarbonation",
-      "resume": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions de gaz à effet de serre. Mais le premier émetteur de CO₂ de la planète ne crie pas victoi",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
-      "published_at": "2026-12-10T18:00:08+00:00"
-    },
-    {
-      "id": "79aba062ed990f78",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-      "resume": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme p",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-      "published_at": "2026-12-10T17:33:24+00:00"
-    },
-    {
-      "id": "6af417fe5ef3d284",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Présidentielle 2027 : le baromètre de l’influence en ligne",
-      "resume": "JIN x POLITICO. L’agence de conseil en communication Jin s’associe avec POLITICO pour mesurer l’évolution de l’influence des principaux candidats à la présidentielle sur les réseaux sociaux, dans la presse et dans les réponses des assistant",
-      "url": "https://www.politico.eu/article/presidentielle-2027-le-barometre-de-linfluence-en-ligne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-10T17:15:26+00:00"
-    },
-    {
       "id": "93490f887224c6a3",
       "source": "Politico Energy EU",
       "categorie": "Réglementation",
@@ -200,31 +308,13 @@
       "published_at": "2026-12-10T17:11:54+00:00"
     },
     {
-      "id": "e6c65cdf215e1890",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Un territoire breton prend le virage de l’électrification des réseaux de chaleur",
-      "resume": "« Jusqu’ici, nous étions 100 % biomasse. Nous prenons le virage de l’électrification. » Comme en témoigne auprès de GreenUnivers L’article Un territoire breton prend le virage de l’électrification des réseaux de chaleur est apparu en premie",
-      "url": "https://www.greenunivers.com/2026/12/un-territoire-breton-prend-le-virage-de-lelectrification-des-reseaux-de-chaleur-441236/",
-      "published_at": "2026-12-10T17:04:57+00:00"
-    },
-    {
-      "id": "9a8f848f01fac341",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Stockage, diversifications… : les coulisses d’Energaïa 2026",
-      "resume": "Dans un contexte d’incertitude pour l’économie de l’électricité renouvelable tricolore, à la veille d’un projet de loi de Finances incertain et au lendemain d’un historique Conseil de politique nucléaire, le salon Energaïa organisé cette se",
-      "url": "https://www.greenunivers.com/2026/12/stockage-diversifications-les-coulisses-denergaia-2026-441263/",
-      "published_at": "2026-12-10T16:49:39+00:00"
-    },
-    {
-      "id": "b9d30ca263fae218",
-      "source": "Reporterre",
+      "id": "3db1ae8d51422162",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
-      "resume": "À l'aide d'un orchestre, des activistes ont bloqué le magasin Relay de la gare de Lyon à Paris, propriété et vitrine idéologique du milliardaire d'extrême droite Vincent Bolloré. Paris, reportage La musique de Star Wars résonne dans tout le",
-      "url": "https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon",
-      "published_at": "2026-12-10T16:48:26+00:00"
+      "titre": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 - Les Echos",
+      "resume": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUgtalpkWnBtM0N2Wngtd0RnQzhrQzBIeHU0QW9JX1p5bWZqTWx3eXhIQkJLbHBubUx3RlhPdGhzaEJiNjIxdlNDN2ZFY09tMUJxZ0FFVTNrXzU2NUdIaGJFVmZLWGFPZGZDbW5GSmlQQlNxWlFtdHpWeWJ6QXpWN05DQXVYdVBQNERvQWNwNUpzYVV4ckFhSFI2TnA1QWsyUVdINW14UjZ3UVY1WHhIZmxRUG0xWk43aG5PazNWQ0xyb0d5WWpaVGRDaWxPTzhUbmFrSVJ6akQwMktOQ3A0ejQ2ZklZTFBjS0hPeTF3?oc=5",
+      "published_at": "2026-12-10T17:00:23+00:00"
     },
     {
       "id": "9441dbd0cc554fc6",
@@ -245,33 +335,6 @@
       "published_at": "2026-12-10T16:27:07+00:00"
     },
     {
-      "id": "a6e8a11468cd9728",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Expulsion d'Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l'écologie à leur paroxysme »",
-      "resume": "Un cap a été franchi avec l'arrestation et l'expulsion du chercheur suédois Andreas Malm : la liberté d'expression et académique, ainsi que la libre circulation des personnes européennes ont été bafouées, dénoncent dans cette tribune plus d",
-      "url": "https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de",
-      "published_at": "2026-12-10T15:49:32+00:00"
-    },
-    {
-      "id": "4a12043ec5a7e196",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "MaPrimeRénov' recentrée sur les rénovations globales",
-      "resume": "L'aide MaPrimeRénov' sera recentrée sur les rénovations énergétiques d'ampleur en 2027, avec un budget ramené à 2,1 milliards d'euros, selon le ministre du Logement. Les CEE prendront le relais pour financer des travaux par gestes.",
-      "url": "https://www.actu-environnement.com/ae/news/maprimerenov-renovations-ampleur-cee-2027-anah-ministre-logement-ffb-capeb-effy-48915.php4#xtor=RSS-6",
-      "published_at": "2026-12-10T15:39:00+00:00"
-    },
-    {
-      "id": "8272374b2b6264b2",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Liaison ferroviaire de l'aéroport de Bâle-Mulhouse : la justice valide la déclaration d'utilité publique",
-      "resume": "Par un jugement du 3 décembre 2026, le tribunal administratif de Strasbourg a rejeté la requête de l'association Alsace Nature et de l'Association de défense des riverains de l'aéroport de Bâle-Mulhouse contre l'arrêté du préfet du Haut-Rhi",
-      "url": "https://www.actu-environnement.com/ae/news/liaison-ferroviaire-aeroport-bale-mulhouse-dup-48914.php4#xtor=RSS-6",
-      "published_at": "2026-12-10T15:28:08+00:00"
-    },
-    {
       "id": "2992550105f5a57e",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -288,15 +351,6 @@
       "resume": "Controverse pour l'une des enseignes de sport préférées des Français, Decathlon. Selon une enquête de Mediapart publiée le 9 décembre, plusieurs magasins du distributeur auraient retiré de leurs rayons des équipements susceptibles d'être ut",
       "url": "https://www.novethic.fr/economie-et-social/droits-humains/decathlon-manifestations-responsabilite-politique-controverse",
       "published_at": "2026-12-10T14:45:00+00:00"
-    },
-    {
-      "id": "794eb8b900382caf",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Cette usine n'a plus rien à faire ici » : une pollution à la dioxine inquiète près de Lille",
-      "resume": "L'usine Refinal à Lomme, rattachée à Lille, est soupçonnée d'avoir provoqué une pollution à la dioxine après des contrôles. Si l'entreprise nie catégoriquement avoir pollué les environs, le soupçon demeure au sein de la mairie et de la popu",
-      "url": "https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine",
-      "published_at": "2026-12-10T14:28:42+00:00"
     },
     {
       "id": "190488cdb54e7499",
@@ -326,42 +380,6 @@
       "published_at": "2026-12-10T11:54:04+00:00"
     },
     {
-      "id": "602f6bca1fdd08f0",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Lire notre dossier d'actu \"Sdage 2028-2033 : le défi du bon état des masses d'eau\"",
-      "resume": "La marche semble conséquente dans certains bassins pour atteindre le bon état des masses d’eau. La Directive-cadre sur l’eau (DCE) avait fixé cet objectif en 2000 pour 2015, avec toutefois des possibilités de report d'échéance ou d'objectif",
-      "url": "https://www.actu-environnement.com/dossier-actu/Etat-lieux-masses-eaux-cycle-gestion-directive-cadre-eau-sdage-2028-2033-125#xtor=RSS-6",
-      "published_at": "2026-12-10T11:32:25+00:00"
-    },
-    {
-      "id": "c92d6662040fa2e0",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Les pompiers du Nord, pionniers d'une IA responsable et mesurée",
-      "resume": "Entre maintien de la performance et impact environnemental, l'usage de l'IA génère des tensions difficiles à concilier. Avec l'agence Lucie, le Sdis du Nord explore la piste d'une IA soutenable autour de deux projets pilotes.",
-      "url": "https://www.actu-environnement.com/ae/news/sdis-du-nord-teste-certification-agence-lucie-ia-soutenable-48912.php4#xtor=RSS-6",
-      "published_at": "2026-12-10T11:19:33+00:00"
-    },
-    {
-      "id": "0b3157e0967772cf",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "La population de loups en forte hausse, les autorisations de prélèvements aussi",
-      "resume": "En sortie d'hiver 2025-2026, l'estimation de la population de loups en France est comprise entre 1 221 et 1 516 individus, avec un effectif moyen estimé à 1 360 individus, contre 1 082 l'année précédente, a annoncé ce jeudi 10 décembre Jean",
-      "url": "https://www.actu-environnement.com/ae/news/population-loups-hausse-prelevements-autorises-48913.php4#xtor=RSS-6",
-      "published_at": "2026-12-10T11:13:12+00:00"
-    },
-    {
-      "id": "e1acba060b735383",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Rubis : Bolloré, Dassault… Les coulisses d'une bataille boursière de longue haleine pour prendre le contrôle de la pépite de l'énergie - Les Echos",
-      "resume": "Rubis : Bolloré, Dassault… Les coulisses d'une bataille boursière de longue haleine pour prendre le contrôle de la pépite de l'énergie Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNcFlLZHFUMVdGUl9lOHF3RU1FZl95Mll5S25sSTZ1RzlkSWJfZDRWek96ekw5RmE1THZfNDFkRWlEOUtNc2dSSV90RVZkTGpzZnBfdmVOWUYwVWZkNjBwSjI1ZTZrYnRTbUVhNkdqX1JSM2pHVTk4aGxpWVpOcUZRcnlUd053T0tUYlBrblNuZnZLUUZhYWx2QWNfbzVfMnFEYWVVMVBqMXk1aExhREFmZ3J1a3AxVk4yQ0VaWW1vT1c4MmQ1ODhuVktNNDk4dVUwMXRrTG1vbFJhSDRlcjdUeW1ncFJ1ekdPaUp1RWRIOEcyTl9zMW0yTXZJaXNTSWZWREl6VlFFb1BFamNHYzgyd0J3a1JJT0M1U1dzWEJVT2tFV1BNZlhJRg?oc=5",
-      "published_at": "2026-12-10T11:06:03+00:00"
-    },
-    {
       "id": "821b684eac506a68",
       "source": "The Shift Project",
       "categorie": "Climat",
@@ -369,15 +387,6 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/lancement-du-projet-platon/",
       "published_at": "2026-12-10T10:45:04+00:00"
-    },
-    {
-      "id": "5ebd9da5c87d1025",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Un encadrement environnemental fragmenté face à l'accélération des projets",
-      "resume": "Portés par l'essor de l'IA, les centres de données échappent à un encadrement environnemental unifié : ICPE, urbanisme et énergie les saisissent par fragments, alors que la loi du 26 mai 2026 ouvre aux grands projets une voie d'accélération",
-      "url": "https://www.actu-environnement.com/ae/news/centres-donnees-encadrement-environnemental-icpe-48848.php4#xtor=RSS-6",
-      "published_at": "2026-12-10T09:30:00+00:00"
     },
     {
       "id": "46f185a2ca6235f3",
@@ -414,15 +423,6 @@
       "resume": "Réussir la transition écologique européenne sans « Buy China Act » Les Echos",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlAyT1YwM1k1akFXVV91Q05nTF9JVU1JOE03S19kTjhmS2hWWmVsdENhbHlHclN5YWJGc0ROVzdON2YxMmlMeUk2eFgxa2k5WjYtOEQwQnExOVQwY0JJTDZad25neUxlT1RTa04wWUhvcjlLRmZMRGdVbzlKaXhCYXN0R2lhUVdtRkNDV1hESmNqU014Zkp6VWlRVDNHUDF1ZThtcTdEVVhwUE5sOGlVclVGN3lUN1d6a3I5VGtUVDU?oc=5",
       "published_at": "2026-12-09T14:45:09+00:00"
-    },
-    {
-      "id": "07374924334a2b25",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Taxes, publicité, indicateurs... : comment le Haut-commissariat au plan veut pousser la sobriété",
-      "resume": "\"Et si la sobriété devenait enfin une politique publique ?\" La question n'émane pas d'une ONG écologiste, mais bel et bien de Clément Beaune, dirigeant du Haut commissariat à la stratégie et au plan (HCSP). L'organe de prospective stratégiq",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/haut-commissariat-strategie-plan-recommandations-sobriete-economie",
-      "published_at": "2026-12-09T12:45:00+00:00"
     },
     {
       "id": "7b3233e4b400c318",
@@ -641,6 +641,15 @@
       "published_at": "2026-11-26T07:00:00+00:00"
     },
     {
+      "id": "a042ce88ccc85f5d",
+      "source": "Politico Energy EU",
+      "categorie": "Réglementation",
+      "titre": "“Les COP, c’est une blague” : les critiques enflent contre les sommets climatiques après l’échec à Antalya",
+      "resume": "La fin chaotique de la COP31 pousse des pays à remettre en question tout le processus onusien de négociations climatiques.",
+      "url": "https://www.politico.eu/article/les-cop-cest-une-blague-les-critiques-enflent-contre-les-sommets-climatiques-apres-lechec-a-antalya/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published_at": "2026-11-25T20:07:06+00:00"
+    },
+    {
       "id": "b8437d647066fa90",
       "source": "The Shift Project",
       "categorie": "Climat",
@@ -648,15 +657,6 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/lancement-convention-elus-locaux-energie/",
       "published_at": "2026-11-25T08:53:30+00:00"
-    },
-    {
-      "id": "0b95226adf49ff65",
-      "source": "Contexte Environnement",
-      "categorie": "Réglementation",
-      "titre": "Ce qu’il faut attendre du règlement économie circulaire",
-      "resume": "Le texte emblématique du second mandat d’Ursula von der Leyen en matière d’environnement doit être publié le 15 décembre, après de nombreux retards. Contexte a reconstitué le contenu de ce règlement très attendu et en détaille les mesures c",
-      "url": "https://www.contexte.com/fr/article/environnement/ce-quil-faut-attendre-du-reglement-economie-circulaire_281916?source=rss",
-      "published_at": "2026-11-25T07:00:00+00:00"
     },
     {
       "id": "809112ebb6dc290f",
