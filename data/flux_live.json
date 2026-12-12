@@ -1,14 +1,95 @@
 {
-  "generated_at": "2026-12-12T04:00:25.978478+00:00",
+  "generated_at": "2026-12-12T19:26:19.194233+00:00",
   "items": [
     {
-      "id": "42153985569fe9fb",
+      "id": "56e0841c3272a7ac",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
-      "resume": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion ",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
-      "published_at": "2026-12-11T18:00:20+00:00"
+      "titre": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
+      "resume": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient d’adapter leurs pratiques.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
+      "published_at": "2026-12-12T16:00:03+00:00"
+    },
+    {
+      "id": "005762222ce625eb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
+      "resume": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
+      "published_at": "2026-12-12T15:03:47+00:00"
+    },
+    {
+      "id": "e902c5fdcdd575c0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En France, la difficile course aux petits réacteurs nucléaires",
+      "resume": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+      "published_at": "2026-12-12T13:00:20+00:00"
+    },
+    {
+      "id": "3009250f7c7a39a5",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone - Les Echos",
+      "resume": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPREkyQUZqMjJDZnd0YXB6S01zVFg4N09RWXJxV1RodXNoUFBRS2hGZjhJbjJvZkk3SmNqWXdhcUp5aVU2NzlfbXQtVE9Lby12dVctWjd1SHNJZHFZcmdMa0M0bU9DTzN0dmM2SmVDTXZTOVNCRzI2bkt3RTRsN0tZU1Fqa3JId3hMUTBodExDdXlCSHJCckN5OXd0ZFRNMngwT0pHdjdJeVhUS25BdzMtYy04bXJUbHBOLVRodVp6WFhvUXR1dXVMN3ZLMktNQW9oOGotMS1mcGgxQTBzSU1ZeFBVcGZfWGVJR3FRSTBvbw?oc=5",
+      "published_at": "2026-12-12T10:34:38+00:00"
+    },
+    {
+      "id": "3ba2b00b16c20697",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+      "resume": "Mi-décembre, Raphaël Glucksmann était le seul candidat à l’élection présidentielle à avoir évalué l’investissement public supplémentaire requis sur le quinquennat, qu’il chiffre à 200 milliards d’euros sur cinq ans, constate l’économiste, d",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
+      "published_at": "2026-12-12T09:00:21+00:00"
+    },
+    {
+      "id": "0bcac9823cdfc94a",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "S'émouvoir, c'est déjà résister",
+      "resume": "S'émouvoir, selon l'étymologie, c'est se mettre en mouvement... Voici donc quelques beaux livres, romans graphiques et bandes dessinées pour vous en donner l'occasion. Pendant la Grande Dépression qui succéda à la crise économique de 1929, ",
+      "url": "https://reporterre.net/S-emouvoir-c-est-deja-resister",
+      "published_at": "2026-12-12T06:10:00+00:00"
+    },
+    {
+      "id": "586728c2943f7116",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Cueillir des olives gratis et prendre soin d'une parcelle : une solution gagnant-gagnant",
+      "resume": "Le « commodat », ou prêt à usage, permet à des propriétaires de mettre leurs terres agricoles gratuitement à disposition d'autrui. En Provence, un collectif d'habitants s'en est emparé pour entretenir une oliveraie, où ils produisent une hu",
+      "url": "https://reporterre.net/Cueillir-des-olives-gratis-et-prendre-soin-d-une-parcelle-une-solution-gagnant-gagnant",
+      "published_at": "2026-12-12T06:05:00+00:00"
+    },
+    {
+      "id": "ed048ae54539ada6",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+      "resume": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+      "published_at": "2026-12-12T06:00:11+00:00"
+    },
+    {
+      "id": "a41c36901a0aab18",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Cyclistes et piétons : pourquoi tant de tensions ?",
+      "resume": "Les relations piétons-vélos sont-elles condamnées à se tendre ? La multiplication du nombre de cyclistes depuis 2020, dans des rues et routes souvent mal adaptées, couplée à un sentiment d'irrespect, nourrit des incompréhensions. Paris, rep",
+      "url": "https://reporterre.net/Cyclistes-et-pietons-pourquoi-tant-de-tensions",
+      "published_at": "2026-12-12T06:00:00+00:00"
+    },
+    {
+      "id": "baa0cdb424f1f468",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’Europe du Nord met un coup de frein sur les data centers",
+      "resume": "Pour justifier les moratoires et les restrictions mises en place, les autorités des pays nordiques évoquent la nécessité de garantir la stabilité du réseau électrique, ainsi que l’intérêt stratégique de ces infrastructures.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+      "published_at": "2026-12-12T05:30:17+00:00"
     },
     {
       "id": "fb7b0cdd119b29ea",
@@ -60,9 +141,18 @@
       "source": "GreenUnivers",
       "categorie": "Climat",
       "titre": "Budget : le point sur les tractations autour des EnR électriques",
-      "resume": "Le gouvernement vient d’échapper à deux motions de censure déposées sur la première partie du projet de loi de financement de la sécurité sociale (PLFSS). Il a engagé, dans la foulée, sa responsabilité sur la deuxième partie et sur la parti",
+      "resume": "Article mis à jour le 11/12/26* Le gouvernement vient d’échapper à deux motions de censure déposées sur la première partie du projet de loi de financement de la sécurité sociale (PLFSS). Il a engagé, dans la foulée, sa responsabilité sur la",
       "url": "https://www.greenunivers.com/2026/12/budget-le-point-sur-les-tractations-autour-des-enr-electriques-441436/",
       "published_at": "2026-12-11T16:56:04+00:00"
+    },
+    {
+      "id": "cdfc40c87098305c",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Les raffineries sont-elles la nouvelle mine d'or des compagnies pétrolières ? - Les Echos",
+      "resume": "Les raffineries sont-elles la nouvelle mine d'or des compagnies pétrolières ? Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU29ZT2w1UDUtU2ZqZUxnVnZKZ2JsTGgwTWlVd0tXQjN6U3JyV1pGZmVmaGZKTlRBaDA3elJhRHZQa0pKb1JuOWJ4OVhMdkZpRDQ0N1lMZmdEbkp3NVdTZGVpZVdyU2wySnRHWFY3VGRjTDdqc0pkTDU1dGJOR2txOU9NdmFfaHdXaTRpRTJsUTA1ZE42cGpjY0F3WkxlSTJZclRMOE1qYTZNVUh5TlJIRURNUm51emV3S3gwTUJ6amc4RnZLWmpXYURNNzZndGZzWnV6VXFlcE96ZVNxc1hXcg?oc=5",
+      "published_at": "2026-12-11T16:52:38+00:00"
     },
     {
       "id": "1b6ef22a4d1cd896",
@@ -128,15 +218,6 @@
       "published_at": "2026-12-11T14:30:00+00:00"
     },
     {
-      "id": "8eb094c55335cb4e",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "À l'extrême droite, la tentation des fossiles « made in France »",
-      "resume": "Le Rassemblement national s'obstine à vouloir relancer l'exploration et l'exploitation de gisements d'hydrocarbures sur tout le territoire. Une idée qui reprend les thèmes favoris de l'extrême droite : le localisme, la souveraineté national",
-      "url": "https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France",
-      "published_at": "2026-12-11T14:23:55+00:00"
-    },
-    {
       "id": "c71d979505aa47ea",
       "source": "Novethic",
       "categorie": "Presse",
@@ -146,24 +227,6 @@
       "published_at": "2026-12-11T12:45:00+00:00"
     },
     {
-      "id": "fd25fcdcca2d5df9",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Où stocker le graphite radioactif d'anciens réacteurs nucléaires ? 5 600 tonnes sans solution",
-      "resume": "Que faire du graphite radioactif des anciens réacteurs de la filière uranium naturel graphite gaz ( UNGG ) de Chinon, en Indre-et-Loire ? Dans un avis publié le 4 décembre, l'Autorité environnementale (Ae) examine les projets d' EDF pour ce",
-      "url": "https://reporterre.net/Ou-stocker-le-graphite-radioactif-d-anciens-reacteurs-nucleaires-5-600-tonnes-sans",
-      "published_at": "2026-12-11T12:02:39+00:00"
-    },
-    {
-      "id": "b07245c36901a064",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
-      "resume": "Le gaz radioactif, très présent dans les sols de la région, dépasse le seuil d’alerte dans nombre d’établissements scolaires. A Douarnenez, 95 parents ont choisi de porter plainte contre la municipalité, dénonçant un défaut d’information.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
-      "published_at": "2026-12-11T12:00:09+00:00"
-    },
-    {
       "id": "312d78b3e2934470",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -171,15 +234,6 @@
       "resume": "Les inserts et poêles à bûches peuvent dégrader l'air autour des maisons, et aussi celui que respirent leurs occupants. C'est ce que montre la campagne de mesures menée par l'association Respire avec le CNRS dans 53 maisons individuelles, à",
       "url": "https://www.actu-environnement.com/ae/news/chauffage-bois-pollution-air-interieur-48916.php4#xtor=RSS-6",
       "published_at": "2026-12-11T11:39:42+00:00"
-    },
-    {
-      "id": "3145d0dd6884e1d5",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Bovins et été caniculaire : une surmortalité de 60 % la dernière semaine de juin 2026",
-      "resume": "L'été 2026 a été mortel pour les bovins. Du 25 mai au 16 août, période marquée par des canicules particulièrement intenses en Hexagone, la mortalité bovine au niveau national est restée « constamment supérieure à la mortalité moyenne observ",
-      "url": "https://reporterre.net/Bovins-morts-de-chaud-une-surmortalite-de-60-la-derniere-semaine-de-juin-2026",
-      "published_at": "2026-12-11T11:36:16+00:00"
     },
     {
       "id": "e149c8c73a524777",
@@ -198,15 +252,6 @@
       "resume": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity […]",
       "url": "https://www.esgtoday.com/impax-asset-management-launches-sustainable-transition-focused-global-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=impax-asset-management-launches-sustainable-transition-focused-global-equity-fund",
       "published_at": "2026-12-11T10:27:18+00:00"
-    },
-    {
-      "id": "7e82db0c4e1e2f62",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
-      "resume": "Rejeté par sa mère et finalement accepté par ses congénères, le jeune macaque japonais est décédé au zoo d’Ichikawa, après avoir contracté une infection intestinale parasitaire. Son sort et l’attractivité qu’il suscitait avaient été dénoncé",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
-      "published_at": "2026-12-11T10:10:49+00:00"
     },
     {
       "id": "5197d5a794e12b21",
@@ -254,15 +299,6 @@
       "published_at": "2026-12-11T09:09:43+00:00"
     },
     {
-      "id": "b22b29f51c3a909a",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
-      "resume": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
-      "published_at": "2026-12-11T07:09:47+00:00"
-    },
-    {
       "id": "25913cd7cd16a712",
       "source": "Novethic",
       "categorie": "Presse",
@@ -281,22 +317,13 @@
       "published_at": "2026-12-11T05:30:30+00:00"
     },
     {
-      "id": "a0df07a29f1f5fdc",
-      "source": "Le Monde Planète",
+      "id": "3db1ae8d51422162",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Le programme « Eco 40-60 » du lave-linge est-il vraiment plus écologique ?",
-      "resume": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/11/le-programme-eco-40-60-du-lave-linge-est-il-vraiment-plus-ecologique_6820657_3244.html",
-      "published_at": "2026-12-11T05:15:01+00:00"
-    },
-    {
-      "id": "c8e562f7c06e5326",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-      "resume": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeu",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-      "published_at": "2026-12-10T18:48:57+00:00"
+      "titre": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 - Les Echos",
+      "resume": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUgtalpkWnBtM0N2Wngtd0RnQzhrQzBIeHU0QW9JX1p5bWZqTWx3eXhIQkJLbHBubUx3RlhPdGhzaEJiNjIxdlNDN2ZFY09tMUJxZ0FFVTNrXzU2NUdIaGJFVmZLWGFPZGZDbW5GSmlQQlNxWlFtdHpWeWJ6QXpWN05DQXVYdVBQNERvQWNwNUpzYVV4ckFhSFI2TnA1QWsyUVdINW14UjZ3UVY1WHhIZmxRUG0xWk43aG5PazNWQ0xyb0d5WWpaVGRDaWxPTzhUbmFrSVJ6akQwMktOQ3A0ejQ2ZklZTFBjS0hPeTF3?oc=5",
+      "published_at": "2026-12-10T17:27:39+00:00"
     },
     {
       "id": "93490f887224c6a3",
@@ -306,15 +333,6 @@
       "resume": "PARIS — Le conseil d’administration d’EDF a avalisé “à l’unanimité” la construction de six nouveaux réacteurs nucléaires, a annoncé le groupe par communiqué. Cette décision finale d’investissement est engageante pour l’énergéticien, mais re",
       "url": "https://www.politico.eu/article/la-construction-de-six-nouveaux-reacteurs-nucleaires-officialisee-par-edf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-12-10T17:11:54+00:00"
-    },
-    {
-      "id": "3db1ae8d51422162",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 - Les Echos",
-      "resume": "Nucléaire : EDF donne le coup d'envoi officiel du « chantier du siècle » des réacteurs EPR2 Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUgtalpkWnBtM0N2Wngtd0RnQzhrQzBIeHU0QW9JX1p5bWZqTWx3eXhIQkJLbHBubUx3RlhPdGhzaEJiNjIxdlNDN2ZFY09tMUJxZ0FFVTNrXzU2NUdIaGJFVmZLWGFPZGZDbW5GSmlQQlNxWlFtdHpWeWJ6QXpWN05DQXVYdVBQNERvQWNwNUpzYVV4ckFhSFI2TnA1QWsyUVdINW14UjZ3UVY1WHhIZmxRUG0xWk43aG5PazNWQ0xyb0d5WWpaVGRDaWxPTzhUbmFrSVJ6akQwMktOQ3A0ejQ2ZklZTFBjS0hPeTF3?oc=5",
-      "published_at": "2026-12-10T17:00:23+00:00"
     },
     {
       "id": "9441dbd0cc554fc6",
@@ -423,24 +441,6 @@
       "resume": "Réussir la transition écologique européenne sans « Buy China Act » Les Echos",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlAyT1YwM1k1akFXVV91Q05nTF9JVU1JOE03S19kTjhmS2hWWmVsdENhbHlHclN5YWJGc0ROVzdON2YxMmlMeUk2eFgxa2k5WjYtOEQwQnExOVQwY0JJTDZad25neUxlT1RTa04wWUhvcjlLRmZMRGdVbzlKaXhCYXN0R2lhUVdtRkNDV1hESmNqU014Zkp6VWlRVDNHUDF1ZThtcTdEVVhwUE5sOGlVclVGN3lUN1d6a3I5VGtUVDU?oc=5",
       "published_at": "2026-12-09T14:45:09+00:00"
-    },
-    {
-      "id": "7b3233e4b400c318",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« On gagne deux ans de développement commercial » : pourquoi la deeptech Fairmat rachète un équipementier - Les Echos",
-      "resume": "« On gagne deux ans de développement commercial » : pourquoi la deeptech Fairmat rachète un équipementier Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWTA3RXFyVWUtTWdTRjBZcUZHSl94V1lvV2M0c0wyU1pXRDVCMUxlQ1FlUHVMTUUwbFRoampkTGc3em4tRGNyWDd1dWo5OG1wcVBGd01nZkxnMnFjejJ1YXMyUkVOYkg1NDlER0VxZURtbmJRMkVRNXRNSW1ud2tjMEg3Vy16MFRKcjh2VTZvMmRzeE00TWUxM0FqZkgzZzJNRzFXdXRmMGZtU0c0WFd6WGxndzVhTDNOelVKRFV0bDVJOUw2RUFObGNmd1U0OGVkdF9lQlhwNTlCUDBzNXFvZQ?oc=5",
-      "published_at": "2026-12-09T05:45:08+00:00"
-    },
-    {
-      "id": "5ffe8b8c19d47561",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon - Les Echos",
-      "resume": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcDFPYlpyNG4yZmE5Umt3dzJjTmM5RDJCeFhNaXNLWDAwMGxsb1lBZTJNYmR2eGtBQnc0LU1uM1VQOC11WWtEenB3QW4zaXh4Q1JYX0Z1MjZ0VGhxQ0Jic1I0RVFyVWVvOHJxTjl1ZmVDa3BBdmJFVUVUR3VTVk96UWFyZVNISTFUYkFpNG9vM1pPaTlBaUtnekYtYk96WVd6VzE2LUVYYkVZZmhwYXRkRU84cDRHQm8wTEhEQUpRRWVkQ0VwN1QwbzBBejN5WHl0TWh1YllvR0ZFU3V1c1BtaVpqVkktRFRFNXloZjdHWmg1WjY3NXF2blVqeUhTV3RmYVE?oc=5",
-      "published_at": "2026-12-08T19:03:19+00:00"
     },
     {
       "id": "951b0416c1d1e9a4",
