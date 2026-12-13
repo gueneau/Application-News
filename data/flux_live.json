@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-12T19:26:19.194233+00:00",
+  "generated_at": "2026-12-13T08:04:16.375641+00:00",
   "items": [
+    {
+      "id": "84c532047b29dd5d",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
+      "resume": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
+      "published_at": "2026-12-13T07:00:06+00:00"
+    },
+    {
+      "id": "9774a9064aa2fab4",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Intelligence artificielle : tout comprendre à cette bombe écologique",
+      "resume": "Les data centers sont de plus en plus puissants, de plus en plus gloutons en électricité, en minéraux... Reporterre fait le point, en vidéo, sur le coût écologique de l'explosion de l'intelligence artificielle. Des centres de données qui co",
+      "url": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
+      "published_at": "2026-12-13T06:00:00+00:00"
+    },
+    {
+      "id": "f8312be43f0f1e33",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "resume": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "published_at": "2026-12-12T20:29:18+00:00"
+    },
     {
       "id": "56e0841c3272a7ac",
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
-      "resume": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient d’adapter leurs pratiques.",
+      "resume": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient de faire évoluer leurs pratiques.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
       "published_at": "2026-12-12T16:00:03+00:00"
     },
@@ -35,7 +62,7 @@
       "titre": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone - Les Echos",
       "resume": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPREkyQUZqMjJDZnd0YXB6S01zVFg4N09RWXJxV1RodXNoUFBRS2hGZjhJbjJvZkk3SmNqWXdhcUp5aVU2NzlfbXQtVE9Lby12dVctWjd1SHNJZHFZcmdMa0M0bU9DTzN0dmM2SmVDTXZTOVNCRzI2bkt3RTRsN0tZU1Fqa3JId3hMUTBodExDdXlCSHJCckN5OXd0ZFRNMngwT0pHdjdJeVhUS25BdzMtYy04bXJUbHBOLVRodVp6WFhvUXR1dXVMN3ZLMktNQW9oOGotMS1mcGgxQTBzSU1ZeFBVcGZfWGVJR3FRSTBvbw?oc=5",
-      "published_at": "2026-12-12T10:34:38+00:00"
+      "published_at": "2026-12-12T10:31:54+00:00"
     },
     {
       "id": "3ba2b00b16c20697",
@@ -65,15 +92,6 @@
       "published_at": "2026-12-12T06:05:00+00:00"
     },
     {
-      "id": "ed048ae54539ada6",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-      "resume": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
-      "published_at": "2026-12-12T06:00:11+00:00"
-    },
-    {
       "id": "a41c36901a0aab18",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -81,15 +99,6 @@
       "resume": "Les relations piétons-vélos sont-elles condamnées à se tendre ? La multiplication du nombre de cyclistes depuis 2020, dans des rues et routes souvent mal adaptées, couplée à un sentiment d'irrespect, nourrit des incompréhensions. Paris, rep",
       "url": "https://reporterre.net/Cyclistes-et-pietons-pourquoi-tant-de-tensions",
       "published_at": "2026-12-12T06:00:00+00:00"
-    },
-    {
-      "id": "baa0cdb424f1f468",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’Europe du Nord met un coup de frein sur les data centers",
-      "resume": "Pour justifier les moratoires et les restrictions mises en place, les autorités des pays nordiques évoquent la nécessité de garantir la stabilité du réseau électrique, ainsi que l’intérêt stratégique de ces infrastructures.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
-      "published_at": "2026-12-12T05:30:17+00:00"
     },
     {
       "id": "fb7b0cdd119b29ea",
@@ -207,15 +216,6 @@
       "resume": "Lhyfe commence peut-être à voir le bout du tunnel. Le producteur d’hydrogène renouvelable concrétise l’accord amorcé cet été avec le groupe allemand Messer. Cette multinationale des gaz industriels et spéciaux investit 21 M€ dans quatre sit",
       "url": "https://www.greenunivers.com/2026/12/messer-passe-un-accord-commercial-et-capitalistique-avec-lhyfe-441419/",
       "published_at": "2026-12-11T15:33:29+00:00"
-    },
-    {
-      "id": "0b6572d60a2297fb",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Un sac Vuitton contre de la soupe de courges » : l'hiver 2027 vu par Alessandro Pignocchi",
-      "resume": "Et si l'hiver 2026-2027 devenait le point de départ d'un mouvement mondial qui sauve l'Humanité et préserve le vivant ? Alessandro Pignocchi imagine ce futur possible, tandis que blocages et révoltes se poursuivent. Alessandro Pignocchi est",
-      "url": "https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi",
-      "published_at": "2026-12-11T14:30:00+00:00"
     },
     {
       "id": "c71d979505aa47ea",
@@ -434,13 +434,13 @@
       "published_at": "2026-12-10T05:45:00+00:00"
     },
     {
-      "id": "cfff96c9c8e1ad41",
+      "id": "5ffe8b8c19d47561",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Réussir la transition écologique européenne sans « Buy China Act » - Les Echos",
-      "resume": "Réussir la transition écologique européenne sans « Buy China Act » Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlAyT1YwM1k1akFXVV91Q05nTF9JVU1JOE03S19kTjhmS2hWWmVsdENhbHlHclN5YWJGc0ROVzdON2YxMmlMeUk2eFgxa2k5WjYtOEQwQnExOVQwY0JJTDZad25neUxlT1RTa04wWUhvcjlLRmZMRGdVbzlKaXhCYXN0R2lhUVdtRkNDV1hESmNqU014Zkp6VWlRVDNHUDF1ZThtcTdEVVhwUE5sOGlVclVGN3lUN1d6a3I5VGtUVDU?oc=5",
-      "published_at": "2026-12-09T14:45:09+00:00"
+      "titre": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon - Les Echos",
+      "resume": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcDFPYlpyNG4yZmE5Umt3dzJjTmM5RDJCeFhNaXNLWDAwMGxsb1lBZTJNYmR2eGtBQnc0LU1uM1VQOC11WWtEenB3QW4zaXh4Q1JYX0Z1MjZ0VGhxQ0Jic1I0RVFyVWVvOHJxTjl1ZmVDa3BBdmJFVUVUR3VTVk96UWFyZVNISTFUYkFpNG9vM1pPaTlBaUtnekYtYk96WVd6VzE2LUVYYkVZZmhwYXRkRU84cDRHQm8wTEhEQUpRRWVkQ0VwN1QwbzBBejN5WHl0TWh1YllvR0ZFU3V1c1BtaVpqVkktRFRFNXloZjdHWmg1WjY3NXF2blVqeUhTV3RmYVE?oc=5",
+      "published_at": "2026-12-08T19:03:19+00:00"
     },
     {
       "id": "951b0416c1d1e9a4",
