@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-13T08:04:16.375641+00:00",
+  "generated_at": "2026-12-13T23:58:02.948585+00:00",
   "items": [
+    {
+      "id": "4eae749908e154f3",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
+      "resume": "Champagne, crémant, comté… Le changement climatique pourrait (aussi) ruiner nos repas de fête. Une analyse de l'Energy and Climate Intelligence Unit ( ECIU ) montre que la sécheresse et les phénomènes météorologiques extrêmes forcent les pr",
+      "url": "https://reporterre.net/Cidre-comte-champagne-Les-produits-d-origine-protegee-sont-affectes-par-le-dereglement",
+      "published_at": "2026-12-13T23:30:00+00:00"
+    },
+    {
+      "id": "f359f59d2fb62e1b",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
+      "resume": "Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au pompage des 7 000 tonnes d",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
+      "published_at": "2026-12-13T15:00:03+00:00"
+    },
+    {
+      "id": "20c35e76f4318f94",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
+      "resume": "« Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus en 2026, en date de ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html",
+      "published_at": "2026-12-13T13:46:41+00:00"
+    },
+    {
+      "id": "2c53e759424fdb30",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "ESG Today: Week in Review",
+      "resume": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally – […]",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
+      "published_at": "2026-12-13T12:29:00+00:00"
+    },
     {
       "id": "84c532047b29dd5d",
       "source": "Le Monde Planète",
@@ -23,8 +59,8 @@
       "id": "f8312be43f0f1e33",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "resume": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio",
+      "titre": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "resume": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu, et depuis 1962 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut nation",
       "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
       "published_at": "2026-12-12T20:29:18+00:00"
     },
@@ -47,31 +83,13 @@
       "published_at": "2026-12-12T15:03:47+00:00"
     },
     {
-      "id": "e902c5fdcdd575c0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En France, la difficile course aux petits réacteurs nucléaires",
-      "resume": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-      "published_at": "2026-12-12T13:00:20+00:00"
-    },
-    {
       "id": "3009250f7c7a39a5",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
       "titre": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone - Les Echos",
       "resume": "Les ministres de l'UE échouent à se mettre d'accord sur la réforme du marché du carbone Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPREkyQUZqMjJDZnd0YXB6S01zVFg4N09RWXJxV1RodXNoUFBRS2hGZjhJbjJvZkk3SmNqWXdhcUp5aVU2NzlfbXQtVE9Lby12dVctWjd1SHNJZHFZcmdMa0M0bU9DTzN0dmM2SmVDTXZTOVNCRzI2bkt3RTRsN0tZU1Fqa3JId3hMUTBodExDdXlCSHJCckN5OXd0ZFRNMngwT0pHdjdJeVhUS25BdzMtYy04bXJUbHBOLVRodVp6WFhvUXR1dXVMN3ZLMktNQW9oOGotMS1mcGgxQTBzSU1ZeFBVcGZfWGVJR3FRSTBvbw?oc=5",
-      "published_at": "2026-12-12T10:31:54+00:00"
-    },
-    {
-      "id": "3ba2b00b16c20697",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
-      "resume": "Mi-décembre, Raphaël Glucksmann était le seul candidat à l’élection présidentielle à avoir évalué l’investissement public supplémentaire requis sur le quinquennat, qu’il chiffre à 200 milliards d’euros sur cinq ans, constate l’économiste, d",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
-      "published_at": "2026-12-12T09:00:21+00:00"
+      "published_at": "2026-12-12T10:34:38+00:00"
     },
     {
       "id": "0bcac9823cdfc94a",
@@ -108,15 +126,6 @@
       "resume": "La sixième étape des négociations, terminée jeudi 10 décembre, n'a pas fait grand bruit. Ces discussions pendant dix jours à Nairobi (Kenya) étaient pourtant sur un sujet d'une importance considérable : la création d'un traité fiscal intern",
       "url": "https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte",
       "published_at": "2026-12-11T17:54:07+00:00"
-    },
-    {
-      "id": "e40c98586d60072d",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
-      "resume": "Le Sénat prépare son cadeau de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Adopté en commission des affaires",
-      "url": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
-      "published_at": "2026-12-11T17:41:06+00:00"
     },
     {
       "id": "52b9520ab5e514e2",
@@ -389,15 +398,6 @@
       "published_at": "2026-12-10T12:53:51+00:00"
     },
     {
-      "id": "ae1d1969a2466945",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Copenhagen Infrastructure Partners Raises €2.5 Billion for Energy Transition Credit Fund",
-      "resume": "Energy transition infrastructure-focused investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has raised […]",
-      "url": "https://www.esgtoday.com/copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund/?utm_source=rss&utm_medium=rss&utm_campaign=copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund",
-      "published_at": "2026-12-10T11:54:04+00:00"
-    },
-    {
       "id": "821b684eac506a68",
       "source": "The Shift Project",
       "categorie": "Climat",
@@ -434,13 +434,13 @@
       "published_at": "2026-12-10T05:45:00+00:00"
     },
     {
-      "id": "5ffe8b8c19d47561",
+      "id": "cfff96c9c8e1ad41",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon - Les Echos",
-      "resume": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcDFPYlpyNG4yZmE5Umt3dzJjTmM5RDJCeFhNaXNLWDAwMGxsb1lBZTJNYmR2eGtBQnc0LU1uM1VQOC11WWtEenB3QW4zaXh4Q1JYX0Z1MjZ0VGhxQ0Jic1I0RVFyVWVvOHJxTjl1ZmVDa3BBdmJFVUVUR3VTVk96UWFyZVNISTFUYkFpNG9vM1pPaTlBaUtnekYtYk96WVd6VzE2LUVYYkVZZmhwYXRkRU84cDRHQm8wTEhEQUpRRWVkQ0VwN1QwbzBBejN5WHl0TWh1YllvR0ZFU3V1c1BtaVpqVkktRFRFNXloZjdHWmg1WjY3NXF2blVqeUhTV3RmYVE?oc=5",
-      "published_at": "2026-12-08T19:03:19+00:00"
+      "titre": "Réussir la transition écologique européenne sans « Buy China Act » - Les Echos",
+      "resume": "Réussir la transition écologique européenne sans « Buy China Act » Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlAyT1YwM1k1akFXVV91Q05nTF9JVU1JOE03S19kTjhmS2hWWmVsdENhbHlHclN5YWJGc0ROVzdON2YxMmlMeUk2eFgxa2k5WjYtOEQwQnExOVQwY0JJTDZad25neUxlT1RTa04wWUhvcjlLRmZMRGdVbzlKaXhCYXN0R2lhUVdtRkNDV1hESmNqU014Zkp6VWlRVDNHUDF1ZThtcTdEVVhwUE5sOGlVclVGN3lUN1d6a3I5VGtUVDU?oc=5",
+      "published_at": "2026-12-09T14:45:09+00:00"
     },
     {
       "id": "951b0416c1d1e9a4",
