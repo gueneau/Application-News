@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-17T02:56:49.232617+00:00",
+  "generated_at": "2026-12-17T09:13:57.702873+00:00",
   "items": [
+    {
+      "id": "213ba1e50c90226d",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »",
+      "resume": "Il est désormais connu pour son arrachage de bouchon de bouteille d'eau, afin de symboliser l'« ineptie » des normes environnementales. Le programme écologique de l'ultralibéral David Lisnard se résume en sa confiance en l'« innovation ». C",
+      "url": "https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous",
+      "published_at": "2026-12-17T08:36:33+00:00"
+    },
+    {
+      "id": "bb7317e5645ae727",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Recul du trait de côte : quel avenir pour l'agriculture littorale ?",
+      "resume": "Les risques littoraux fragilisent les terres et exploitations agricoles littorales. Les outils juridiques d'adaptation permettent-ils d'assurer leur continuité, notamment par l'accès à des terres de remplacement ?",
+      "url": "https://www.actu-environnement.com/ae/news/recul-trait-cote-agriculture-littorale-foncier-48853.php4#xtor=RSS-6",
+      "published_at": "2026-12-17T08:30:00+00:00"
+    },
+    {
+      "id": "b8b4b7a3faea2c7b",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire",
+      "resume": "Avec son calendrier écologiste, Reporterre vous invite à rompre avec l'accélérationnisme ambiant pour faire place à la diversité des rythmes du vivant. Reprendre le contrôle de notre temps, n'est-ce pas une bonne résolution ? Nous entrons d",
+      "url": "https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps",
+      "published_at": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "id": "5ee7052e4cc47a97",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Industrie verte : le difficile chemin vers la décarbonation",
+      "resume": "Bilan en demi-teinte. Le Réseau action climat et France nature environnement (FNE) ont passé en revue les émissions des 50 sites industriels français les plus émetteurs de gaz à effet de serre pour la quatrième année consécutive. Ils consta",
+      "url": "https://www.novethic.fr/finance-durable/finance-verte/industrie-verte-difficile-chemin-vers-decarbonation",
+      "published_at": "2026-12-17T05:45:00+00:00"
+    },
+    {
+      "id": "171aa06a78c71227",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+      "resume": "Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, comparable, à un endroit",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+      "published_at": "2026-12-17T05:00:16+00:00"
+    },
+    {
+      "id": "66ed8851db913c1a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans le Vercors, Pont-en-Royans contraint de sacrifier un quartier en raison de la multiplication des éboulements",
+      "resume": "Dans le très touristique village isérois, construit en partie à flanc de montagne, un quartier sera entièrement détruit au printemps 2027 en raison des chutes de roches du mont Baret, accentuées par le changement climatique.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/17/dans-le-vercors-pont-en-royans-contraint-de-sacrifier-un-quartier-en-raison-de-la-multiplication-des-eboulements_6822499_3244.html",
+      "published_at": "2026-12-17T05:00:05+00:00"
+    },
     {
       "id": "50fc07b2d2d958ac",
       "source": "Les Echos Environnement",
@@ -167,8 +221,8 @@
       "id": "385c35a3ee70de5c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement - Investir Les Echos",
-      "resume": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement Investir Les Echos",
+      "titre": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement - Les Echos",
+      "resume": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement Les Echos",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMExUZXAtMGJWakNVdFdkaEZzLXBRUm9kc0tQQnRycWxvZnlYN3RDQmhTZ0poM1lmQVdlZ0JyejFfclBCVWxQRVJPNXAwTFJ5ajM1QWZ6ZjhMd0VXY01CeldROVJEa0o5akFxbWFVbll0RVNDUGxxZENpcGtvSkdReWhDMXdIR2xJQjhsZ1FNY1pQMy1xQVk5Y0RZMFBHN3lMNGFKVVI3Qmk1c0ktOE1ET01QUURZXy03STcycnUydUVQM3dCZUlfRzdxc0R3blZRYXdrSWtHVEZvRy03blRXaXVONnZDTDlCcjhrRzNYNnBSVktvWGhiMWJ0N0JISDNtVktlRQ?oc=5",
       "published_at": "2026-12-16T14:45:12+00:00"
     },
@@ -194,7 +248,7 @@
       "id": "05f89f0652731600",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Sardines, maquereaux et merlans : les nouveaux quotas de pêche de l'UE manquent d'ambition",
+      "titre": "Sardines, maquereaux et merlans : l'UE s'accorde sur de nouveaux quotas de pêche",
       "resume": "Après de longues heures de négociation, les pays de l'Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16 décembre, sur les quotas de pêche de 2027. Concernant la sole du golfe de Gascogne, dont l'état des populations",
       "url": "https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition",
       "published_at": "2026-12-16T14:10:30+00:00"
@@ -218,33 +272,6 @@
       "published_at": "2026-12-16T13:46:56+00:00"
     },
     {
-      "id": "3455f11c5d02fb74",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
-      "resume": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombreuses discussions à Bruxelles ; elle se heurtait en particulier à une loi de 2024 favorisan",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
-      "published_at": "2026-12-16T13:45:18+00:00"
-    },
-    {
-      "id": "236b080baa3445c8",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "La filière foie gras gavée d'aides publiques en Nouvelle-Aquitaine",
-      "resume": "Les aides publiques maintiennent à flot la filière foie gras de Nouvelle-Aquitaine, qui assure 56 % de la production nationale de canards gras. C'est ce qu'affirme l'Observatoire des subventions et aides agricoles en France. Cette ONG a pub",
-      "url": "https://reporterre.net/La-filiere-foie-gras-gavee-d-aides-publiques-en-Nouvelle-Aquitaine",
-      "published_at": "2026-12-16T13:33:03+00:00"
-    },
-    {
-      "id": "de9dbdf427d2ffbe",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
-      "resume": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
-      "published_at": "2026-12-16T13:12:38+00:00"
-    },
-    {
       "id": "483c71dbdf18146e",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -261,15 +288,6 @@
       "resume": "Cap sur l'économie circulaire en Europe ? Le 15 décembre, la Commission européenne a présenté son nouveau projet de Circular Economy Act (CEA), afin de faire de l'économie circulaire un levier de souveraineté industrielle et de compétitivit",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/circular-economy-act-ue-economie-circulaire-souverainete-matieres-premieres",
       "published_at": "2026-12-16T12:45:00+00:00"
-    },
-    {
-      "id": "83b2c6e851c44771",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
-      "resume": "Le Brésil a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence » du document sur le climat. Le G20 a pour membres les 19 États les plus économiquement « importants » dans le mond",
-      "url": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
-      "published_at": "2026-12-16T12:24:33+00:00"
     },
     {
       "id": "0febdca14bfbe6b1",
@@ -297,15 +315,6 @@
       "resume": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research […]",
       "url": "https://www.esgtoday.com/integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening/?utm_source=rss&utm_medium=rss&utm_campaign=integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening",
       "published_at": "2026-12-16T11:14:07+00:00"
-    },
-    {
-      "id": "7bf3616224947f5c",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Eau, solaire, ICPE : un décret retouche les autorisations d'urbanisme",
-      "resume": "Un décret révise les dossiers et les délais d'instruction des autorisations d'urbanisme. Gestion des eaux pluviales, énergies renouvelables, installations classées : tour d'horizon des règles applicables aux demandes déposées dès le 1er fév",
-      "url": "https://www.actu-environnement.com/ae/news/decret-urbanisme-eaux-pluviales-solaire-icpe-48933.php4#xtor=RSS-6",
-      "published_at": "2026-12-16T10:50:21+00:00"
     },
     {
       "id": "a5cf6eb9711075b6",
@@ -423,15 +432,6 @@
       "resume": "Précarité, droits des personnes migrantes, recul dans le contrôle des armements… Plusieurs pays européens affichent un recul inquiétant sur leur prise en compte des droits humains, révèle la nouvelle édition du classement des Etats membres ",
       "url": "https://www.novethic.fr/finance-durable/tendances-de-marche/droits-humains-les-notes-des-etats-se-degradent-une-alerte-pour-les-investisseurs",
       "published_at": "2026-12-14T10:59:55+00:00"
-    },
-    {
-      "id": "8565a4307c6bf7fb",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Derrière la magie des parcs d'attractions, des territoires sous pression",
-      "resume": "L’article Derrière la magie des parcs d'attractions, des territoires sous pression est apparu en premier sur Novethic .",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/le-modele-des-parcs-attractions-peut-il-encore-faire-rever-les-territoires",
-      "published_at": "2026-12-14T08:21:58+00:00"
     },
     {
       "id": "cd7fb86e92bdc117",
