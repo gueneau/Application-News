@@ -1,6 +1,177 @@
 {
-  "generated_at": "2026-12-18T09:58:26.391619+00:00",
+  "generated_at": "2026-12-18T16:05:08.755507+00:00",
   "items": [
+    {
+      "id": "33fe0f3b6e9c1528",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Bruxelles propose un paquet législatif pour concrétiser les ambitions européennes",
+      "resume": "La Commission européenne présente cinq textes sur l'économie circulaire. Deux grands objectifs sont poursuivis : simplifier les procédures et lever les barrières sur le marché unique ; et soutenir la disponibilité des matières à recycler.",
+      "url": "https://www.actu-environnement.com/ae/news/acte-legislatif-economique-circulaire-commission-europeenne-48952.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T15:39:52+00:00"
+    },
+    {
+      "id": "86e58de3c87d6e31",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Préjudice écologique : la Cour de cassation précise les règles d'évaluation et d'affectation de la réparation",
+      "resume": "Pour évaluer un préjudice écologique, les juges apprécient souverainement la méthode de calcul qui leur apparaît la plus adaptée. Et ils n'ont pas à rappeler l'affectation, prévue par l'article 1249 du code civil, des sommes allouées à la r",
+      "url": "https://www.actu-environnement.com/ae/news/prejudice-ecologique-evaluation-affectation-cassation-48954.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T15:39:10+00:00"
+    },
+    {
+      "id": "7bd2b77011ba6298",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Avec le départ d'António Guterres, l'ONU perd sa boussole dans la bataille climatique",
+      "resume": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle.",
+      "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
+      "published_at": "2026-12-18T15:37:34+00:00"
+    },
+    {
+      "id": "2b65c2e666dc3e1e",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "PAC : Bruxelles veut assouplir le financement de l'irrigation et des retenues d'eau",
+      "resume": "Le 17 décembre, la Commission européenne a présenté une proposition de règlement modifiant la politique agricole commune (PAC) 2023-2027. Objectif affiché : aider les agriculteurs face à la flambée des prix de l'énergie liée à la crise au M",
+      "url": "https://www.actu-environnement.com/ae/news/pac-financement-irrigation-retenues-eau-48951.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T15:03:48+00:00"
+    },
+    {
+      "id": "0bbdf69c7f32de99",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+      "resume": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’alternative, l’Europe peine à se dépa",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+      "published_at": "2026-12-18T15:00:08+00:00"
+    },
+    {
+      "id": "8bb0d87331900961",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les documents de la semaine",
+      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "published_at": "2026-12-18T14:49:22+00:00"
+    },
+    {
+      "id": "03ec9720d880cc30",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’agenda de la transition énergétique",
+      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
+      "published_at": "2026-12-18T14:33:17+00:00"
+    },
+    {
+      "id": "afb1f4911d181914",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Après l’inauguration d’un tunnelier « Rachel » Carson par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
+      "resume": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en contrant les ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
+      "published_at": "2026-12-18T13:40:32+00:00"
+    },
+    {
+      "id": "cb85234a08d8a9b3",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "\"Refonder la RSE\" : les propositions se multiplient après le backlash",
+      "resume": "\"Il nous faut sortir de la torpeur et réinventer conceptuellement la responsabilité sociale des entreprises (RSE)\". C'est l'appel que lançait Patrick d'Humières, porte-parole du think tank Fair corporate coalition, lors d'un colloque organi",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/refonder-rse-propositions-multiplient-backlash",
+      "published_at": "2026-12-18T13:00:00+00:00"
+    },
+    {
+      "id": "08dc68d62c52545b",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Quatre Péruviens lancent une action en justice contre l'énergéticien allemand RWE",
+      "resume": "Quatre habitants de la ville andine de Huaraz (Pérou) ont intenté cette semaine une action en justice devant le tribunal de district d'Essen (Allemagne) contre l'énergéticien allemand RWE, a informé, ce jeudi 17 décembre, l'ONG Germanwatch ",
+      "url": "https://www.actu-environnement.com/ae/news/peruviens-action-justice-rwe-inondation-glaciaire-48948.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T12:46:47+00:00"
+    },
+    {
+      "id": "f1ed08cefc97e056",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Lutte contre les fraudes à la rénovation : la DGCCRF fait état de poursuites pénales",
+      "resume": "Afin de lutter contre les arnaques dans le secteur de la rénovation énergétique des logements, la Direction générale de la répression des fraudes (DGCCRF) a annoncé le 17 décembre avoir contrôlé, en 2025, plus de 1 000 professionnels, dont ",
+      "url": "https://www.actu-environnement.com/ae/news/dgccrf-renovation-energetique-fraudes-poursuites-penales-48949.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T12:43:31+00:00"
+    },
+    {
+      "id": "40b7b428ca98c166",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
+      "resume": "Le Conseil constitutionnel a validé, le 17 décembre, la loi contestée instaurant une présomption d'usage légal des armes par les forces de l'État, que les parlementaires de gauche avaient qualifiée de « permis de tuer ». Adopté définitiveme",
+      "url": "https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat",
+      "published_at": "2026-12-18T12:11:48+00:00"
+    },
+    {
+      "id": "c4e2ff5641e353fc",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au Bangladesh, de mystérieuses morts en série parmi les employés d’une centrale nucléaire du géant russe Rosatom",
+      "resume": "Selon la police bangladaise, 51 ressortissants russes sont décédés depuis 2017, dont neuf en 2026. La Russie privilégie la thèse des « affections cardiovasculaires aiguës » dues aux « spécificités climatiques ».",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/au-bangladesh-de-mysterieuses-morts-en-serie-frappent-des-employes-d-une-centrale-nucleaire-du-geant-russe-rosatom_6822819_3210.html",
+      "published_at": "2026-12-18T12:00:08+00:00"
+    },
+    {
+      "id": "7ca856730bdf6a28",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "L'induction électromagnétique pour recharger les véhicules électriques sans câbles",
+      "resume": "Administrations, collectivités, grandes entreprises... À ce jour, la jeune pousse Up and Charge a déployé une trentaine de ses bornes de recharge sans câble, principalement sur le segment du b to b. Dans un premier temps – elle commercialis",
+      "url": "https://www.actu-environnement.com/ae/news/up-and-charge-propose-des-bornes-de-recharge-a-induction-sans-cable-pour-les-ve-48947.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T11:14:53+00:00"
+    },
+    {
+      "id": "dadc8c48338a7476",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Les députés autorisent la location de passoires thermiques en cas de rénovation",
+      "resume": "La saga de la location des passoires thermiques se poursuit. Le 16 décembre, les députés ont adopté en nouvelle lecture, par 239 voix contre 54, le projet de loi de relance et de décentralisation du logement. L'interdiction de louer des pas",
+      "url": "https://reporterre.net/Les-deputes-autorisent-la-location-de-passoires-thermiques-en-cas-de-renovation",
+      "published_at": "2026-12-18T10:54:58+00:00"
+    },
+    {
+      "id": "699c25dce66f48a7",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
+      "resume": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based […]",
+      "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
+      "published_at": "2026-12-18T10:37:39+00:00"
+    },
+    {
+      "id": "6d9c168f7905b7bf",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
+      "resume": "La Cour administrative suprême finlandaise a donné raison, jeudi 17 décembre, à deux ONG environnementales qui reprochaient à la coalition au pouvoir d’enfreindre la loi climatique, qui vise la neutralité carbone en 2035.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
+      "published_at": "2026-12-18T10:30:03+00:00"
+    },
+    {
+      "id": "cf5e8a9c3ca89440",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France - Les Echos",
+      "resume": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSUxtSDJoVkxIajczQzQ5NloyMDJyWkhERGVpcldMSS1vSUcxbE5Tc2FXdXNra1hnRFRfeWhpQktaQjFYNUV5NHlqaE5IeVVEYjJlaFFpamx5anhUN1RKT0EwWV9WUnRod1lJMnFLLVJaMXFOR19ZV2VvXzVyS1JyZlB5RTk2QzFIZ3FxZmxGSDM2Z1pZZXVNdE9ORjZmRVBMMzFjbVpVdHVXbHAzRFQxVEVyS1lDOE5PTjF0a0xHZ1hJYkQydnVHaWh3aG9BWi13YTdWVWlyM005MEY5Rm9GNUNrT3lSMGFVcXktY3o2RjNlVDNrWkJCSkV2WjJuUVBkalRzcElsa3lDbVJr?oc=5",
+      "published_at": "2026-12-18T10:05:00+00:00"
+    },
+    {
+      "id": "c9f26870e705c3f1",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Décarbonation de l’industrie et du grand tertiaire : master class [Compte rendu]",
+      "resume": "Lors de la conférence « Décarbonation de l’industrie et du grand tertiaire » de GreenUnivers le 3 décembre à Paris, deux master class ont été organisées. Nous vous proposons de retrouver les présentations des intervenants ci-dessous. Master",
+      "url": "https://www.greenunivers.com/2026/12/decarbonation-de-lindustrie-et-du-grand-tertiaire-master-class-compte-rendu-442032/",
+      "published_at": "2026-12-18T10:00:00+00:00"
+    },
     {
       "id": "c914eb6b7f2ffe96",
       "source": "I4CE",
@@ -56,20 +227,11 @@
       "published_at": "2026-12-18T07:32:00+00:00"
     },
     {
-      "id": "f86ed8faadb9a7ac",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "La filière des gaz renouvelables lorgne sur l’Europe",
-      "resume": "« L’export prend une place plus importante dans les perspectives de croissance. » C’est le constat dressé par Jérémy Robiolle, directeur du développement de Xerfi. L’institut d’études économiques a réalisé pour l’association France Gaz avec",
-      "url": "https://www.greenunivers.com/2026/12/la-filiere-des-gaz-renouvelables-lorgne-sur-leurope-442000/",
-      "published_at": "2026-12-18T07:30:00+00:00"
-    },
-    {
       "id": "c40845195849dc4c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley - Investir Les Echos",
-      "resume": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley Investir Les Echos",
+      "titre": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley - Les Echos",
+      "resume": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYUdIUF9HNERteG5yY1VRQklqd0k4WGw5NmVVeWNkRWtPeC1sQUZGajJsRVJIWmRqQUhzNXFESEk3UDFBU0hKelo3QTdNTUw5N1lhU3dLNUpSWGJVY2FyYl9yXzlrRHB1cTYxLUVvWnVBeG5sVGZtNVpmek1vdFYzSXhCN2RHdUc5aXFycHM5TEhYT1JGbEdTdnQzUGE3dW5TcXdUeWJRVlJ2Q0NwaHRDeWViTkJna0t4MXdqcFB4N3lONjZPVVZvd0RlR3NIVnBuUWdGMzlEeTN6aXlFbmVBUmVLTmtzYV81ZXJLNlZzZmd1UmlaYnBZbkZUSQ?oc=5",
       "published_at": "2026-12-18T06:56:00+00:00"
     },
@@ -77,7 +239,7 @@
       "id": "7fb63dd3a56a141e",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Parrainage de flamant rose, microscope et jeu militant : notre sélection de cadeaux de Noël",
+      "titre": "Parrainage de flamant rose, revues naturalistes et jeu militant : notre sélection de cadeaux de Noël",
       "resume": "Qu'offrir à Noël pour éviter les Lego et autres figurines en plastique ? La rédaction de Reporterre a établi une liste de cadeaux d'éveil à la nature pour les petits, et de bonnes idées de jeux de société et de mail clubs pour toutes les gé",
       "url": "https://reporterre.net/Parrainage-de-flamant-rose-microscope-et-jeu-militant-notre-selection-de-cadeaux-de-Noel",
       "published_at": "2026-12-18T06:05:00+00:00"
@@ -95,7 +257,7 @@
       "id": "982ef073082e1393",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Financements du vélo : un « coup de canif » gouvernemental qui met les associations à mal",
+      "titre": "Vélo : un « coup de canif » dans le budget, les associations suppriment des postes",
       "resume": "Victime d'un choix budgétaire du gouvernement, le bras opérationnel de la Fédération française des usagères et usagers de la bicyclette se voit privé d'une grande partie de ses moyens. Un coup terrible au vélo et aux associations qui en dép",
       "url": "https://reporterre.net/Financements-du-velo-un-coup-de-canif-gouvernemental-qui-met-les-associations-a-mal",
       "published_at": "2026-12-18T06:00:00+00:00"
@@ -116,88 +278,16 @@
       "titre": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
       "resume": "« La France sous dépendances » (2/8). La France importe plus de 70 % de ses engrais, que les conflits en Ukraine et au Moyen-Orient ont renchéri, et dépend de ses importations pour l’alimentation animale, en particulier des poulets, dont el",
       "url": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
-      "published_at": "2026-12-18T05:30:17+00:00"
+      "published_at": "2026-12-18T05:30:03+00:00"
     },
     {
       "id": "5d652fb1be5fe4da",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Rejets toxiques, odeur d'œufs pourris : la face sombre des usines LVMH en France",
+      "titre": "Derrière les sacs Louis Vuitton, des usines françaises aux rejets toxiques et à l'odeur d'œuf pourri",
       "resume": "Une commune accablée par une odeur « insupportable » de putréfaction et de soufre, une autre affectée par des substances hautement toxiques... Grâce à des documents exclusifs, Reporterre révèle des atteintes à l'environnement de plusieurs u",
       "url": "https://reporterre.net/Rejets-toxiques-odeur-d-oeufs-pourris-la-face-sombre-des-usines-LVMH-en-France",
       "published_at": "2026-12-18T05:30:00+00:00"
-    },
-    {
-      "id": "f64ef44fa4449f2f",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
-      "resume": "Au sud-est de Limoges, une agricultrice propose une journée de soins pour ses consœurs et confrères… Dans sa « ferme bien-être », des agriculteurs réapprennent à écouter ce corps, première victime d’un métier en souffrance, particulièrement",
-      "url": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
-      "published_at": "2026-12-18T05:00:10+00:00"
-    },
-    {
-      "id": "3076b41592fa2e90",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Marine Le Pen en visite sur le site de Lithium de France (Arverne) en Alsace",
-      "resume": "Marine Le Pen se rendra demain sur le site géothermal d’Arverne à Schwabwiller (Bas-Rhin). L’occasion pour la candidate à l’élection présidentielle de marquer son soutien à la géothermie, une énergie qui fait consensus dans l’arc politique ",
-      "url": "https://www.greenunivers.com/2026/12/marine-le-pen-en-visite-sur-le-site-de-lithium-de-france-arverne-en-alsace-442177/",
-      "published_at": "2026-12-17T17:00:19+00:00"
-    },
-    {
-      "id": "ea6db2c6aea89115",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Les députés adoptent en nouvelle lecture le projet de loi Logement",
-      "resume": "Face à la crise du secteur du bâtiment et afin de relancer l'offre locative, le texte prévoit notamment d'autoriser la location de logements passoires thermiques sous conditions de travaux de rénovation.",
-      "url": "https://www.actu-environnement.com/ae/news/loi-logement-passoires-thermiques-renovation-batiment-ffb-capeb-constructions-48944.php4#xtor=RSS-6",
-      "published_at": "2026-12-17T16:50:08+00:00"
-    },
-    {
-      "id": "d8d66216df202ced",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Glyphosate : le Tribunal de l'UE rejette le recours de plusieurs associations françaises",
-      "resume": "Par un arrêt du 16 décembre 2026, le Tribunal de l'Union européenne a rejeté le recours du Collectif des maires anti-pesticides, du Comité de recherche et d'information indépendantes sur le génie génétique (Criigen) et de l'association Agir",
-      "url": "https://www.actu-environnement.com/ae/news/glyphosate-tribunal-ue-recours-rejet-48943.php4#xtor=RSS-6",
-      "published_at": "2026-12-17T16:41:57+00:00"
-    },
-    {
-      "id": "b26fe07de6fccd86",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur",
-      "resume": "Des opposants ont perturbé le débat public sur un projet de data center pharaonique, initié par l'Élysée, dans la Somme. La veille, neuf villes de Seine-Saint-Denis ont voté un moratoire. Les signes d'une résistance qui s'affirme de plus en",
-      "url": "https://reporterre.net/Face-aux-82-data-centers-imposes-par-Macron-la-resistance-prend-de-l-ampleur",
-      "published_at": "2026-12-17T16:41:46+00:00"
-    },
-    {
-      "id": "d3f6fab488af2e94",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Le producteur EnR détenu par Colruyt investit dans Lhyfe",
-      "resume": "Une deuxième grosse marque d’intérêt pour Lhyfe en quelques jours. Après l’industriel allemand des gaz industriels Messer qui investit 21 M€ dans 4 sites du producteur français d’hydrogène renouvelable, c’est au tour du belge Virya Energy d",
-      "url": "https://www.greenunivers.com/2026/12/le-producteur-enr-de-colruyt-investit-dans-lhyfe-442119/",
-      "published_at": "2026-12-17T16:35:58+00:00"
-    },
-    {
-      "id": "499407ab26f25aa0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
-      "resume": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour la République entend saisir le Conseil constitutionnel sur cette disposition très largemen",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
-      "published_at": "2026-12-17T16:25:10+00:00"
-    },
-    {
-      "id": "b06d784de49432d8",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace",
-      "resume": "Combien coûte une blessure d'amour-propre chez EDF ? Un demi-million d'euros, à en croire l'électricien. Nettement moins, selon le tribunal correctionnel de Dunkerque (Nord), qui a débouté l'entreprise de ses demandes de dommages et intérêt",
-      "url": "https://reporterre.net/Des-meduses-geantes-devant-une-centrale-nucleaire-la-justice-desavoue-EDF-qui-reclamait-800-000-euros-a-Greenpeace",
-      "published_at": "2026-12-17T16:21:10+00:00"
     },
     {
       "id": "d853c39aad310b78",
@@ -207,51 +297,6 @@
       "resume": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards […]",
       "url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/?utm_source=rss&utm_medium=rss&utm_campaign=esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures",
       "published_at": "2026-12-17T15:39:56+00:00"
-    },
-    {
-      "id": "79cc7e6841cea298",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Flexibilités : l'évaluation des besoins, un exercice d'équilibriste",
-      "resume": "La CRE a approuvé le rapport d'évaluation des besoins de flexibilités, établi par RTE et Enedis dans un contexte de fortes incertitudes sur l'évolution du système électrique. Elle conclut qu'aucun mécanisme de soutien supplémentaire n'est n",
-      "url": "https://www.actu-environnement.com/ae/news/flexibilites-systeme-electrique-cre-rte-enedis-48942.php4#xtor=RSS-6",
-      "published_at": "2026-12-17T15:04:14+00:00"
-    },
-    {
-      "id": "d60dc9e64d7d3919",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Entassés dans des cages et blessés : une ONG réclame l'interdiction de la vente de saumon norvégien",
-      "resume": "À l'approche des fêtes de fin d'année, l' ONG européenne de défense des consommateurs Foodwatch appelle à retirer des rayons des supermarchés le saumon provenant de Norvège. Elle a rendu publiques le 15 décembre des vidéos, affirmant qu'ell",
-      "url": "https://reporterre.net/Entasses-dans-des-cages-et-blesses-une-ONG-reclame-l-interdiction-de-la-vente-de-saumon-norvegien",
-      "published_at": "2026-12-17T14:58:18+00:00"
-    },
-    {
-      "id": "4c6a9afee7ece853",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
-      "resume": "Les deux ursidés ont quitté leur zoo jeudi avant de s’envoler pour la Chine, laissant l’Hexagone sans aucun représentant de cette espèce pour la première fois depuis 2012 jusqu’à l’arrivée d’un nouveau couple en janvier.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
-      "published_at": "2026-12-17T14:58:10+00:00"
-    },
-    {
-      "id": "0c7f86ef9951f069",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Inspection des ICPE 2027 : les visites sur le terrain comme priorité",
-      "resume": "Cinq priorités sont données aux inspecteurs pour 2027 : l'adaptation au changement climatique, la libération du foncier industriel, la lutte contre les PFAS, la lutte contre les activités illégales, et les MTD dans le traitement de surface.",
-      "url": "https://www.actu-environnement.com/ae/news/inspection-icpe-2027-priorites-terrain-48941.php4#xtor=RSS-6",
-      "published_at": "2026-12-17T14:50:12+00:00"
-    },
-    {
-      "id": "a66f5eb269a87584",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Industrial Accelerator Act : les eurodéputés durcissent le « Made in Europe »",
-      "resume": "Le Parlement européen veut renforcer la place des productions européennes décarbonées dans la commande publique et les aides publiques. Les commissions du marché intérieur, de l'industrie et du commerce international ont arrêté, lundi 14 dé",
-      "url": "https://www.actu-environnement.com/ae/news/industrial-accelerator-act-made-europe-parlement-europeen-48940.php4#xtor=RSS-6",
-      "published_at": "2026-12-17T14:42:25+00:00"
     },
     {
       "id": "6e0947fc659bd40c",
@@ -270,33 +315,6 @@
       "resume": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in […]",
       "url": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss&utm_medium=rss&utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
       "published_at": "2026-12-17T13:23:38+00:00"
-    },
-    {
-      "id": "5c92f61c1a57a7eb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
-      "resume": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a « pas pris les mesures nécessaires » pour mettre fin aux dépassements des normes dans sept régions.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-      "published_at": "2026-12-17T13:13:17+00:00"
-    },
-    {
-      "id": "f968dc4ad751edfd",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Le chiffre du jour : 6 milliards d'euros",
-      "resume": "C'est, au minimum, le montant des pertes de production que la sécheresse persistante et les températures exceptionnellement élevées ont infligées à l'agriculture française en 2026. Ces aléas climatiques ont fait fortement chuter les volumes",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1856.html#xtor=RSS-6",
-      "published_at": "2026-12-17T13:05:01+00:00"
-    },
-    {
-      "id": "9f0dadfee337588d",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
-      "resume": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million […]",
-      "url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
-      "published_at": "2026-12-17T12:00:05+00:00"
     },
     {
       "id": "83d697c2408bc425",
@@ -362,15 +380,6 @@
       "published_at": "2026-12-16T11:47:32+00:00"
     },
     {
-      "id": "9e052d9fac9b920e",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Tétanisés par les prix du pétrole, les Allemands n'ont jamais aussi peu consommé d'énergie depuis près de quarante ans - Les Echos",
-      "resume": "Tétanisés par les prix du pétrole, les Allemands n'ont jamais aussi peu consommé d'énergie depuis près de quarante ans Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPcGsxM1llY3NKdjFzZmJCemowam1VTkpjSnQ1clJ3ZG9KU3k2QlBKMmFwaFphZGt1QS00Zkc4a2ZFcmhGcm9uX1ZzRlhRSVQ3MFpWdm9yb2ZmRUtjYkZSZmhfMzQ4RGQ3MVAzQkFMVUJyMGdLbDRhclVsYmMyRWNsRnIwU0l2aFFjcnRlS2ZVRWZNenJhQ04tTWFiLUVyNmhRRXJXTkV4Rzh3SFpWUUM1VWdTNXU0cHFPeEh4eVFET0dQX1YtYWY1bkMwZ2NyMWVSZldqcDVPXzRNemJQZ1NFNmd6R3hjN0JQNVpvQzRmQU5USl9ZaTNVZ0IyVDBWR3c1VVdTTUlaQW15WnVYdVcxRE5rNmhxams?oc=5",
-      "published_at": "2026-12-16T10:58:22+00:00"
-    },
-    {
       "id": "8cf5274b72cb9d60",
       "source": "Contexte Environnement",
       "categorie": "Réglementation",
@@ -407,30 +416,12 @@
       "published_at": "2026-12-16T05:45:00+00:00"
     },
     {
-      "id": "4946713e319791d3",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Bonnes pratiques CSRD : chez Carrefour, la rémunération dépend de la progression de la transition alimentaire (3/3)",
-      "resume": "\"Dans un hypermarché Carrefour, la rémunération du chef de rayon par exemple est indexée à notre indice de transition alimentaire\", nous confie Carine Kraus, Chief Impact Officer du Groupe Carrefour. Depuis 2018, le géant de la grande distr",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-chez-carrefour-la-remuneration-depend-de-la-progression-de-la-transition-alimentaire-3-3",
-      "published_at": "2026-12-15T12:45:00+00:00"
-    },
-    {
       "id": "827bed8fcfc6604b",
       "source": "Contexte Environnement",
       "categorie": "Réglementation",
       "titre": "Interdiction des PFAS dans l’UE : beaucoup d’usages ciblés, mais peu d’élus",
       "resume": "L’Agence européenne des produits chimiques en a terminé avec le chantier titanesque de restriction des « polluants éternels ». Ses experts ont publié le 14 décembre des milliers de pages d’analyses et de recommandations. La Commission europ",
       "url": "https://www.contexte.com/fr/article/environnement/interdiction-des-pfas-dans-lue-beaucoup-dusages-cibles-mais-peu-delus_289353?source=rss",
-      "published_at": "2026-12-15T07:00:00+00:00"
-    },
-    {
-      "id": "0b882f293f779ff7",
-      "source": "Contexte Environnement",
-      "categorie": "Réglementation",
-      "titre": "Interdiction des PFAS dans l’UE : beaucoup d’usages ciblés, mais peu d’élus",
-      "resume": "L’Agence européenne des produits chimiques en a terminé avec le chantier titanesque de restriction des « polluants éternels ». Ses experts ont publié le 14 décembre des milliers de pages d’analyses et de recommandations. La Commission europ",
-      "url": "https://www.contexte.com/fr/article/environnement/interdiction-des-pfas-dans-lue-beaucoup-dusages-cibles-mais-peu-delus_280198?source=rss",
       "published_at": "2026-12-15T07:00:00+00:00"
     },
     {
@@ -461,6 +452,15 @@
       "published_at": "2026-12-14T07:00:00+00:00"
     },
     {
+      "id": "8cb58bd70c979e44",
+      "source": "Contexte Environnement",
+      "categorie": "Réglementation",
+      "titre": "Le tableau des amendements retenus sur la partie recettes du PLF 2027",
+      "resume": "Contexte publie le tableau récapitulatif des mesures retenues par le gouvernement sur la première partie du projet de loi de finances, après le déclenchement de l’article 49.3 ce 11 décembre.",
+      "url": "https://www.contexte.com/fr/article/pouvoirs/le-tableau-des-amendements-retenus-sur-la-partie-recettes-du-plf-2027_288756?source=rss",
+      "published_at": "2026-12-11T15:43:50+00:00"
+    },
+    {
       "id": "5b973999e84d5aa3",
       "source": "I4CE",
       "categorie": "Climat",
@@ -468,6 +468,15 @@
       "resume": "Au prix fort, l’été 2026 a fait monter une vraie attente pour l’adaptation au changement climatique. Confrontés à des conséquences humaines et des pertes économiques considérables, les collectivités locales, les bailleurs sociaux ou encore ",
       "url": "https://www.i4ce.org/dynamique-adaptation-engagee-acceleration-a-demontrer/",
       "published_at": "2026-12-11T09:40:32+00:00"
+    },
+    {
+      "id": "bdf19a6fed2d4a60",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Conférence | La sobriété, ce n’est pas qu’une question de volonté !",
+      "resume": "Conférence | La sobriété, ce n’est pas qu’une question de volonté ! Blocage du détroit d’Ormuz, flambée des prix : comme en 2022, la crise remet la sobriété au premier plan. Mais la sobriété ne peut pas reposer sur la seule responsabilité d",
+      "url": "https://www.strategie-plan.gouv.fr/conference-la-sobriete-ce-nest-pas-quune-question-de-volonte",
+      "published_at": "2026-12-11T09:09:43+00:00"
     },
     {
       "id": "93490f887224c6a3",
@@ -522,33 +531,6 @@
       "resume": "Pour financer la transition énergétique et l'adaptation au changement climatique, les participants au Congrès des maires devront avant tout compter sur eux-mêmes L’article Climat : maires de France, débrouillez-vous ! est apparu en premier ",
       "url": "https://www.i4ce.org/climat-maires-france-debrouillez-vous/",
       "published_at": "2026-12-03T09:53:45+00:00"
-    },
-    {
-      "id": "0b58485afb59d1d0",
-      "source": "Haut Conseil pour le Climat",
-      "categorie": "Climat",
-      "titre": "Stage analyse de la cohérence entre politiques climatique et biodiversité",
-      "resume": "Description du poste Dans le cadre de son programme de travail, le Haut conseil pour le climat souhaite renforcer l’analyse de la cohérence entre les politiques climatiques et celles relatives à la biodiversité de la France. L’objectif est ",
-      "url": "https://www.hautconseilclimat.fr/actualites/stage-analyse-de-la-coherence-entre-politiques-climatique-et-biodiversite/",
-      "published_at": "2026-12-02T10:38:52+00:00"
-    },
-    {
-      "id": "d2e17a82a3c86ca6",
-      "source": "Haut Conseil pour le Climat",
-      "categorie": "Climat",
-      "titre": "Stage analyse des effets des politiques publiques sur les évolutions d’émissions de gaz à effet de serre",
-      "resume": "Description du poste Sous la supervision du responsable politique d’atténuation et l’autorité de la direction, vous participerez à l’analyse de l’interprétation des évolutions d’émissions de gaz à effet de serre, sur les années très récente",
-      "url": "https://www.hautconseilclimat.fr/actualites/stage-analyse-des-effets-des-politiques-publiques-sur-les-evolutions-demissions-de-gaz-a-effet-de-serre-2/",
-      "published_at": "2026-12-02T10:36:01+00:00"
-    },
-    {
-      "id": "f09ef6dd1f711319",
-      "source": "Haut Conseil pour le Climat",
-      "categorie": "Climat",
-      "titre": "Stage analyse des politiques liées à la circularité matière et à la gestion des déchets",
-      "resume": "Description du poste Sous la supervision de l’analyste en charge des transports, des déchets et matières premières au sein du Secrétariat du HCC, et sous l’autorité de la direction, vous conduirez une analyse des politiques publiques liées ",
-      "url": "https://www.hautconseilclimat.fr/actualites/stage-analyse-des-effets-des-politiques-publiques-sur-les-evolutions-demissions-de-gaz-a-effet-de-serre/",
-      "published_at": "2026-12-02T10:32:07+00:00"
     },
     {
       "id": "129a839712004862",
@@ -650,6 +632,33 @@
       "published_at": "2026-11-19T09:37:07+00:00"
     },
     {
+      "id": "3855d8790c0967e0",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Chargé(e) de mission et de la communication pour le Conseil d’orientation des retraites",
+      "resume": "Chargé(e) de mission et de la communication pour le Conseil d’orientation des retraites Le Conseil d'orientation des retraites recrute un(e) chargé(e) de mission et de la communication à compter du 1er février 2027. sylvie.paupardin mar 17/",
+      "url": "https://www.strategie-plan.gouv.fr/offres-demploi/chargee-de-mission-et-de-la-communication-pour-le-conseil-dorientation-des-retraites",
+      "published_at": "2026-11-17T11:58:33+00:00"
+    },
+    {
+      "id": "ea7f93babac9503d",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Focus Finances publiques | À politiques inchangées, comment évolueraient les dépenses et les recettes des administrations publiques ?",
+      "resume": "Focus Finances publiques | À politiques inchangées, comment évolueraient les dépenses et les recettes des administrations publiques ? La situation des finances publiques françaises occupe une place grandissante dans le débat économique et p",
+      "url": "https://www.strategie-plan.gouv.fr/focus-finances-publiques-politiques-inchangees-comment-evolueraient-les-depenses-et-les-recettes",
+      "published_at": "2026-11-16T09:13:22+00:00"
+    },
+    {
+      "id": "632cb0f01f588787",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Remise du Prix Jean Monnet pour la Jeunesse du Haut-commissariat à la Stratégie et au Plan",
+      "resume": "Remise du Prix Jean Monnet pour la Jeunesse du Haut-commissariat à la Stratégie et au Plan Clément Beaune, Haut-commissaire à la Stratégie et au Plan et Garance Pineau ancienne conseillère Europe du Président de la République et ancienne Di",
+      "url": "https://www.strategie-plan.gouv.fr/actualites/remise-du-prix-jean-monnet-pour-la-jeunesse-du-haut-commissariat-la-strategie-et-au-plan",
+      "published_at": "2026-11-10T09:00:21+00:00"
+    },
+    {
       "id": "52ca2e26d42df576",
       "source": "Fédération de la Propreté",
       "categorie": "Presse",
@@ -657,6 +666,42 @@
       "resume": "Le PLFSS 2027 fait évoluer fortement à la baisse le dispositif d’allègements de charges (AG), sur lequel s’appuie notre modèle économique depuis 30 ans, en poursuivant le gel du rendement des allègements (valeur SMIC dans le barème janvier ",
       "url": "https://www.federation-proprete.com/allegements-charges-mobilisation-generale/",
       "published_at": "2026-10-19T08:41:00+00:00"
+    },
+    {
+      "id": "02e43c701415f414",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Publication d’une note sur les points de vigilance pour la révision post-2030 du SEQE-UE 1",
+      "resume": "Le Haut conseil pour le climat publie une note détaillant les points de vigilance pour la révision post-2030 du marché carbone européen (SEQE-UE 1). Cette note rappelle que le SEQE-UE 1 est un instrument clé de la lutte contre le changement",
+      "url": "https://www.hautconseilclimat.fr/actualites/publication-dune-note-sur-les-points-de-vigilance-pour-la-revision-post-2030-du-seqe-ue-1/",
+      "published_at": "2026-10-14T12:38:54+00:00"
+    },
+    {
+      "id": "677c3834c04eaf26",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Conférence | Présentation d’ensemble du rapport de prospective « France 2035, France 2050 »",
+      "resume": "Conférence | Présentation d’ensemble du rapport de prospective « France 2035, France 2050 » Le Haut-commissariat à la Stratégie et au Plan organise une conférence pour découvrir en avant-première les conclusions du chapitre « Modes et lieux",
+      "url": "https://www.strategie-plan.gouv.fr/conference-presentation-densemble-du-rapport-de-prospective-france-2035-france-2050",
+      "published_at": "2026-10-07T13:03:27+00:00"
+    },
+    {
+      "id": "c7c5fd524d735a2a",
+      "source": "France Stratégie",
+      "categorie": "Climat",
+      "titre": "Webconférence | Événements climatiques extrêmes : tirer les leçons de l’été 2026 pour mieux préparer l’avenir",
+      "resume": "Webconférence | Événements climatiques extrêmes : tirer les leçons de l’été 2026 pour mieux préparer l’avenir Canicules à répétition, sécheresse exceptionnelle, records d’hectares brûlés, orages violents… : l’été 2026 aura particulièrement ",
+      "url": "https://www.strategie-plan.gouv.fr/webconference-evenements-climatiques-extremes-tirer-les-lecons-de-lete-2026-pour-mieux-preparer",
+      "published_at": "2026-09-30T09:38:27+00:00"
+    },
+    {
+      "id": "ffe69a13e487f674",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Saisine du Haut conseil pour le climat sur la place des faits et de la parole scientifique dans le débat public",
+      "resume": "Le Haut conseil pour le climat a été saisi par le Premier ministre pour rendre un avis sur la place des faits scientifiques relatifs au changement climatique et de la parole des scientifiques dans le débat public et dans les médias. Cet avi",
+      "url": "https://www.hautconseilclimat.fr/actualites/saisine-du-haut-conseil-pour-le-climat-sur-la-place-des-faits-et-de-la-parole-scientifique-dans-le-debat-public/",
+      "published_at": "2026-09-22T14:23:17+00:00"
     },
     {
       "id": "ab31b0d4d313ca82",
@@ -668,40 +713,13 @@
       "published_at": "2026-07-20T10:36:40+00:00"
     },
     {
-      "id": "6bbee6a77e90f346",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "La FEP dévoile les 26 propositions de son Livre Bleu 2026",
-      "resume": "La Fédération des entreprises de propreté (FEP) publie une nouvelle édition de son Livre Bleu, qui rassemble cette année 26 propositions destinées à répondre aux enjeux économiques et sociaux du secteur. Fruit du travail collectif des chamb",
-      "url": "https://www.federation-proprete.com/la-fep-devoile-les-26-propositions-de-son-livre-bleu-2026/",
-      "published_at": "2026-03-17T13:58:52+00:00"
-    },
-    {
-      "id": "1237b5403c9b7828",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "La FEP félicite Avril McCarthy pour son élection à la présidence de l’EFCI",
-      "resume": "L’EFCI (European Cleaning and Facility Services Industry) est l’instance représentative de la profession à l’échelle européenne. Créée en 1988, l’EFCI est le partenaire social reconnu par la Commission européenne pour le secteur. Elle repré",
-      "url": "https://www.federation-proprete.com/election-efci-avril-mccarthy/",
-      "published_at": "2025-07-10T08:52:23+00:00"
-    },
-    {
-      "id": "56f325f18747b701",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "IMPACT PME : échange avec la Ministre du Travail Astrid PANOSYAN-BOUVET",
-      "resume": "La FEP était présente le mardi 24 juin pour la 6ème édition du Salon Impact PME organisé par la CPME. Cette journée dédiée aux solutions et au réseau des chefs d’entreprises a été l’occasion pour la fédération d’être présente par le biais d",
-      "url": "https://www.federation-proprete.com/impact-pme-echange-ministre-travail/",
-      "published_at": "2025-06-27T09:07:33+00:00"
-    },
-    {
-      "id": "9b7040341beeb4f1",
-      "source": "Fédération de la Propreté",
-      "categorie": "Presse",
-      "titre": "Europropre 2025 : une 18ème édition marquée par trois temps forts institutionnels",
-      "resume": "La 18ème édition du Salon Europropre, qui s’est tenue du 25 au 27 mars 2025 Porte de Versailles à Paris, a été l’occasion pour la FEP de convier trois personnalités publiques de premier plan. Mardi matin, après la conférence média au cours ",
-      "url": "https://www.federation-proprete.com/europropre-temps-forts-institutionnels/",
-      "published_at": "2025-04-03T15:12:36+00:00"
+      "id": "5966e35906e93c5d",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Dangers climatiques : la France face à ses responsabilités – 8ème rapport annuel du HCC",
+      "resume": "Des chocs d’une ampleur inédite En 2025, le niveau de réchauffement planétaire dû aux activités humaines atteint 1,4°C. Il se poursuit à un rythme record et l’Europe est le continent qui se réchauffe le plus vite. Les impacts du changement ",
+      "url": "https://www.hautconseilclimat.fr/actualites/dangers-climatiques-la-france-face-a-ses-responsabilites-8eme-rapport-annuel-du-hcc/",
+      "published_at": "2026-07-09T05:00:32+00:00"
     }
   ]
 }
