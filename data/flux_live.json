@@ -1,6 +1,87 @@
 {
-  "generated_at": "2026-12-18T16:05:08.755507+00:00",
+  "generated_at": "2026-12-18T20:40:59.561642+00:00",
   "items": [
+    {
+      "id": "e157bcb6505fceea",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+      "resume": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+      "published_at": "2026-12-18T19:25:58+00:00"
+    },
+    {
+      "id": "e1a001fc1dea51e9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
+      "resume": "Ce contrat concerne la construction de trois paires d’EPR2 à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain), pour une mise en fonction entre 2038 et 2043.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
+      "published_at": "2026-12-18T18:26:07+00:00"
+    },
+    {
+      "id": "318551088dd9758c",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
+      "resume": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai d",
+      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
+      "published_at": "2026-12-18T17:19:24+00:00"
+    },
+    {
+      "id": "74b92c6fa35b71c7",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
+      "resume": "Après des mois d'atermoiements, le budget 2027 devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de « verdissement », baisses de crédits pesant sur l'écologie… Il dissimule de nombreux reculs. Le rejet probable de",
+      "url": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
+      "published_at": "2026-12-18T16:57:27+00:00"
+    },
+    {
+      "id": "5041ae7e5fff7eaf",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Carbios : clap de fin pour le partenariat avec le Chinois Wankai New Materials",
+      "resume": "Les projets de développement de Carbios en Asie tournent court. Le 26 novembre, la start-up a publié « un point d'avancement sur ses projets ». En fait d'avancée, l'entreprise a surtout annoncé « la fin de son partenariat avec Wankai », l'e",
+      "url": "https://www.actu-environnement.com/ae/news/abandon-partenariat-carbios-wnakai-recyclage-pet-48955.php4#xtor=RSS-6",
+      "published_at": "2026-12-18T16:45:28+00:00"
+    },
+    {
+      "id": "b33315f61ae85654",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
+      "resume": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale",
+      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
+      "published_at": "2026-12-18T16:43:33+00:00"
+    },
+    {
+      "id": "8ccf9d020ab135f4",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "La consommation mondiale de charbon atteint un record en 2026",
+      "resume": "La consommation de charbon a atteint un nouveau record en 2026 pour la sixième année consécutive, a annoncé l'Agence internationale de l'énergie ( AIE ). Cette hausse est due à la guerre au Moyen-Orient. Cette énergie fossile très polluante",
+      "url": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
+      "published_at": "2026-12-18T16:34:13+00:00"
+    },
+    {
+      "id": "2a2352aef51eb569",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+      "resume": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
+      "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+      "published_at": "2026-12-18T16:11:13+00:00"
+    },
+    {
+      "id": "ad5ce9d43b9184e3",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
+      "resume": "Deux arrêtés libéralisent grandement la possibilité de tuer des canidés sauvages pour les éleveurs, sans obligation de protéger leurs troupeaux. Recours aux lunettes à visée thermique, droit de tirer dans les réserves naturelles… Les associ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+      "published_at": "2026-12-18T16:03:37+00:00"
+    },
     {
       "id": "33fe0f3b6e9c1528",
       "source": "Actu-Environnement",
@@ -23,7 +104,7 @@
       "id": "7bd2b77011ba6298",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "Avec le départ d'António Guterres, l'ONU perd sa boussole dans la bataille climatique",
+      "titre": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
       "resume": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle.",
       "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
       "published_at": "2026-12-18T15:37:34+00:00"
@@ -42,9 +123,9 @@
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-      "resume": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’alternative, l’Europe peine à se dépa",
+      "resume": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’une autre option, l’Europe peine à se",
       "url": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-      "published_at": "2026-12-18T15:00:08+00:00"
+      "published_at": "2026-12-18T15:00:06+00:00"
     },
     {
       "id": "8bb0d87331900961",
@@ -69,7 +150,7 @@
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "Après l’inauguration d’un tunnelier « Rachel » Carson par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
-      "resume": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en contrant les ",
+      "resume": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine Rachel Carson, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en",
       "url": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
       "published_at": "2026-12-18T13:40:32+00:00"
     },
@@ -110,22 +191,13 @@
       "published_at": "2026-12-18T12:11:48+00:00"
     },
     {
-      "id": "c4e2ff5641e353fc",
-      "source": "Le Monde Planète",
+      "id": "739375fde941438f",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Au Bangladesh, de mystérieuses morts en série parmi les employés d’une centrale nucléaire du géant russe Rosatom",
-      "resume": "Selon la police bangladaise, 51 ressortissants russes sont décédés depuis 2017, dont neuf en 2026. La Russie privilégie la thèse des « affections cardiovasculaires aiguës » dues aux « spécificités climatiques ».",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/au-bangladesh-de-mysterieuses-morts-en-serie-frappent-des-employes-d-une-centrale-nucleaire-du-geant-russe-rosatom_6822819_3210.html",
-      "published_at": "2026-12-18T12:00:08+00:00"
-    },
-    {
-      "id": "7ca856730bdf6a28",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'induction électromagnétique pour recharger les véhicules électriques sans câbles",
-      "resume": "Administrations, collectivités, grandes entreprises... À ce jour, la jeune pousse Up and Charge a déployé une trentaine de ses bornes de recharge sans câble, principalement sur le segment du b to b. Dans un premier temps – elle commercialis",
-      "url": "https://www.actu-environnement.com/ae/news/up-and-charge-propose-des-bornes-de-recharge-a-induction-sans-cable-pour-les-ve-48947.php4#xtor=RSS-6",
-      "published_at": "2026-12-18T11:14:53+00:00"
+      "titre": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort - Les Echos",
+      "resume": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUzR2dE5pU2xyQzRES0cySEtSS3ZaM1FMdG9DOFBvQnNFVXZxb08tZGs1OTdCMmlSNWJwbC1Da2xoUk5lYnVpck5OaTJsYWhwU3phcW92c0pBVjd6SDBVWm4xN0oxUEhudktiQXoxRjVmT2NoTkF4b3EtTFJ6SHFlb3VXRDJ0Zk5OOWctdVBrMWR1RHUwUklUNnh2VGdYTTVUTnM1bFlKV2tyMURjWGtweXVZaTdFemZ5UEFDaVJiZ0JEX3lhSVRPNlFQNnFKUlBPZVVGME5xR29XYXlWOWhTLXFobXh4SnBfcnRkVGI0eW5jakVwVG9peXA2bExYdmFvQ1lGMDNfUGNCbDYzRktFRzNJWGdLQkhCTmg2c21JQVVLbGllRXlhM29mdllEY1RzNkVnOHJn?oc=5",
+      "published_at": "2026-12-18T11:28:46+00:00"
     },
     {
       "id": "dadc8c48338a7476",
@@ -144,15 +216,6 @@
       "resume": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based […]",
       "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
       "published_at": "2026-12-18T10:37:39+00:00"
-    },
-    {
-      "id": "6d9c168f7905b7bf",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
-      "resume": "La Cour administrative suprême finlandaise a donné raison, jeudi 17 décembre, à deux ONG environnementales qui reprochaient à la coalition au pouvoir d’enfreindre la loi climatique, qui vise la neutralité carbone en 2035.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
-      "published_at": "2026-12-18T10:30:03+00:00"
     },
     {
       "id": "cf5e8a9c3ca89440",
@@ -209,24 +272,6 @@
       "published_at": "2026-12-18T08:59:04+00:00"
     },
     {
-      "id": "7f80c74626443fcb",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Hydrogène : le Royaume-Uni prône le pragmatisme",
-      "resume": "« Nous devons abandonner des objectifs de production obsolètes, qui ne tenaient pas compte de la manière dont l’hydrogène est L’article Hydrogène : le Royaume-Uni prône le pragmatisme est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/hydrogene-le-royaume-uni-prone-le-pragmatisme-442106/",
-      "published_at": "2026-12-18T08:30:00+00:00"
-    },
-    {
-      "id": "951d7e9d50ec1749",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Contrats solaires : la bataille juridique a déjà commencé",
-      "resume": "Le gouvernement met les bouchées doubles pour défendre la suppression des contrats solaires S6 et S10. Sébastien Lecornu a publié jeudi sur les réseaux sociaux l’avis rendu par le Conseil d’Etat mi-novembre sur la mesure, reconstitué ci-des",
-      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-la-bataille-juridique-a-deja-commence-442233/",
-      "published_at": "2026-12-18T07:32:00+00:00"
-    },
-    {
       "id": "c40845195849dc4c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -245,24 +290,6 @@
       "published_at": "2026-12-18T06:05:00+00:00"
     },
     {
-      "id": "e948495bc92fc6dd",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La transition énergétique toujours difficilement accessible aux moins aisés, selon l’Institut de l’économie pour le climat",
-      "resume": "S’équiper d’une voiture électrique, rénover thermiquement son logement ou installer une pompe à chaleur reste très onéreux pour les ménages les moins favorisés, malgré les aides existantes. C’est le constat d’une étude publiée vendredi par ",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/18/la-transition-energetique-toujours-difficilement-accessible-aux-moins-aises-selon-l-institut-de-l-economie-pour-le-climat_6822775_3244.html",
-      "published_at": "2026-12-18T06:00:10+00:00"
-    },
-    {
-      "id": "982ef073082e1393",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Vélo : un « coup de canif » dans le budget, les associations suppriment des postes",
-      "resume": "Victime d'un choix budgétaire du gouvernement, le bras opérationnel de la Fédération française des usagères et usagers de la bicyclette se voit privé d'une grande partie de ses moyens. Un coup terrible au vélo et aux associations qui en dép",
-      "url": "https://reporterre.net/Financements-du-velo-un-coup-de-canif-gouvernemental-qui-met-les-associations-a-mal",
-      "published_at": "2026-12-18T06:00:00+00:00"
-    },
-    {
       "id": "eefe828e09859929",
       "source": "Novethic",
       "categorie": "Presse",
@@ -270,24 +297,6 @@
       "resume": "Le secteur des énergies renouvelables n’a plus le vent en poupe. En quatre ans, il accuse une baisse des recrutements de 90%, selon le Panorama des métiers réalisé le 7 décembre par Emploi-Environnement à partir des offres publiées sur le s",
       "url": "https://www.novethic.fr/environnement/transition-energetique/90-de-recrutements-en-moins-les-energies-renouvelables-en-chute-libre",
       "published_at": "2026-12-18T05:45:00+00:00"
-    },
-    {
-      "id": "1da97c2f76e17382",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
-      "resume": "« La France sous dépendances » (2/8). La France importe plus de 70 % de ses engrais, que les conflits en Ukraine et au Moyen-Orient ont renchéri, et dépend de ses importations pour l’alimentation animale, en particulier des poulets, dont el",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
-      "published_at": "2026-12-18T05:30:03+00:00"
-    },
-    {
-      "id": "5d652fb1be5fe4da",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Derrière les sacs Louis Vuitton, des usines françaises aux rejets toxiques et à l'odeur d'œuf pourri",
-      "resume": "Une commune accablée par une odeur « insupportable » de putréfaction et de soufre, une autre affectée par des substances hautement toxiques... Grâce à des documents exclusifs, Reporterre révèle des atteintes à l'environnement de plusieurs u",
-      "url": "https://reporterre.net/Rejets-toxiques-odeur-d-oeufs-pourris-la-face-sombre-des-usines-LVMH-en-France",
-      "published_at": "2026-12-18T05:30:00+00:00"
     },
     {
       "id": "d853c39aad310b78",
@@ -396,15 +405,6 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
-    },
-    {
-      "id": "d3a769456310d361",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "par BUREAU VERITAS (EPA:BVI) - Les Echos Comfi",
-      "resume": "par BUREAU VERITAS (EPA:BVI) Les Echos Comfi",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPVzJWNC1MMmRrSTE5MGpmaGhEWVNySEJHUkx0a3BQV1FrQ3lUOHppcnJDQ2dOMWVUN1B2M0JtZHNBMktiRERSQVVQLWNFSG5leVdkZE81M1JiTno4ODBMcnVtcnFCdk1ZVnMwXzhJT0cxMDR1eUNNN0k4RmN4S21LYlhIWmFjTzJ0UGQ3ekQ5b0JLQl94SlpGMVJnd3BWVHZPX1dPRHZaTXMyaERUTDFyWjM2OEpoVG5pT0RKWVdNdW9TeS1vdUhTMHp2VXpuZG9Ncjl0M05JQnYtaGFlX0lEdDlLYnJkNmc2T0pnUFNHd25lRVVuaEdCNkxQc085UVVRVWUyeDkzX1ViYVhCMm5FWVJhQlVvZG1wTDRkUVVmUy1qNWw0WWVEbHBka1pienozZHgxV0FJZElzOENvVldnWlVDbldCWmFwaERGZjZ0NkxhNmxEd2w1YUFB?oc=5",
-      "published_at": "2026-12-16T06:30:00+00:00"
     },
     {
       "id": "a80f9d54914ed6d6",
