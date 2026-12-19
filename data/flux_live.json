@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-19T05:32:23.119296+00:00",
+  "generated_at": "2026-12-19T11:19:09.226535+00:00",
   "items": [
+    {
+      "id": "c095dfc1510c83f9",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
+      "resume": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois documentaires qui nous permettent de contempler la problématique de (très) près. Doucement mais sûrement, l'e",
+      "url": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
+      "published_at": "2026-12-19T06:10:00+00:00"
+    },
+    {
+      "id": "fdd978803d662b31",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
+      "resume": "En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. Le Couserans (Ariège), reportage Il faut grimpe",
+      "url": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
+      "published_at": "2026-12-19T06:05:00+00:00"
+    },
+    {
+      "id": "b90c1446f1595662",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
+      "resume": "Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner ? Deux pages, quelqu",
+      "url": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
+      "published_at": "2026-12-19T06:00:00+00:00"
+    },
     {
       "id": "86a462c258a0b1b9",
       "source": "Le Monde Planète",
@@ -122,7 +149,7 @@
       "id": "7bd2b77011ba6298",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
+      "titre": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
       "resume": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle.",
       "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
       "published_at": "2026-12-18T15:37:34+00:00"
@@ -191,22 +218,13 @@
       "published_at": "2026-12-18T12:43:31+00:00"
     },
     {
-      "id": "40b7b428ca98c166",
-      "source": "Reporterre",
+      "id": "739375fde941438f",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
-      "resume": "Le Conseil constitutionnel a validé, le 17 décembre, la loi contestée instaurant une présomption d'usage légal des armes par les forces de l'État, que les parlementaires de gauche avaient qualifiée de « permis de tuer ». Adopté définitiveme",
-      "url": "https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat",
-      "published_at": "2026-12-18T12:11:48+00:00"
-    },
-    {
-      "id": "dadc8c48338a7476",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Les députés autorisent la location de passoires thermiques en cas de rénovation",
-      "resume": "La saga de la location des passoires thermiques se poursuit. Le 16 décembre, les députés ont adopté en nouvelle lecture, par 239 voix contre 54, le projet de loi de relance et de décentralisation du logement. L'interdiction de louer des pas",
-      "url": "https://reporterre.net/Les-deputes-autorisent-la-location-de-passoires-thermiques-en-cas-de-renovation",
-      "published_at": "2026-12-18T10:54:58+00:00"
+      "titre": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort - Les Echos",
+      "resume": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUzR2dE5pU2xyQzRES0cySEtSS3ZaM1FMdG9DOFBvQnNFVXZxb08tZGs1OTdCMmlSNWJwbC1Da2xoUk5lYnVpck5OaTJsYWhwU3phcW92c0pBVjd6SDBVWm4xN0oxUEhudktiQXoxRjVmT2NoTkF4b3EtTFJ6SHFlb3VXRDJ0Zk5OOWctdVBrMWR1RHUwUklUNnh2VGdYTTVUTnM1bFlKV2tyMURjWGtweXVZaTdFemZ5UEFDaVJiZ0JEX3lhSVRPNlFQNnFKUlBPZVVGME5xR29XYXlWOWhTLXFobXh4SnBfcnRkVGI0eW5jakVwVG9peXA2bExYdmFvQ1lGMDNfUGNCbDYzRktFRzNJWGdLQkhCTmg2c21JQVVLbGllRXlhM29mdllEY1RzNkVnOHJn?oc=5",
+      "published_at": "2026-12-18T11:28:46+00:00"
     },
     {
       "id": "699c25dce66f48a7",
@@ -281,15 +299,6 @@
       "published_at": "2026-12-18T06:56:00+00:00"
     },
     {
-      "id": "7fb63dd3a56a141e",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Parrainage de flamant rose, revues naturalistes et jeu militant : notre sélection de cadeaux de Noël",
-      "resume": "Qu'offrir à Noël pour éviter les Lego et autres figurines en plastique ? La rédaction de Reporterre a établi une liste de cadeaux d'éveil à la nature pour les petits, et de bonnes idées de jeux de société et de mail clubs pour toutes les gé",
-      "url": "https://reporterre.net/Parrainage-de-flamant-rose-microscope-et-jeu-militant-notre-selection-de-cadeaux-de-Noel",
-      "published_at": "2026-12-18T06:05:00+00:00"
-    },
-    {
       "id": "eefe828e09859929",
       "source": "Novethic",
       "categorie": "Presse",
@@ -362,15 +371,6 @@
       "published_at": "2026-12-16T16:11:14+00:00"
     },
     {
-      "id": "385c35a3ee70de5c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement - Les Echos",
-      "resume": "Des plans d'économies réguliers et des marchés plus rémunérateurs en soutien chez Veolia Environnement Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMExUZXAtMGJWakNVdFdkaEZzLXBRUm9kc0tQQnRycWxvZnlYN3RDQmhTZ0poM1lmQVdlZ0JyejFfclBCVWxQRVJPNXAwTFJ5ajM1QWZ6ZjhMd0VXY01CeldROVJEa0o5akFxbWFVbll0RVNDUGxxZENpcGtvSkdReWhDMXdIR2xJQjhsZ1FNY1pQMy1xQVk5Y0RZMFBHN3lMNGFKVVI3Qmk1c0ktOE1ET01QUURZXy03STcycnUydUVQM3dCZUlfRzdxc0R3blZRYXdrSWtHVEZvRy03blRXaXVONnZDTDlCcjhrRzNYNnBSVktvWGhiMWJ0N0JISDNtVktlRQ?oc=5",
-      "published_at": "2026-12-16T14:45:12+00:00"
-    },
-    {
       "id": "6b328908b6680b86",
       "source": "Novethic",
       "categorie": "Presse",
@@ -378,15 +378,6 @@
       "resume": "Cap sur l'économie circulaire en Europe ? Le 15 décembre, la Commission européenne a présenté son nouveau projet de Circular Economy Act (CEA), afin de faire de l'économie circulaire un levier de souveraineté industrielle et de compétitivit",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/circular-economy-act-ue-economie-circulaire-souverainete-matieres-premieres",
       "published_at": "2026-12-16T12:45:00+00:00"
-    },
-    {
-      "id": "47f9f7d66b087c3c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Les émissions de carbone dues aux incendies baissent malgré les mégafeux en Europe et en Asie - Les Echos",
-      "resume": "Les émissions de carbone dues aux incendies baissent malgré les mégafeux en Europe et en Asie Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNUpIS0V0am0tTGNuaGVaejEwVWljV1MxUFZRcUw4TGxtVHlURmJXaTZwZG9nbDlHMUpXUDdLaE1Dbkw2ellTejZCUC1IZlMyMG9uQzRkclNvLVlERGo2LTFpY0RkbFhjREFoMVdaeDBHYVJ1TU50MHJnRWNvRmpNb0twTkNBRmRPTjByeHczMGJ2VnZNRU90dXFIQ3RGeFczTUt0NUtGZ1kzSUtwYjBoaVVycnBXLTFEWGpnbGJGVkpsVDdKYWRueURPcF9PVm5ZZVhLczRLZFBrYUIxNXVlNlJzekNzbnVB?oc=5",
-      "published_at": "2026-12-16T11:47:32+00:00"
     },
     {
       "id": "8cf5274b72cb9d60",
@@ -414,6 +405,15 @@
       "resume": "C’est encore trop souvent l’angle mort des politiques environnementales des entreprises. Mais la multiplication des crises et la fragmentation du monde viennent les rappeler à l’ordre sur les risques liés aux ressources et aux matières prem",
       "url": "https://www.novethic.fr/economie-et-social/business-model-en-transition/la-poste-schneider-electric-grdf-une-coalition-dentreprises-sattaque-a-lempreinte-matiere",
       "published_at": "2026-12-16T05:45:00+00:00"
+    },
+    {
+      "id": "4fc4a0d621d75ac8",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
+      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
+      "published_at": "2026-12-15T19:36:18+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
