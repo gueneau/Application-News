@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T18:05:39.186189+00:00",
+  "generated_at": "2026-12-20T21:50:17.632101+00:00",
   "items": [
     {
       "id": "ab63eb7281f958ea",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+      "titre": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
       "resume": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires ancestraux. Une étude d",
       "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
-      "published_at": "2026-12-20T17:30:04+00:00"
+      "published_at": "2026-12-20T17:30:03+00:00"
     },
     {
       "id": "b01d79f6aca2d92d",
@@ -308,6 +308,15 @@
       "published_at": "2026-12-18T06:56:00+00:00"
     },
     {
+      "id": "29a8fcdf23a95729",
+      "source": "Politico Energy EU",
+      "categorie": "Réglementation",
+      "titre": "Contrats solaires : Sébastien Lecornu joue au pompier pyromane",
+      "resume": "Dans un message partagé sur X, le Premier ministre dit protéger les porteurs de projets photovoltaïques d’un arrêt brutal qu’il a lui-même initié.",
+      "url": "https://www.politico.eu/article/contrats-solaires-sebastien-lecornu-joue-au-pompier-pyromane/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published_at": "2026-12-18T06:18:21+00:00"
+    },
+    {
       "id": "eefe828e09859929",
       "source": "Novethic",
       "categorie": "Presse",
@@ -351,6 +360,15 @@
       "resume": "Bilan en demi-teinte. Le Réseau action climat et France nature environnement (FNE) ont passé en revue les émissions des 50 sites industriels français les plus émetteurs de gaz à effet de serre pour la quatrième année consécutive. Ils consta",
       "url": "https://www.novethic.fr/finance-durable/finance-verte/industrie-verte-difficile-chemin-vers-decarbonation",
       "published_at": "2026-12-17T05:45:00+00:00"
+    },
+    {
+      "id": "50fc07b2d2d958ac",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Budget 2027 : malgré une pluie de critiques, le gouvernement maintient le cap sur la résiliation des vieux contrats solaires - Les Echos",
+      "resume": "Budget 2027 : malgré une pluie de critiques, le gouvernement maintient le cap sur la résiliation des vieux contrats solaires Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPN3NJRWRIT0RCenF6M1YwS2ZScVNLT2Y3bFQyajNPNUJTZUZIMC13a3RRUFM2WmppZGU5bGFWZUctZ0hOUnhWZW5SWTZSM3lvWTJRckRDTWdhTlQ1dG9GTEVvZlVIdUJHY3YyeTRrT2thWDdsYlRnMnJvYmYxYVVkb3doaU9JcXlUMUwtRS1zUXlvY3Y5MGJZbzNtbnplWWFpR0x2MDZPWUUwMzdJOUxCeVJGeWJhVjV5LUNBSDZLUC15c0pBb3RPU0dwXzhpemxyd3VIU0JnT1REeHAycXZXSUw0THF0UWY2Rm85UTNqbE9IVGVDSF8tN1FLZDRUYnJtQWk1V2p2R0NwcWJOSktsdzZyOFAyUTZGVERxbjBUcw?oc=5",
+      "published_at": "2026-12-16T18:25:48+00:00"
     },
     {
       "id": "cf6d68a7c66ec0d0",
@@ -560,15 +578,6 @@
       "published_at": "2026-11-30T19:26:33+00:00"
     },
     {
-      "id": "6989a765f4564a9a",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "SONDAGE EXCLUSIF 2027. Lisnard plus fort que Philippe",
-      "resume": "Dans un sondage de Cluster 17 pour POLITICO, le maire de Cannes David Lisnard confirme sa percée automnale et semble mordre sur l'électorat RN.",
-      "url": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-11-30T04:40:08+00:00"
-    },
-    {
       "id": "82caaf2e59ada962",
       "source": "I4CE",
       "categorie": "Climat",
@@ -693,15 +702,6 @@
       "resume": "Le Haut conseil pour le climat a été saisi par le Premier ministre pour rendre un avis sur la place des faits scientifiques relatifs au changement climatique et de la parole des scientifiques dans le débat public et dans les médias. Cet avi",
       "url": "https://www.hautconseilclimat.fr/actualites/saisine-du-haut-conseil-pour-le-climat-sur-la-place-des-faits-et-de-la-parole-scientifique-dans-le-debat-public/",
       "published_at": "2026-09-22T14:23:17+00:00"
-    },
-    {
-      "id": "a3036453810b113b",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "par DERICHEBOURG (EPA:DBG) - Les Echos Comfi",
-      "resume": "par DERICHEBOURG (EPA:DBG) Les Echos Comfi",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPOHRyREVwTTUwMFBzVW94M2VFS1hrQUxuMXRfdk9vbXI5QjkzQllrTGtZd0FyVTV5VVlEcjhFTGF6RWU2clA2bWpiaVAyb01leTBLay1Qcjg2YUxYNUJMN3ZFeTkzQ3hScEJCaE1NWXNMQnhJdklsRmloblNQNVVLdTJHb1NUbGtoMTByd0p6RHJsU0d0eGVqMmZUc2hNOG5YeXNacHJUb2UyZ1lxOEhycmwyNFBnSFNtdzMzbjBTYjlZUzhzbmlHWUZFNGJzcFhVcGtWZTVCekZkWXhFODZZVFRjSWJhV3A1ei1VQmlMTlJuVlhtMjB0VkI5R2hUM1h4Z0xjUTdsdENvdERjbGRWRkNBTWw4OXVwc0VhZ3N4T3J3eHgxbzVCNThhYWZacnlnNFJQd2s2Rkx6eGJXYktROFV1Z1BmMDB1a0Vta0pxb1FtTmNNVnJnZnBTSFVOZmU0eTl3YQ?oc=5",
-      "published_at": "2026-09-02T07:00:00+00:00"
     },
     {
       "id": "ab31b0d4d313ca82",
