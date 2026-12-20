@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-20T07:27:17.383625+00:00",
+  "generated_at": "2026-12-20T13:38:20.169839+00:00",
   "items": [
+    {
+      "id": "145baf709d1b3bef",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "ESG Today: Week in Review",
+      "resume": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years […]",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-288",
+      "published_at": "2026-12-20T10:18:24+00:00"
+    },
     {
       "id": "8b5d35475b75e5f1",
       "source": "Reporterre",
@@ -17,7 +26,7 @@
       "titre": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
       "resume": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca",
       "url": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-      "published_at": "2026-12-20T05:00:41+00:00"
+      "published_at": "2026-12-20T05:00:32+00:00"
     },
     {
       "id": "518701d9b4a37160",
@@ -26,7 +35,7 @@
       "titre": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
       "resume": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
       "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-      "published_at": "2026-12-20T05:00:30+00:00"
+      "published_at": "2026-12-20T05:00:21+00:00"
     },
     {
       "id": "46c4353c8c29e744",
@@ -324,15 +333,6 @@
       "resume": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8 […]",
       "url": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/?utm_source=rss&utm_medium=rss&utm_campaign=modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood",
       "published_at": "2026-12-17T14:26:16+00:00"
-    },
-    {
-      "id": "f0c710ffc327741b",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
-      "resume": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in […]",
-      "url": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss&utm_medium=rss&utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
-      "published_at": "2026-12-17T13:23:38+00:00"
     },
     {
       "id": "83d697c2408bc425",
