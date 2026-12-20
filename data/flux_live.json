@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-20T01:36:01.612325+00:00",
+  "generated_at": "2026-12-20T07:27:17.383625+00:00",
   "items": [
+    {
+      "id": "8b5d35475b75e5f1",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
+      "resume": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. ⁣",
+      "url": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
+      "published_at": "2026-12-20T06:00:00+00:00"
+    },
+    {
+      "id": "bf0fa35435504487",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+      "resume": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+      "published_at": "2026-12-20T05:00:41+00:00"
+    },
+    {
+      "id": "518701d9b4a37160",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+      "resume": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+      "published_at": "2026-12-20T05:00:30+00:00"
+    },
+    {
+      "id": "46c4353c8c29e744",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+      "resume": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
+      "published_at": "2026-12-20T05:00:11+00:00"
+    },
     {
       "id": "4d21f7d5defaacbe",
       "source": "Le Monde Planète",
@@ -29,15 +65,6 @@
       "published_at": "2026-12-19T14:00:08+00:00"
     },
     {
-      "id": "72705de1096fa752",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-      "resume": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-      "published_at": "2026-12-19T13:00:29+00:00"
-    },
-    {
       "id": "c095dfc1510c83f9",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -59,28 +86,10 @@
       "id": "b90c1446f1595662",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
+      "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
       "resume": "Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner ? Deux pages, quelqu",
       "url": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
       "published_at": "2026-12-19T06:00:00+00:00"
-    },
-    {
-      "id": "86a462c258a0b1b9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
-      "resume": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
-      "published_at": "2026-12-19T05:00:17+00:00"
-    },
-    {
-      "id": "e157bcb6505fceea",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-      "resume": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-      "published_at": "2026-12-18T19:25:58+00:00"
     },
     {
       "id": "08a51ffd58d97523",
@@ -155,15 +164,6 @@
       "published_at": "2026-12-18T15:39:10+00:00"
     },
     {
-      "id": "7bd2b77011ba6298",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
-      "resume": "Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle.",
-      "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
-      "published_at": "2026-12-18T15:37:34+00:00"
-    },
-    {
       "id": "2b65c2e666dc3e1e",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -221,8 +221,8 @@
       "id": "739375fde941438f",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le « Pacte vert » n'est pas du tout mort - Les Echos",
-      "resume": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le « Pacte vert » n'est pas du tout mort Les Echos",
+      "titre": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort - Les Echos",
+      "resume": "« La révolution technologique de l'électrique est en marche et on ne reviendra plus en arrière » : pour Pascal Canfin, le Pacte vert n'est pas du tout mort Les Echos",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUzR2dE5pU2xyQzRES0cySEtSS3ZaM1FMdG9DOFBvQnNFVXZxb08tZGs1OTdCMmlSNWJwbC1Da2xoUk5lYnVpck5OaTJsYWhwU3phcW92c0pBVjd6SDBVWm4xN0oxUEhudktiQXoxRjVmT2NoTkF4b3EtTFJ6SHFlb3VXRDJ0Zk5OOWctdVBrMWR1RHUwUklUNnh2VGdYTTVUTnM1bFlKV2tyMURjWGtweXVZaTdFemZ5UEFDaVJiZ0JEX3lhSVRPNlFQNnFKUlBPZVVGME5xR29XYXlWOWhTLXFobXh4SnBfcnRkVGI0eW5jakVwVG9peXA2bExYdmFvQ1lGMDNfUGNCbDYzRktFRzNJWGdLQkhCTmg2c21JQVVLbGllRXlhM29mdllEY1RzNkVnOHJn?oc=5",
       "published_at": "2026-12-18T11:28:46+00:00"
     },
@@ -239,8 +239,8 @@
       "id": "cf5e8a9c3ca89440",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France - Les Echos",
-      "resume": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France Les Echos",
+      "titre": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France - Investir Les Echos",
+      "resume": "Veolia décroche un contrat de 120 millions d'euros pour gérer et moderniser une usine d'eau potable en France Investir Les Echos",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSUxtSDJoVkxIajczQzQ5NloyMDJyWkhERGVpcldMSS1vSUcxbE5Tc2FXdXNra1hnRFRfeWhpQktaQjFYNUV5NHlqaE5IeVVEYjJlaFFpamx5anhUN1RKT0EwWV9WUnRod1lJMnFLLVJaMXFOR19ZV2VvXzVyS1JyZlB5RTk2QzFIZ3FxZmxGSDM2Z1pZZXVNdE9ORjZmRVBMMzFjbVpVdHVXbHAzRFQxVEVyS1lDOE5PTjF0a0xHZ1hJYkQydnVHaWh3aG9BWi13YTdWVWlyM005MEY5Rm9GNUNrT3lSMGFVcXktY3o2RjNlVDNrWkJCSkV2WjJuUVBkalRzcElsa3lDbVJr?oc=5",
       "published_at": "2026-12-18T10:05:00+00:00"
     },
