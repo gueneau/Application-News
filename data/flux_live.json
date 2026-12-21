@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-21T16:29:37.000838+00:00",
+  "generated_at": "2026-12-21T23:12:18.546109+00:00",
   "items": [
+    {
+      "id": "d5c20adcfa020600",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
+      "resume": "L’an dernier à la même époque, 54 accidents de chasse, dont trois mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026 s’est soldée par 92 accidents, dont quatre mortels.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
+      "published_at": "2026-12-21T17:42:38+00:00"
+    },
+    {
+      "id": "f1427dfeed8aefa3",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Catharos Launches with $68 Million to Cut the Cost of Carbon Removal",
+      "resume": "Carbon capture and energy storage technology developer Catharos announced that it has emerged from stealth […]",
+      "url": "https://www.esgtoday.com/catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution/?utm_source=rss&utm_medium=rss&utm_campaign=catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution",
+      "published_at": "2026-12-21T17:02:02+00:00"
+    },
+    {
+      "id": "1929e2ebe3bcceb1",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Accélérer la décarbonation de l’industrie et du grand tertiaire [Dossier]",
+      "resume": "L’industrie manufacturière et la construction représentent environ 17 % des émissions nationales de gaz à effet de serre, selon l’inventaire du Citepa. Leur décarbonation est donc un enjeu clé, qui était au coeur de la conférence « Décarbon",
+      "url": "https://www.greenunivers.com/2026/12/accelerer-la-decarbonation-de-lindustrie-et-du-grand-tertiaire-dossier-442411/",
+      "published_at": "2026-12-21T16:42:36+00:00"
+    },
+    {
+      "id": "d1fc05524aa9530a",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Géothermie en tiers investissement : Arverne équipe le siège du Crédit Agricole Pyrénées Gascogne",
+      "resume": "Dans un contexte de réduction drastique des soutiens publics, d'incertitudes économiques et de volatilité des prix, le tiers investissement a plus que jamais le vent en poupe dans la mise en place de nouveaux projets énergétiques. C'est le ",
+      "url": "https://www.actu-environnement.com/ae/news/arverne-et-capgen-mettent-en-exploitation-la-premiere-realisation-de-leur-modele-de-tiers-financement-48959.php4#xtor=RSS-6",
+      "published_at": "2026-12-21T16:34:59+00:00"
+    },
+    {
+      "id": "ceed044cf4e5f81a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
+      "resume": "Un éboulement de 3 000 mètres cubes s’est produit sur ce tronçon de la RD 1212, le 30 novembre. Le conseil départemental a dépensé plus de 40 millions d’euros en travaux depuis 2016 pour cette voie, sujette à des fermetures à répétition.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
+      "published_at": "2026-12-21T16:30:08+00:00"
+    },
     {
       "id": "91668f827041a6a6",
       "source": "GreenUnivers",
@@ -20,6 +65,15 @@
       "published_at": "2026-12-21T16:22:12+00:00"
     },
     {
+      "id": "02d35eae3a9aaab7",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "CloudGrid Energy prépare l’acquisition de dix micro centres de données",
+      "resume": "CloudGrid Energy vient d’annoncer la signature d’un nouveau contrat avec l’opérateur de petits centres de données Policloud, pour un conteneur sur le site d’un parc éolien en Loire-Atlantique. La jeune entreprise confirme dans la foulée un ",
+      "url": "https://www.greenunivers.com/2026/12/cloudgrid-energy-prepare-lacquisition-de-10-micro-centres-de-donnees-442430/",
+      "published_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
       "id": "b1ca6985c00f9d11",
       "source": "GreenUnivers",
       "categorie": "Climat",
@@ -27,6 +81,15 @@
       "resume": "Double mouvement sur les prix de l’électricité. Les prix spot baissent, ceux pour l’année prochaine progressent légèrement. Le prix spot L’article Un Noël plus tranquille du côté des prix de l’électricité [Marchés] est apparu en premier sur",
       "url": "https://www.greenunivers.com/2026/12/un-noel-plus-tranquille-du-cote-des-prix-de-lelectricite-marches-442380/",
       "published_at": "2026-12-21T15:36:49+00:00"
+    },
+    {
+      "id": "0c273e2e4b208b3b",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Transition écologique : la filière laitière face à des défis financiers colossaux - Les Echos",
+      "resume": "Transition écologique : la filière laitière face à des défis financiers colossaux Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnhNNWl3djkyYTdTdmU4Xzg2ZTVOMFpuRWdoNXlRYUZ2eVYyVTZ2ZVNGZUdFajQ2c29FdFp0NHlyV3BwcFVpYzlpVkJnNXRreURnMWJrRXdvSEVpMG9RYkdhdWFZX1ViSkxGeXROMlJXY2g5ODlkNjNTUUpaVzJkQmZpdmlOX01XcGotM2hZZ3M4X1pvRHdlWVk0MmFXTlNseWVVcENmZklPazNFemhfa3RMcG1zeEZiTTh0bE1memVNeFBsaEZmWjhmdWthRlA5QWpnSEpybXhrZXBYM3NueG5DWQ?oc=5",
+      "published_at": "2026-12-21T14:55:30+00:00"
     },
     {
       "id": "5c280b444d0b1a1a",
@@ -146,15 +209,6 @@
       "published_at": "2026-12-21T08:30:05+00:00"
     },
     {
-      "id": "d10af62c85e52b3d",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "VIDEO Equateur : les images d’un cimetière détruit par les inondations",
-      "resume": "Le village de San Vicente a été dévasté par des inondations meurtrières, dont le bilan est monté à 19 morts et un disparu le 20 décembre 2026, selon les autorités.",
-      "url": "https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html",
-      "published_at": "2026-12-21T08:22:34+00:00"
-    },
-    {
       "id": "0bc48ee27be8bd5c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -162,15 +216,6 @@
       "resume": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie Les Echos",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTTAyaDJ5eE5PNjBQVkhlLVFBZXRZQVdocm5LUmpTUFdCUDVGYm1UUGF1WktyRW9YTnJDeVNwN0E2eGxfTDJXTDhiUzkyaDJSLVhoQXhheGdIdkt6S2xmNVJ5dEsxeUFVN3FNWExYY25sSTRIZnhvQWtzTm42bk9kdHl0NjhZLVNlelhEd1dWWVlISk9LRzFUY2hLa0dQLXd2WkZxSW9Gdy1FSXRsWG56T04zN2Y2aEs2blBfWFpGUFRyUjJPVzI1Y3kwbzl0RVJ6SFB3ekdWbDFRLXY3Nm1RZkNrbm1YMC1vejNUUjRJRXAzaDFjQU10QWNzOEx0Zi1HLVVVYmUza1NtTUNhX0dLTTBKWlp5Y3pDMUk3XzRZMERKekNma2g1ZVJB?oc=5",
       "published_at": "2026-12-21T08:05:08+00:00"
-    },
-    {
-      "id": "52a356ad0b742f3b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
-      "resume": "Ce bilan porte à 85 le nombre de morts en Equateur depuis que les autorités ont déclaré l’alerte dans le pays, à la fin d’août, en raison de l’épisode d’El Niño le plus intense jamais observé.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
-      "published_at": "2026-12-21T07:36:39+00:00"
     },
     {
       "id": "e91a5d29927694b0",
@@ -218,24 +263,6 @@
       "published_at": "2026-12-18T17:19:24+00:00"
     },
     {
-      "id": "b33315f61ae85654",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
-      "resume": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale",
-      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
-      "published_at": "2026-12-18T16:43:33+00:00"
-    },
-    {
-      "id": "8bb0d87331900961",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les documents de la semaine",
-      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "published_at": "2026-12-18T14:49:22+00:00"
-    },
-    {
       "id": "cb85234a08d8a9b3",
       "source": "Novethic",
       "categorie": "Presse",
@@ -245,15 +272,6 @@
       "published_at": "2026-12-18T13:00:00+00:00"
     },
     {
-      "id": "699c25dce66f48a7",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
-      "resume": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based […]",
-      "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
-      "published_at": "2026-12-18T10:37:39+00:00"
-    },
-    {
       "id": "c914eb6b7f2ffe96",
       "source": "I4CE",
       "categorie": "Climat",
@@ -261,15 +279,6 @@
       "resume": "Certains ménages sont particulièrement vulnérables face à la hausse des prix des énergies fossiles L’article Logement, mobilité : Les ménages peuvent-ils investir pour faire face à la crise énergétique ? est apparu en premier sur I4CE .",
       "url": "https://www.i4ce.org/logement-mobilite-menages-investir-crise-energetique-climat/",
       "published_at": "2026-12-18T09:45:39+00:00"
-    },
-    {
-      "id": "c40845195849dc4c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley - Les Echos",
-      "resume": "Eiffage accélère dans la transition énergétique aux Pays-Bas avec l'acquisition de Baas Verkley Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYUdIUF9HNERteG5yY1VRQklqd0k4WGw5NmVVeWNkRWtPeC1sQUZGajJsRVJIWmRqQUhzNXFESEk3UDFBU0hKelo3QTdNTUw5N1lhU3dLNUpSWGJVY2FyYl9yXzlrRHB1cTYxLUVvWnVBeG5sVGZtNVpmek1vdFYzSXhCN2RHdUc5aXFycHM5TEhYT1JGbEdTdnQzUGE3dW5TcXdUeWJRVlJ2Q0NwaHRDeWViTkJna0t4MXdqcFB4N3lONjZPVVZvd0RlR3NIVnBuUWdGMzlEeTN6aXlFbmVBUmVLTmtzYV81ZXJLNlZzZmd1UmlaYnBZbkZUSQ?oc=5",
-      "published_at": "2026-12-18T06:56:00+00:00"
     },
     {
       "id": "29a8fcdf23a95729",
