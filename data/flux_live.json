@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-12-21T00:52:03.593922+00:00",
+  "generated_at": "2026-12-21T06:42:38.158398+00:00",
   "items": [
+    {
+      "id": "52a1409633a890e6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
+      "resume": "Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. Paris, reportage C'est un local mi",
+      "url": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
+      "published_at": "2026-12-21T06:10:00+00:00"
+    },
+    {
+      "id": "d2947268c9c0d28f",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
+      "resume": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de v",
+      "url": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
+      "published_at": "2026-12-21T06:05:00+00:00"
+    },
+    {
+      "id": "dc2a256fd9c3bf62",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "2026 dans le rétro : L’Union européenne, à la recherche de la souveraineté perdue",
+      "resume": "Le 28 février 2026, le monde s'est - une nouvelle fois - réveillé avec une terrible gueule de bois. Les Etats-Unis et Israël ont frappé l’Iran. En représailles, Téhéran a décidé de bloquer le détroit d’Ormuz, l’une des principales artères é",
+      "url": "https://www.novethic.fr/environnement/climat/2026-dans-le-retro-lunion-europeenne-a-la-recherche-de-la-souverainete-perdue",
+      "published_at": "2026-12-21T06:00:00+00:00"
+    },
+    {
+      "id": "6b5a6d91c574f8b9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
+      "resume": "Une hydrogéologue mandatée par les opposants au chantier ferroviaire a évalué les effets du creusement de la montagne sur les aquifères souterrains. Récemment versée au dossier, son expertise pointe notamment un risque négligé concernant le",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
+      "published_at": "2026-12-21T05:00:37+00:00"
+    },
+    {
+      "id": "b0310bf069360cec",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans l’agroalimentaire, la fusion entre Agrial et Terrena donne naissance à une coopérative agricole géante qui bouscule les groupements paysans",
+      "resume": "Vendredi 18 décembre, les deux entités ont acté leur rapprochement pour devenir Orizera, la plus grande coopérative agricole du pays. Cette opération chamboule ce modèle d’entreprise qui peine à améliorer sa compétitivité, sa gouvernance et",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html",
+      "published_at": "2026-12-21T05:00:34+00:00"
+    },
+    {
+      "id": "bd3fcfd1ebe86eda",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le raffinage de pétrole, une industrie en sursis en France",
+      "resume": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+      "published_at": "2026-12-21T05:00:21+00:00"
+    },
+    {
+      "id": "73c344905dc3113a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
+      "resume": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de sobriété. N’est-il pa",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
+      "published_at": "2026-12-21T04:00:10+00:00"
+    },
     {
       "id": "ab63eb7281f958ea",
       "source": "Le Monde Planète",
@@ -36,42 +99,6 @@
       "resume": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. ⁣",
       "url": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
       "published_at": "2026-12-20T06:00:00+00:00"
-    },
-    {
-      "id": "bf0fa35435504487",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-      "resume": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-      "published_at": "2026-12-20T05:00:32+00:00"
-    },
-    {
-      "id": "518701d9b4a37160",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-      "resume": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-      "published_at": "2026-12-20T05:00:21+00:00"
-    },
-    {
-      "id": "46c4353c8c29e744",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-      "resume": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
-      "published_at": "2026-12-20T05:00:11+00:00"
-    },
-    {
-      "id": "4d21f7d5defaacbe",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-      "resume": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-      "published_at": "2026-12-19T17:07:52+00:00"
     },
     {
       "id": "c095dfc1510c83f9",
@@ -110,24 +137,6 @@
       "published_at": "2026-12-18T18:28:21+00:00"
     },
     {
-      "id": "318551088dd9758c",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
-      "resume": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai d",
-      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
-      "published_at": "2026-12-18T17:19:24+00:00"
-    },
-    {
-      "id": "74b92c6fa35b71c7",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
-      "resume": "Après des mois d'atermoiements, le budget 2027 devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de « verdissement », baisses de crédits pesant sur l'écologie… Il dissimule de nombreux reculs. Le rejet probable de",
-      "url": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
-      "published_at": "2026-12-18T16:57:27+00:00"
-    },
-    {
       "id": "5041ae7e5fff7eaf",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -135,24 +144,6 @@
       "resume": "Les projets de développement de Carbios en Asie tournent court. Le 26 novembre, la start-up a publié « un point d'avancement sur ses projets ». En fait d'avancée, l'entreprise a surtout annoncé « la fin de son partenariat avec Wankai », l'e",
       "url": "https://www.actu-environnement.com/ae/news/abandon-partenariat-carbios-wnakai-recyclage-pet-48955.php4#xtor=RSS-6",
       "published_at": "2026-12-18T16:45:28+00:00"
-    },
-    {
-      "id": "b33315f61ae85654",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
-      "resume": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale",
-      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
-      "published_at": "2026-12-18T16:43:33+00:00"
-    },
-    {
-      "id": "8ccf9d020ab135f4",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "La consommation mondiale de charbon atteint un record en 2026",
-      "resume": "La consommation de charbon a atteint un nouveau record en 2026 pour la sixième année consécutive, a annoncé l'Agence internationale de l'énergie ( AIE ). Cette hausse est due à la guerre au Moyen-Orient. Cette énergie fossile très polluante",
-      "url": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
-      "published_at": "2026-12-18T16:34:13+00:00"
     },
     {
       "id": "33fe0f3b6e9c1528",
@@ -180,24 +171,6 @@
       "resume": "Le 17 décembre, la Commission européenne a présenté une proposition de règlement modifiant la politique agricole commune (PAC) 2023-2027. Objectif affiché : aider les agriculteurs face à la flambée des prix de l'énergie liée à la crise au M",
       "url": "https://www.actu-environnement.com/ae/news/pac-financement-irrigation-retenues-eau-48951.php4#xtor=RSS-6",
       "published_at": "2026-12-18T15:03:48+00:00"
-    },
-    {
-      "id": "8bb0d87331900961",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les documents de la semaine",
-      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "published_at": "2026-12-18T14:49:22+00:00"
-    },
-    {
-      "id": "03ec9720d880cc30",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’agenda de la transition énergétique",
-      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
-      "published_at": "2026-12-18T14:33:17+00:00"
     },
     {
       "id": "cb85234a08d8a9b3",
@@ -254,15 +227,6 @@
       "published_at": "2026-12-18T10:05:00+00:00"
     },
     {
-      "id": "c9f26870e705c3f1",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Décarbonation de l’industrie et du grand tertiaire : master class [Compte rendu]",
-      "resume": "Lors de la conférence « Décarbonation de l’industrie et du grand tertiaire » de GreenUnivers le 3 décembre à Paris, deux master class ont été organisées. Nous vous proposons de retrouver les présentations des intervenants ci-dessous. Master",
-      "url": "https://www.greenunivers.com/2026/12/decarbonation-de-lindustrie-et-du-grand-tertiaire-master-class-compte-rendu-442032/",
-      "published_at": "2026-12-18T10:00:00+00:00"
-    },
-    {
       "id": "c914eb6b7f2ffe96",
       "source": "I4CE",
       "categorie": "Climat",
@@ -279,15 +243,6 @@
       "resume": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in […]",
       "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
       "published_at": "2026-12-18T09:38:46+00:00"
-    },
-    {
-      "id": "fd3061f1557e0aed",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Comment solaire et stockage décarbonent l’industrie [Compte rendu]",
-      "resume": "Comment réduire l’empreinte carbone d’un site alors que les aides publiques aux renouvelables sont remises en cause ? Comment solariser une toiture a priori inadaptée ? Faut-il porter l’investissement ? Comment se positionner face à la vola",
-      "url": "https://www.greenunivers.com/2026/12/comment-solaire-et-stockage-decarbonent-lindustrie-compte-rendu-442061/",
-      "published_at": "2026-12-18T09:00:00+00:00"
     },
     {
       "id": "3ef1faace60fe059",
@@ -398,13 +353,13 @@
       "published_at": "2026-12-16T07:00:00+00:00"
     },
     {
-      "id": "a80f9d54914ed6d6",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "La Poste, Schneider Electric, GRDF… : une coalition d’entreprises s'attaque à l'empreinte matière",
-      "resume": "C’est encore trop souvent l’angle mort des politiques environnementales des entreprises. Mais la multiplication des crises et la fragmentation du monde viennent les rappeler à l’ordre sur les risques liés aux ressources et aux matières prem",
-      "url": "https://www.novethic.fr/economie-et-social/business-model-en-transition/la-poste-schneider-electric-grdf-une-coalition-dentreprises-sattaque-a-lempreinte-matiere",
-      "published_at": "2026-12-16T05:45:00+00:00"
+      "id": "56b7ce63f7018fa8",
+      "source": "Politico Energy EU",
+      "categorie": "Réglementation",
+      "titre": "Se défendre ou se taire : le dilemme des associations dans le collimateur du RN",
+      "resume": "La volonté de Marine Le Pen de couper les vivres aux associations en fonction de leurs discours suscite des stratégies contrastées chez les principaux concernés.",
+      "url": "https://www.politico.eu/article/se-defendre-ou-se-taire-le-dilemme-des-associations-dans-le-collimateur-du-rn/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published_at": "2026-12-16T06:26:33+00:00"
     },
     {
       "id": "4fc4a0d621d75ac8",
@@ -560,15 +515,6 @@
       "published_at": "2026-12-01T04:00:09+00:00"
     },
     {
-      "id": "156f586ffb6a048a",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "A Matignon, Vincent Tejedor électrifie la France et l’ambiance",
-      "resume": "Secrétaire général à la planification écologique depuis septembre, le chef du pôle vert à Matignon est un “soldat” de l’électrification aux méthodes fortes, et souvent pointées du doigt.",
-      "url": "https://www.politico.eu/article/a-matignon-vincent-tejedor-electrifie-la-france-et-lambiance/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-11-30T19:26:33+00:00"
-    },
-    {
       "id": "82caaf2e59ada962",
       "source": "I4CE",
       "categorie": "Climat",
@@ -720,6 +666,42 @@
       "resume": "Des chocs d’une ampleur inédite En 2025, le niveau de réchauffement planétaire dû aux activités humaines atteint 1,4°C. Il se poursuit à un rythme record et l’Europe est le continent qui se réchauffe le plus vite. Les impacts du changement ",
       "url": "https://www.hautconseilclimat.fr/actualites/dangers-climatiques-la-france-face-a-ses-responsabilites-8eme-rapport-annuel-du-hcc/",
       "published_at": "2026-07-09T05:00:32+00:00"
+    },
+    {
+      "id": "6bbee6a77e90f346",
+      "source": "Fédération de la Propreté",
+      "categorie": "Presse",
+      "titre": "La FEP dévoile les 26 propositions de son Livre Bleu 2026",
+      "resume": "La Fédération des entreprises de propreté (FEP) publie une nouvelle édition de son Livre Bleu, qui rassemble cette année 26 propositions destinées à répondre aux enjeux économiques et sociaux du secteur. Fruit du travail collectif des chamb",
+      "url": "https://www.federation-proprete.com/la-fep-devoile-les-26-propositions-de-son-livre-bleu-2026/",
+      "published_at": "2026-03-17T13:58:52+00:00"
+    },
+    {
+      "id": "1237b5403c9b7828",
+      "source": "Fédération de la Propreté",
+      "categorie": "Presse",
+      "titre": "La FEP félicite Avril McCarthy pour son élection à la présidence de l’EFCI",
+      "resume": "L’EFCI (European Cleaning and Facility Services Industry) est l’instance représentative de la profession à l’échelle européenne. Créée en 1988, l’EFCI est le partenaire social reconnu par la Commission européenne pour le secteur. Elle repré",
+      "url": "https://www.federation-proprete.com/election-efci-avril-mccarthy/",
+      "published_at": "2025-07-10T08:52:23+00:00"
+    },
+    {
+      "id": "56f325f18747b701",
+      "source": "Fédération de la Propreté",
+      "categorie": "Presse",
+      "titre": "IMPACT PME : échange avec la Ministre du Travail Astrid PANOSYAN-BOUVET",
+      "resume": "La FEP était présente le mardi 24 juin pour la 6ème édition du Salon Impact PME organisé par la CPME. Cette journée dédiée aux solutions et au réseau des chefs d’entreprises a été l’occasion pour la fédération d’être présente par le biais d",
+      "url": "https://www.federation-proprete.com/impact-pme-echange-ministre-travail/",
+      "published_at": "2025-06-27T09:07:33+00:00"
+    },
+    {
+      "id": "9b7040341beeb4f1",
+      "source": "Fédération de la Propreté",
+      "categorie": "Presse",
+      "titre": "Europropre 2025 : une 18ème édition marquée par trois temps forts institutionnels",
+      "resume": "La 18ème édition du Salon Europropre, qui s’est tenue du 25 au 27 mars 2025 Porte de Versailles à Paris, a été l’occasion pour la FEP de convier trois personnalités publiques de premier plan. Mardi matin, après la conférence média au cours ",
+      "url": "https://www.federation-proprete.com/europropre-temps-forts-institutionnels/",
+      "published_at": "2025-04-03T15:12:36+00:00"
     }
   ]
 }
