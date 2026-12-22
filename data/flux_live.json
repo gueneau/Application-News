@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-22T04:02:09.226259+00:00",
+  "generated_at": "2026-12-22T11:54:29.577595+00:00",
   "items": [
+    {
+      "id": "42cc44a4a944f89a",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Incendies de forêts de l'été : la France va recevoir près de 70 millions d'euros d'aide européenne",
+      "resume": "La Commission européenne a décidé d'accorder à la France une avance de 69,4 millions d'euros au titre du Fonds de solidarité de l'Union européenne (FSUE), à la suite des vagues de chaleur et des incendies de forêts dévastateurs de l'été 202",
+      "url": "https://www.actu-environnement.com/ae/news/incendies-forets-aide-europeenne-fsue-ministere-francoise-gatel-48960.php4#xtor=RSS-6",
+      "published_at": "2026-12-22T11:45:51+00:00"
+    },
+    {
+      "id": "3ef935cfe1f5d0b1",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+      "resume": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a […]",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/?utm_source=rss&utm_medium=rss&utm_campaign=cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse",
+      "published_at": "2026-12-22T11:39:03+00:00"
+    },
+    {
+      "id": "0fddd4ff357c8f46",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Autorités environnementales : lancement de la première phase de la réforme",
+      "resume": "Ce n'est pas un texte, mais deux, qui concrétisent la première étape de la réforme des autorités environnementales. Publiés au Journal officiel du 13 décembre, un décret et un arrêté entament la réforme portée par Mathieu Lefèvre, ministre ",
+      "url": "https://www.actu-environnement.com/ae/news/reforme-autorites-environnementales-ae-mrae-decret-48958.php4#xtor=RSS-6",
+      "published_at": "2026-12-22T11:30:00+00:00"
+    },
+    {
+      "id": "28c7b0329ced86bb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
+      "resume": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
+      "published_at": "2026-12-22T11:24:22+00:00"
+    },
+    {
+      "id": "f2e7706826bd6286",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "H&M Exits Investment, $600 Million Supply Agreement with Textile Recycling Startup Syre",
+      "resume": "ESG Today has confirmed that H&M Group has decided to sell its stake in textile […]",
+      "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/?utm_source=rss&utm_medium=rss&utm_campaign=hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre",
+      "published_at": "2026-12-22T11:10:58+00:00"
+    },
+    {
+      "id": "d3954614da960b47",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
+      "resume": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres de données. Les raccordements sont le plus souvent envisagés comme une solution de secours ",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+      "published_at": "2026-12-22T08:00:04+00:00"
+    },
+    {
+      "id": "b00850e4982ded9d",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Quand les agro-industriels convoitent le bénéfice carbone de leurs agriculteurs - Les Echos",
+      "resume": "Quand les agro-industriels convoitent le bénéfice carbone de leurs agriculteurs Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVUdyQXZCaFhyWGpBXzlHVmZycUV6dmMwRmtuaEpuOFNLSWRNX1hEeHlxSjVQMDRMNWFPbE8wMVhrVTNBZjVmRnhzMkdWSk13STFmX1Z0Wk5BX3lkOEVhcHBKREc3cXNvVFFLaTcwWWIxU3dfZm5NUGd2SDNhMWFhNUxUbFNkWFMtVmRUNmphNm1LTTlnRTVxZjZESWJDRXJQUzlReGlWclNEdjN6empiQVdXbVVyZ2R5ekZzbXQ2cmlMR051dFZjc3g1dFNjMVljVVBwMVN6a1owbFJ1VG54emhLR203R0U?oc=5",
+      "published_at": "2026-12-22T06:38:09+00:00"
+    },
+    {
+      "id": "b9d4d4fe93917b3c",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB",
+      "resume": "1 - 15,4% de pauvreté, un record depuis 1996 C'est l'un des phénomènes économiques les plus marquants de ces dernières années dans le pays : la pauvreté repart à la hausse. Selon les données publiées en 2026 par l'Insee, environ 9,8 million",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/2026-10-chiffres-bilan-economique-france",
+      "published_at": "2026-12-22T05:45:00+00:00"
+    },
+    {
+      "id": "f98bd89665018595",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
+      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un chantier de replantati",
+      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
+      "published_at": "2026-12-22T04:00:11+00:00"
+    },
+    {
+      "id": "842dab493f3e6dac",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
+      "resume": "Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
+      "published_at": "2026-12-22T04:00:09+00:00"
+    },
     {
       "id": "da5379424d298278",
       "source": "Le Monde Planète",
@@ -8,7 +98,7 @@
       "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
       "resume": "Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.",
       "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
-      "published_at": "2026-12-22T01:00:16+00:00"
+      "published_at": "2026-12-22T01:00:12+00:00"
     },
     {
       "id": "d5c20adcfa020600",
@@ -29,13 +119,31 @@
       "published_at": "2026-12-21T17:02:02+00:00"
     },
     {
-      "id": "ceed044cf4e5f81a",
-      "source": "Le Monde Planète",
+      "id": "1929e2ebe3bcceb1",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Accélérer la décarbonation de l’industrie et du grand tertiaire [Dossier]",
+      "resume": "L’industrie manufacturière et la construction représentent environ 17 % des émissions nationales de gaz à effet de serre, selon l’inventaire du Citepa. Leur décarbonation est donc un enjeu clé, qui était au coeur de la conférence « Décarbon",
+      "url": "https://www.greenunivers.com/2026/12/accelerer-la-decarbonation-de-lindustrie-et-du-grand-tertiaire-dossier-442411/",
+      "published_at": "2026-12-21T16:42:36+00:00"
+    },
+    {
+      "id": "d1fc05524aa9530a",
+      "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
-      "resume": "Un éboulement de 3 000 mètres cubes s’est produit sur ce tronçon de la RD 1212, le 30 novembre. Le conseil départemental a dépensé plus de 40 millions d’euros en travaux depuis 2016 pour cette voie, sujette à des fermetures à répétition.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
-      "published_at": "2026-12-21T16:30:08+00:00"
+      "titre": "Géothermie en tiers investissement : Arverne équipe le siège du Crédit Agricole Pyrénées Gascogne",
+      "resume": "Dans un contexte de réduction drastique des soutiens publics, d'incertitudes économiques et de volatilité des prix, le tiers investissement a plus que jamais le vent en poupe dans la mise en place de nouveaux projets énergétiques. C'est le ",
+      "url": "https://www.actu-environnement.com/ae/news/arverne-et-capgen-mettent-en-exploitation-la-premiere-realisation-de-leur-modele-de-tiers-financement-48959.php4#xtor=RSS-6",
+      "published_at": "2026-12-21T16:34:59+00:00"
+    },
+    {
+      "id": "91668f827041a6a6",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Toujours suivi par la justice, Innovent assure mieux se porter",
+      "resume": "Objet d’une nouvelle annonce judiciaire au Bodacc* le 18 décembre portant sur « un complément de jugement modifiant le plan de sauvegarde », le développeur-producteur éolien Innovent confirme être toujours sous surveillance du tribunal. Son",
+      "url": "https://www.greenunivers.com/2026/12/toujours-suivi-par-la-justice-innovent-assure-mieux-se-porter-442389/",
+      "published_at": "2026-12-21T16:27:20+00:00"
     },
     {
       "id": "447d9dc19cfaca0f",
@@ -47,6 +155,33 @@
       "published_at": "2026-12-21T16:22:12+00:00"
     },
     {
+      "id": "02d35eae3a9aaab7",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "CloudGrid Energy prépare l’acquisition de dix micro centres de données",
+      "resume": "CloudGrid Energy vient d’annoncer la signature d’un nouveau contrat avec l’opérateur de petits centres de données Policloud, pour un conteneur sur le site d’un parc éolien en Loire-Atlantique. La jeune entreprise confirme dans la foulée un ",
+      "url": "https://www.greenunivers.com/2026/12/cloudgrid-energy-prepare-lacquisition-de-10-micro-centres-de-donnees-442430/",
+      "published_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "b1ca6985c00f9d11",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Un Noël plus tranquille du côté des prix de l’électricité [Marchés]",
+      "resume": "Double mouvement sur les prix de l’électricité. Les prix spot baissent, ceux pour l’année prochaine progressent légèrement. Le prix spot L’article Un Noël plus tranquille du côté des prix de l’électricité [Marchés] est apparu en premier sur",
+      "url": "https://www.greenunivers.com/2026/12/un-noel-plus-tranquille-du-cote-des-prix-de-lelectricite-marches-442380/",
+      "published_at": "2026-12-21T15:36:49+00:00"
+    },
+    {
+      "id": "0c273e2e4b208b3b",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Transition écologique : la filière laitière face à des défis financiers colossaux - Les Echos",
+      "resume": "Transition écologique : la filière laitière face à des défis financiers colossaux Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnhNNWl3djkyYTdTdmU4Xzg2ZTVOMFpuRWdoNXlRYUZ2eVYyVTZ2ZVNGZUdFajQ2c29FdFp0NHlyV3BwcFVpYzlpVkJnNXRreURnMWJrRXdvSEVpMG9RYkdhdWFZX1ViSkxGeXROMlJXY2g5ODlkNjNTUUpaVzJkQmZpdmlOX01XcGotM2hZZ3M4X1pvRHdlWVk0MmFXTlNseWVVcENmZklPazNFemhfa3RMcG1zeEZiTTh0bE1memVNeFBsaEZmWjhmdWthRlA5QWpnSEpybXhrZXBYM3NueG5DWQ?oc=5",
+      "published_at": "2026-12-21T14:55:30+00:00"
+    },
+    {
       "id": "5c280b444d0b1a1a",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -56,13 +191,22 @@
       "published_at": "2026-12-21T14:33:47+00:00"
     },
     {
-      "id": "67868408366adf1c",
-      "source": "Le Monde Planète",
+      "id": "18d653ff82a25d6d",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
-      "resume": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
-      "published_at": "2026-12-21T14:32:26+00:00"
+      "titre": "CAP ELECTRIFICATION - FaiveleyTech : Bas carbone, haute précision : la plasturgie se réinvente - Les Echos",
+      "resume": "CAP ELECTRIFICATION - FaiveleyTech : Bas carbone, haute précision : la plasturgie se réinvente Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0ZNUmtBN01PdDZ5S0Z5UXZJc1FpYldOSTVqZE5HQXg3T1ZCaW5acmlMQlhQMnd3UkVKSWJET2NYMDU1QlRrX01fQmNISjNvN0kzLW1TVWxGTFdpelNSVVZYWUpfSFFLQmdKZHpJOERYV0Y3OUd3dUI0SlBaOTJUUFNOX05GQ3VXYlBDZFhQM3FSRUctQ09kWlVMbnBTU2xCaE5xM3ZzRXI4M29yaERZZ3JwbklydGc4S0hyNzk0WlgwcmdnZWJaQ1c3cFRqM0po?oc=5",
+      "published_at": "2026-12-21T14:28:56+00:00"
+    },
+    {
+      "id": "47cafab03d8db29e",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "CEE : reconduction des programmes Accompagnateur Rénov' et Fonds de garantie pour la rénovation",
+      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), deux arrêtés, publiés le 20 décembre 2026 au Journal officiel, prolongent les programmes qui concernent respectivement Mon Accompagnateur Rénov'(MAR) et le Fonds de garantie pour la",
+      "url": "https://www.actu-environnement.com/ae/news/cee-prolongation-accompagnateur-renov-fonds-garantie-renovation-48957.php4#xtor=RSS-6",
+      "published_at": "2026-12-21T14:25:11+00:00"
     },
     {
       "id": "936f106846e9daf2",
@@ -74,6 +218,15 @@
       "published_at": "2026-12-21T14:22:22+00:00"
     },
     {
+      "id": "7a5b8e6cdaefe996",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Coûts indirects du carbone : l'État renforce son soutien aux industriels",
+      "resume": "Le budget 2027 contient une mesure attendue par l'industrie. Vendredi 18 décembre, le projet de loi de finances (PLF) pour 2027 a été définitivement adopté, après le rejet des motions de censure déposées contre le dernier recours du Gouvern",
+      "url": "https://www.actu-environnement.com/ae/news/compensation-couts-carbone-industrie-budget2027-48956.php4#xtor=RSS-6",
+      "published_at": "2026-12-21T13:12:43+00:00"
+    },
+    {
       "id": "cd403b101a18d97d",
       "source": "Novethic",
       "categorie": "Presse",
@@ -83,31 +236,31 @@
       "published_at": "2026-12-21T12:45:00+00:00"
     },
     {
-      "id": "0aaf2a40ec6e3c2b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
-      "resume": "Les annonces récentes du président de la République relatives à la construction de huit nouveaux réacteurs ne se sont encombrées ni d’argumentation ni de débat, regrette l’ingénieur et ancien haut fonctionnaire Michel Badré, dans une tribun",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
-      "published_at": "2026-12-21T11:30:01+00:00"
+      "id": "d3ec1a2fffb5ad34",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Quels débouchés pour le biométhane à moyen terme ? [Etude]",
+      "resume": "La fin des tarifs d’achat en guichet ouvert va transformer l’économie du biométhane. Le passage aux contrats d’achat privés, encouragés par les obligations pesant sur les consommateurs, soulève une question : quelle sera la valeur à long te",
+      "url": "https://www.greenunivers.com/2026/12/quels-debouches-pour-le-biomethane-a-moyen-terme-etude-442283/",
+      "published_at": "2026-12-21T09:33:37+00:00"
     },
     {
-      "id": "c787dc0fadbe4079",
-      "source": "Le Monde Planète",
+      "id": "b2937c81f38dfb72",
+      "source": "Actu-Environnement",
       "categorie": "Presse",
-      "titre": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
-      "resume": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
-      "published_at": "2026-12-21T11:03:04+00:00"
+      "titre": "Directive EmpCo : vers un encadrement renforcé des communications environnementales",
+      "resume": "La directive européenne EmpCo marque un tournant dans la lutte contre le greenwashing. Malgré le retard de transposition en France, les entreprises doivent anticiper le durcissement des règles encadrant leurs communications environnementale",
+      "url": "https://www.actu-environnement.com/ae/news/directive-empco-allegations-environnementales-greenwashing-48849.php4#xtor=RSS-6",
+      "published_at": "2026-12-21T08:30:05+00:00"
     },
     {
-      "id": "059a4bca1fb93270",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "EBA Expands ESG Reporting Simplification Measures for Banks",
-      "resume": "EU banking supervisor the European Banking Authority (EBA) announced the publication of its final proposed […]",
-      "url": "https://www.esgtoday.com/eba-expands-esg-reporting-simplification-measures-for-banks/?utm_source=rss&utm_medium=rss&utm_campaign=eba-expands-esg-reporting-simplification-measures-for-banks",
-      "published_at": "2026-12-21T10:45:36+00:00"
+      "id": "0bc48ee27be8bd5c",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie - Les Echos",
+      "resume": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTTAyaDJ5eE5PNjBQVkhlLVFBZXRZQVdocm5LUmpTUFdCUDVGYm1UUGF1WktyRW9YTnJDeVNwN0E2eGxfTDJXTDhiUzkyaDJSLVhoQXhheGdIdkt6S2xmNVJ5dEsxeUFVN3FNWExYY25sSTRIZnhvQWtzTm42bk9kdHl0NjhZLVNlelhEd1dWWVlISk9LRzFUY2hLa0dQLXd2WkZxSW9Gdy1FSXRsWG56T04zN2Y2aEs2blBfWFpGUFRyUjJPVzI1Y3kwbzl0RVJ6SFB3ekdWbDFRLXY3Nm1RZkNrbm1YMC1vejNUUjRJRXAzaDFjQU10QWNzOEx0Zi1HLVVVYmUza1NtTUNhX0dLTTBKWlp5Y3pDMUk3XzRZMERKekNma2g1ZVJB?oc=5",
+      "published_at": "2026-12-21T08:05:08+00:00"
     },
     {
       "id": "e91a5d29927694b0",
@@ -128,13 +281,13 @@
       "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
-      "id": "145baf709d1b3bef",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "ESG Today: Week in Review",
-      "resume": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years […]",
-      "url": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-288",
-      "published_at": "2026-12-20T10:18:24+00:00"
+      "id": "318551088dd9758c",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
+      "resume": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai d",
+      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
+      "published_at": "2026-12-18T17:19:24+00:00"
     },
     {
       "id": "cb85234a08d8a9b3",
@@ -182,15 +335,6 @@
       "published_at": "2026-12-17T11:11:46+00:00"
     },
     {
-      "id": "5ee7052e4cc47a97",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Industrie verte : le difficile chemin vers la décarbonation",
-      "resume": "Bilan en demi-teinte. Le Réseau action climat et France nature environnement (FNE) ont passé en revue les émissions des 50 sites industriels français les plus émetteurs de gaz à effet de serre pour la quatrième année consécutive. Ils consta",
-      "url": "https://www.novethic.fr/finance-durable/finance-verte/industrie-verte-difficile-chemin-vers-decarbonation",
-      "published_at": "2026-12-17T05:45:00+00:00"
-    },
-    {
       "id": "cf6d68a7c66ec0d0",
       "source": "Politico Energy EU",
       "categorie": "Réglementation",
@@ -225,6 +369,15 @@
       "resume": "La volonté de Marine Le Pen de couper les vivres aux associations en fonction de leurs discours suscite des stratégies contrastées chez les principaux concernés.",
       "url": "https://www.politico.eu/article/se-defendre-ou-se-taire-le-dilemme-des-associations-dans-le-collimateur-du-rn/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published_at": "2026-12-16T06:26:33+00:00"
+    },
+    {
+      "id": "4fc4a0d621d75ac8",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
+      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
+      "published_at": "2026-12-15T19:36:18+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
@@ -297,6 +450,15 @@
       "resume": "",
       "url": "https://theshiftproject.org/publications/lancement-du-projet-platon/",
       "published_at": "2026-12-10T10:45:04+00:00"
+    },
+    {
+      "id": "46f185a2ca6235f3",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Le Haut conseil pour le climat annonce le renouvellement de trois de ses membres",
+      "resume": "Le Haut Conseil pour le climat (HCC) renouvelle partiellement sa composition à la suite des départs de Laurence Tubiana, Michel Colombier et Jean-Marc Jancovici qu’il remercie pour le travail accompli depuis 2019. Il a le plaisir d’accueill",
+      "url": "https://www.hautconseilclimat.fr/actualites/le-haut-conseil-pour-le-climat-annonce-le-renouvellement-de-trois-de-ses-membres/",
+      "published_at": "2026-12-10T08:48:39+00:00"
     },
     {
       "id": "097ab06e766e824c",
@@ -389,6 +551,24 @@
       "published_at": "2026-11-25T08:53:30+00:00"
     },
     {
+      "id": "809112ebb6dc290f",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Chargé(e) d’études bâtiment, aménagement et action climatique territoriale",
+      "resume": "Emploi réservé aux fonctionnaires et lauréats d’un concours territorial Catégorie : A/A+ Vos missions en quelques mots Le/la chargé(e) d’études bâtiment et aménagement et action climatique territoriale est placé(e) sous l’autorité du direct",
+      "url": "https://www.hautconseilclimat.fr/actualites/chargee-detudes-batiment-amenagement-et-action-climatique-territoriale/",
+      "published_at": "2026-11-19T12:40:33+00:00"
+    },
+    {
+      "id": "cdcd855e7a593ece",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Le Haut conseil pour le climat présente la version grand public de son rapport annuel 2026",
+      "resume": "À travers ce document accessible et pédagogique, le Haut conseil pour le climat met en lumière l’urgence de renforcer l’action climatique pour protéger les personnes, les écosystèmes et l’économie. Alors que la période de mai à octobre 2026",
+      "url": "https://www.hautconseilclimat.fr/actualites/le-haut-conseil-pour-le-climat-presente-la-version-grand-public-de-son-rapport-annuel-2026/",
+      "published_at": "2026-11-19T09:37:07+00:00"
+    },
+    {
       "id": "3855d8790c0967e0",
       "source": "France Stratégie",
       "categorie": "Climat",
@@ -425,6 +605,15 @@
       "published_at": "2026-10-19T08:41:00+00:00"
     },
     {
+      "id": "02e43c701415f414",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Publication d’une note sur les points de vigilance pour la révision post-2030 du SEQE-UE 1",
+      "resume": "Le Haut conseil pour le climat publie une note détaillant les points de vigilance pour la révision post-2030 du marché carbone européen (SEQE-UE 1). Cette note rappelle que le SEQE-UE 1 est un instrument clé de la lutte contre le changement",
+      "url": "https://www.hautconseilclimat.fr/actualites/publication-dune-note-sur-les-points-de-vigilance-pour-la-revision-post-2030-du-seqe-ue-1/",
+      "published_at": "2026-10-14T12:38:54+00:00"
+    },
+    {
       "id": "677c3834c04eaf26",
       "source": "France Stratégie",
       "categorie": "Climat",
@@ -443,6 +632,24 @@
       "published_at": "2026-09-30T09:38:27+00:00"
     },
     {
+      "id": "ffe69a13e487f674",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Saisine du Haut conseil pour le climat sur la place des faits et de la parole scientifique dans le débat public",
+      "resume": "Le Haut conseil pour le climat a été saisi par le Premier ministre pour rendre un avis sur la place des faits scientifiques relatifs au changement climatique et de la parole des scientifiques dans le débat public et dans les médias. Cet avi",
+      "url": "https://www.hautconseilclimat.fr/actualites/saisine-du-haut-conseil-pour-le-climat-sur-la-place-des-faits-et-de-la-parole-scientifique-dans-le-debat-public/",
+      "published_at": "2026-09-22T14:23:17+00:00"
+    },
+    {
+      "id": "a3036453810b113b",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "par DERICHEBOURG (EPA:DBG) - Les Echos Comfi",
+      "resume": "par DERICHEBOURG (EPA:DBG) Les Echos Comfi",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPOHRyREVwTTUwMFBzVW94M2VFS1hrQUxuMXRfdk9vbXI5QjkzQllrTGtZd0FyVTV5VVlEcjhFTGF6RWU2clA2bWpiaVAyb01leTBLay1Qcjg2YUxYNUJMN3ZFeTkzQ3hScEJCaE1NWXNMQnhJdklsRmloblNQNVVLdTJHb1NUbGtoMTByd0p6RHJsU0d0eGVqMmZUc2hNOG5YeXNacHJUb2UyZ1lxOEhycmwyNFBnSFNtdzMzbjBTYjlZUzhzbmlHWUZFNGJzcFhVcGtWZTVCekZkWXhFODZZVFRjSWJhV3A1ei1VQmlMTlJuVlhtMjB0VkI5R2hUM1h4Z0xjUTdsdENvdERjbGRWRkNBTWw4OXVwc0VhZ3N4T3J3eHgxbzVCNThhYWZacnlnNFJQd2s2Rkx6eGJXYktROFV1Z1BmMDB1a0Vta0pxb1FtTmNNVnJnZnBTSFVOZmU0eTl3YQ?oc=5",
+      "published_at": "2026-09-02T07:00:00+00:00"
+    },
+    {
       "id": "ab31b0d4d313ca82",
       "source": "Fédération de la Propreté",
       "categorie": "Presse",
@@ -450,6 +657,15 @@
       "resume": "Le 4 juin dernier, l’Assemblée Générale de la FEP était organisée par le SPENRA à Lyon. Près de 200 chefs d’entreprises et représentants ont participé à cet évènement convivial et riche d’informations. Vincent Fischer, Président du SPENRA e",
       "url": "https://www.federation-proprete.com/retours-ag-de-la-fep-2026/",
       "published_at": "2026-07-20T10:36:40+00:00"
+    },
+    {
+      "id": "5966e35906e93c5d",
+      "source": "Haut Conseil pour le Climat",
+      "categorie": "Climat",
+      "titre": "Dangers climatiques : la France face à ses responsabilités – 8ème rapport annuel du HCC",
+      "resume": "Des chocs d’une ampleur inédite En 2025, le niveau de réchauffement planétaire dû aux activités humaines atteint 1,4°C. Il se poursuit à un rythme record et l’Europe est le continent qui se réchauffe le plus vite. Les impacts du changement ",
+      "url": "https://www.hautconseilclimat.fr/actualites/dangers-climatiques-la-france-face-a-ses-responsabilites-8eme-rapport-annuel-du-hcc/",
+      "published_at": "2026-07-09T05:00:32+00:00"
     },
     {
       "id": "6bbee6a77e90f346",
