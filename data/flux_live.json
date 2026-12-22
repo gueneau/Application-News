@@ -1,6 +1,141 @@
 {
-  "generated_at": "2026-12-22T11:54:29.577595+00:00",
+  "generated_at": "2026-12-22T18:36:05.133967+00:00",
   "items": [
+    {
+      "id": "b4d2a6c49d9ef5ae",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+      "resume": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+      "published_at": "2026-12-22T17:37:00+00:00"
+    },
+    {
+      "id": "fef4ad7159ce53b0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
+      "resume": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers ",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
+      "published_at": "2026-12-22T17:30:02+00:00"
+    },
+    {
+      "id": "7e9b539742ba2efc",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les Mousquetaires cherchent à renégocier leurs PPA",
+      "resume": "Exclusif — Les temps ont changé. Selon nos informations, le Groupement les Mousquetaires a lancé une campagne de renégociation de ses contrats d’achat d’électricité (PPA). Interrogé par GreenUnivers, L’article Les Mousquetaires cherchent à ",
+      "url": "https://www.greenunivers.com/2026/12/les-mousquetaires-cherchent-a-renegocier-leurs-ppa-442494/",
+      "published_at": "2026-12-22T17:09:35+00:00"
+    },
+    {
+      "id": "d6b13b86a1889c17",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Le gouvernement présente le Fonds chaleur réduit et réformé",
+      "resume": "Le Fonds chaleur sera réouvert d’ici fin janvier, a promis cet après-midi le ministère de la Transition écologique lors d’une communication à la presse. Selon de nouvelles modalités basées sur la compétitivité des projets et sur plus de tra",
+      "url": "https://www.greenunivers.com/2026/12/le-gouvernement-presente-le-profil-du-fonds-chaleur-reduit-et-reforme-442498/",
+      "published_at": "2026-12-22T17:08:05+00:00"
+    },
+    {
+      "id": "695b5a7670e6c8b8",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
+      "resume": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
+      "published_at": "2026-12-22T16:57:52+00:00"
+    },
+    {
+      "id": "a61769c09d9b5ee7",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Comment le lobby du gaz espère peser sur la présidentielle - Les Echos",
+      "resume": "Comment le lobby du gaz espère peser sur la présidentielle Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLVFmRE1VeXNWTExreVE3LXpXWm8wUkd3NFNOVjY3eHJsSzNTczkyVUVSaGNHTHNINnE4VWxHLWtET0M2V1p3eDdiX1JxbXJyQWczRkxSYm52WVdjbnZ2WE14RFZzVTZsSkNOLVY2X25GelIzc2pYNkJxUnpJQzJDZXV3Q2txOG55UXNHcVdKemF3TU1SY2lWS19MdUgxa2tubGtyTmZLM21aNldEcnl3UkdkczVBZXE3M3RieWUyTThVM25JNkk1d2JsRQ?oc=5",
+      "published_at": "2026-12-22T16:20:48+00:00"
+    },
+    {
+      "id": "c9f02f74f34a617a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
+      "resume": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau budget de l’Etat prévoit une baisse de l’enveloppe, passant de 800 millions d’euros cette an",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
+      "published_at": "2026-12-22T15:32:18+00:00"
+    },
+    {
+      "id": "b893404f5ed48a4f",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La Guinée, forte de ses gisements immenses d’or, de fer et de bauxite, s’impose comme un acteur incontournable du grand jeu minier",
+      "resume": "La concentration de gisements de métaux dans le pays attire les faveurs des partenaires étrangers. « Le Monde » a obtenu un accès inédit à la première raffinerie d’or du pays, située dans la capitale.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html",
+      "published_at": "2026-12-22T15:30:04+00:00"
+    },
+    {
+      "id": "de8595e1d336132f",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Quels arguments pour contester la résiliation des contrats solaires « S6-S10 » ?",
+      "resume": "La résiliation des contrats solaires S06-S10 prévue par la loi de finances pour 2027 à son article 165 (ex article 82) fait l’objet de cinq contestations parlementaires devant le Conseil constitutionnel. Le spectre est large, allant des dép",
+      "url": "https://www.greenunivers.com/2026/12/quels-arguments-pour-contester-la-resiliation-des-contrats-solaires-s6-s10-442456/",
+      "published_at": "2026-12-22T15:05:36+00:00"
+    },
+    {
+      "id": "3b830b27c4458fb2",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le guichet du Fonds chaleur rouvrira d'ici fin janvier 2027",
+      "resume": "Ce 22 décembre, le ministère de la Transition écologique annonce, dans un communiqué, la réouverture du dépôt et de l'instruction des dossiers du Fonds chaleur d'ici fin janvier, avec deux relèves de dossiers prévues sur l'année 2027. Pour ",
+      "url": "https://www.actu-environnement.com/ae/news/fonds-chaleur-reouverture-guichet-2027-ministere-transition-ecologique-ademe-48962.php4#xtor=RSS-6",
+      "published_at": "2026-12-22T14:44:53+00:00"
+    },
+    {
+      "id": "2561aff0911ae3cb",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+      "resume": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million) […]",
+      "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss&utm_medium=rss&utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
+      "published_at": "2026-12-22T14:16:30+00:00"
+    },
+    {
+      "id": "fa63969b1f131c7b",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "L'été 2026 appelle à construire une véritable politique de sobriété",
+      "resume": "L'été 2026, comme 2022 avant lui, a marqué les esprits. Des travaux sont lancés pour analyser la gestion de la crise. Dans le même temps, une nouvelle priorisation des actions à mettre en oeuvre pour anticiper vient d'être réalisée. Détails",
+      "url": "https://www.actu-environnement.com/ae/news/stress-hydrique-secheresse-etiage-rupture-eau-potable-48953.php4#xtor=RSS-6",
+      "published_at": "2026-12-22T14:12:36+00:00"
+    },
+    {
+      "id": "28cc63ee715e5d9a",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Entraîné par la croissance du stockage, Entech poursuit sa mutation",
+      "resume": "Son chiffre d’affaires est monté à 76 M€ en 2025 et, en 2026 il était déjà presque à 72 M€ pour le premier semestre. La société bretonne Entech, cotée en Bourse, embauche et veut s’installer à l’international. Un bureau a été ouvert L’artic",
+      "url": "https://www.greenunivers.com/2026/12/entraine-par-la-croissance-du-stockage-entech-poursuit-sa-mutation-441884/",
+      "published_at": "2026-12-22T14:07:19+00:00"
+    },
+    {
+      "id": "7396d9c88e91c3b8",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+      "resume": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell’s interest […]",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/?utm_source=rss&utm_medium=rss&utm_campaign=apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell",
+      "published_at": "2026-12-22T13:50:34+00:00"
+    },
+    {
+      "id": "a5be65892bc313a8",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "OMV, Wien Energie to Build $200 Million Geothermal Plant to Supply Vienna with Renewable Heat",
+      "resume": "Integrated chemicals, fuels and energy company OMV and Austrian energy utility Wien Energie announced today […]",
+      "url": "https://www.esgtoday.com/omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat/?utm_source=rss&utm_medium=rss&utm_campaign=omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat",
+      "published_at": "2026-12-22T12:22:28+00:00"
+    },
     {
       "id": "42cc44a4a944f89a",
       "source": "Actu-Environnement",
@@ -47,15 +182,6 @@
       "published_at": "2026-12-22T11:10:58+00:00"
     },
     {
-      "id": "d3954614da960b47",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
-      "resume": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres de données. Les raccordements sont le plus souvent envisagés comme une solution de secours ",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
-      "published_at": "2026-12-22T08:00:04+00:00"
-    },
-    {
       "id": "b00850e4982ded9d",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -72,42 +198,6 @@
       "resume": "1 - 15,4% de pauvreté, un record depuis 1996 C'est l'un des phénomènes économiques les plus marquants de ces dernières années dans le pays : la pauvreté repart à la hausse. Selon les données publiées en 2026 par l'Insee, environ 9,8 million",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/2026-10-chiffres-bilan-economique-france",
       "published_at": "2026-12-22T05:45:00+00:00"
-    },
-    {
-      "id": "f98bd89665018595",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
-      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un chantier de replantati",
-      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
-      "published_at": "2026-12-22T04:00:11+00:00"
-    },
-    {
-      "id": "842dab493f3e6dac",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
-      "resume": "Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
-      "published_at": "2026-12-22T04:00:09+00:00"
-    },
-    {
-      "id": "da5379424d298278",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
-      "resume": "Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
-      "published_at": "2026-12-22T01:00:12+00:00"
-    },
-    {
-      "id": "d5c20adcfa020600",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
-      "resume": "L’an dernier à la même époque, 54 accidents de chasse, dont trois mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026 s’est soldée par 92 accidents, dont quatre mortels.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
-      "published_at": "2026-12-21T17:42:38+00:00"
     },
     {
       "id": "f1427dfeed8aefa3",
@@ -146,33 +236,6 @@
       "published_at": "2026-12-21T16:27:20+00:00"
     },
     {
-      "id": "447d9dc19cfaca0f",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Amazon Backs 960 MW Advanced Nuclear Project with X-Energy, Vistra",
-      "resume": "Amazon, nuclear technology company X-Energy and U.S. power company Vistra announced a new agreement aimed […]",
-      "url": "https://www.esgtoday.com/amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra",
-      "published_at": "2026-12-21T16:22:12+00:00"
-    },
-    {
-      "id": "02d35eae3a9aaab7",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "CloudGrid Energy prépare l’acquisition de dix micro centres de données",
-      "resume": "CloudGrid Energy vient d’annoncer la signature d’un nouveau contrat avec l’opérateur de petits centres de données Policloud, pour un conteneur sur le site d’un parc éolien en Loire-Atlantique. La jeune entreprise confirme dans la foulée un ",
-      "url": "https://www.greenunivers.com/2026/12/cloudgrid-energy-prepare-lacquisition-de-10-micro-centres-de-donnees-442430/",
-      "published_at": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "id": "b1ca6985c00f9d11",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Un Noël plus tranquille du côté des prix de l’électricité [Marchés]",
-      "resume": "Double mouvement sur les prix de l’électricité. Les prix spot baissent, ceux pour l’année prochaine progressent légèrement. Le prix spot L’article Un Noël plus tranquille du côté des prix de l’électricité [Marchés] est apparu en premier sur",
-      "url": "https://www.greenunivers.com/2026/12/un-noel-plus-tranquille-du-cote-des-prix-de-lelectricite-marches-442380/",
-      "published_at": "2026-12-21T15:36:49+00:00"
-    },
-    {
       "id": "0c273e2e4b208b3b",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -182,49 +245,13 @@
       "published_at": "2026-12-21T14:55:30+00:00"
     },
     {
-      "id": "5c280b444d0b1a1a",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Dutch Supreme Court Advisors Back Rejection of Mandatory Emissions Target for Shell",
-      "resume": "The Dutch Advocates-General issued an advisory opinion to the Supreme Court of the Netherlands supporting […]",
-      "url": "https://www.esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell/?utm_source=rss&utm_medium=rss&utm_campaign=dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell",
-      "published_at": "2026-12-21T14:33:47+00:00"
-    },
-    {
-      "id": "18d653ff82a25d6d",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "CAP ELECTRIFICATION - FaiveleyTech : Bas carbone, haute précision : la plasturgie se réinvente - Les Echos",
-      "resume": "CAP ELECTRIFICATION - FaiveleyTech : Bas carbone, haute précision : la plasturgie se réinvente Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0ZNUmtBN01PdDZ5S0Z5UXZJc1FpYldOSTVqZE5HQXg3T1ZCaW5acmlMQlhQMnd3UkVKSWJET2NYMDU1QlRrX01fQmNISjNvN0kzLW1TVWxGTFdpelNSVVZYWUpfSFFLQmdKZHpJOERYV0Y3OUd3dUI0SlBaOTJUUFNOX05GQ3VXYlBDZFhQM3FSRUctQ09kWlVMbnBTU2xCaE5xM3ZzRXI4M29yaERZZ3JwbklydGc4S0hyNzk0WlgwcmdnZWJaQ1c3cFRqM0po?oc=5",
-      "published_at": "2026-12-21T14:28:56+00:00"
-    },
-    {
       "id": "47cafab03d8db29e",
       "source": "Actu-Environnement",
       "categorie": "Presse",
       "titre": "CEE : reconduction des programmes Accompagnateur Rénov' et Fonds de garantie pour la rénovation",
-      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), deux arrêtés, publiés le 20 décembre 2026 au Journal officiel, prolongent les programmes qui concernent respectivement Mon Accompagnateur Rénov'(MAR) et le Fonds de garantie pour la",
+      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), deux arrêtés, publiés le 20 décembre 2026 au Journal officiel, prolongent les programmes qui concernent respectivement Mon Accompagnateur Rénov' (MAR) et le Fonds de garantie pour l",
       "url": "https://www.actu-environnement.com/ae/news/cee-prolongation-accompagnateur-renov-fonds-garantie-renovation-48957.php4#xtor=RSS-6",
       "published_at": "2026-12-21T14:25:11+00:00"
-    },
-    {
-      "id": "936f106846e9daf2",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Greenly Acquires Food Sector Carbon Accounting Platform Foodsteps",
-      "resume": "Carbon accounting and management solutions provider Greenly announced the acquisition of food industry-focused sustainability data […]",
-      "url": "https://www.esgtoday.com/greenly-acquires-food-sector-carbon-accounting-platform-foodsteps/?utm_source=rss&utm_medium=rss&utm_campaign=greenly-acquires-food-sector-carbon-accounting-platform-foodsteps",
-      "published_at": "2026-12-21T14:22:22+00:00"
-    },
-    {
-      "id": "7a5b8e6cdaefe996",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Coûts indirects du carbone : l'État renforce son soutien aux industriels",
-      "resume": "Le budget 2027 contient une mesure attendue par l'industrie. Vendredi 18 décembre, le projet de loi de finances (PLF) pour 2027 a été définitivement adopté, après le rejet des motions de censure déposées contre le dernier recours du Gouvern",
-      "url": "https://www.actu-environnement.com/ae/news/compensation-couts-carbone-industrie-budget2027-48956.php4#xtor=RSS-6",
-      "published_at": "2026-12-21T13:12:43+00:00"
     },
     {
       "id": "cd403b101a18d97d",
@@ -234,24 +261,6 @@
       "resume": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnement",
       "url": "https://www.novethic.fr/finance-durable/finance-verte/etats-unis-investisseurs-responsables-organisent-resistance-backlash",
       "published_at": "2026-12-21T12:45:00+00:00"
-    },
-    {
-      "id": "d3ec1a2fffb5ad34",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Quels débouchés pour le biométhane à moyen terme ? [Etude]",
-      "resume": "La fin des tarifs d’achat en guichet ouvert va transformer l’économie du biométhane. Le passage aux contrats d’achat privés, encouragés par les obligations pesant sur les consommateurs, soulève une question : quelle sera la valeur à long te",
-      "url": "https://www.greenunivers.com/2026/12/quels-debouches-pour-le-biomethane-a-moyen-terme-etude-442283/",
-      "published_at": "2026-12-21T09:33:37+00:00"
-    },
-    {
-      "id": "b2937c81f38dfb72",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Directive EmpCo : vers un encadrement renforcé des communications environnementales",
-      "resume": "La directive européenne EmpCo marque un tournant dans la lutte contre le greenwashing. Malgré le retard de transposition en France, les entreprises doivent anticiper le durcissement des règles encadrant leurs communications environnementale",
-      "url": "https://www.actu-environnement.com/ae/news/directive-empco-allegations-environnementales-greenwashing-48849.php4#xtor=RSS-6",
-      "published_at": "2026-12-21T08:30:05+00:00"
     },
     {
       "id": "0bc48ee27be8bd5c",
@@ -279,15 +288,6 @@
       "resume": "Le 28 février 2026, le monde s'est - une nouvelle fois - réveillé avec une terrible gueule de bois. Les Etats-Unis et Israël ont frappé l’Iran. En représailles, Téhéran a décidé de bloquer le détroit d’Ormuz, l’une des principales artères é",
       "url": "https://www.novethic.fr/environnement/climat/2026-dans-le-retro-lunion-europeenne-a-la-recherche-de-la-souverainete-perdue",
       "published_at": "2026-12-21T06:00:00+00:00"
-    },
-    {
-      "id": "318551088dd9758c",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
-      "resume": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai d",
-      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
-      "published_at": "2026-12-18T17:19:24+00:00"
     },
     {
       "id": "cb85234a08d8a9b3",
