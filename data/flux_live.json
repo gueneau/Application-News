@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-22T18:36:05.133967+00:00",
+  "generated_at": "2026-12-22T23:38:14.028796+00:00",
   "items": [
+    {
+      "id": "00149b5b3045e564",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+      "resume": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+      "published_at": "2026-12-22T21:05:35+00:00"
+    },
     {
       "id": "b4d2a6c49d9ef5ae",
       "source": "Le Monde Planète",
@@ -162,15 +171,6 @@
       "resume": "Ce n'est pas un texte, mais deux, qui concrétisent la première étape de la réforme des autorités environnementales. Publiés au Journal officiel du 13 décembre, un décret et un arrêté entament la réforme portée par Mathieu Lefèvre, ministre ",
       "url": "https://www.actu-environnement.com/ae/news/reforme-autorites-environnementales-ae-mrae-decret-48958.php4#xtor=RSS-6",
       "published_at": "2026-12-22T11:30:00+00:00"
-    },
-    {
-      "id": "28c7b0329ced86bb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-      "resume": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-      "published_at": "2026-12-22T11:24:22+00:00"
     },
     {
       "id": "f2e7706826bd6286",
