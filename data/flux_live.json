@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-23T04:18:39.684036+00:00",
+  "generated_at": "2026-12-23T11:42:54.761599+00:00",
   "items": [
+    {
+      "id": "31bc6e26b4590743",
+      "source": "ESG Today",
+      "categorie": "Réglementation",
+      "titre": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
+      "resume": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel […]",
+      "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
+      "published_at": "2026-12-23T10:50:27+00:00"
+    },
+    {
+      "id": "489ec35ef2c14df4",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Bilan carbone des fonds : « Pour juger la finance verte, identifions aussi ce qui change dans les usines - Les Echos",
+      "resume": "Bilan carbone des fonds : « Pour juger la finance verte, identifions aussi ce qui change dans les usines Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZjZtWG9RbnhRSDlJdGIyTmhrYk1Pb1pfUFQ0NWtJV29faHVsQUVnbmQ4d0YwWHdJM01tRWtibF92M2pnY0lMenpRN2FZLWZwUUVoVDA5bUxkNi10NmdSMkZkN3lIX09zX2g3dFdkVlBDa2tTSDQ5RkptdjlTTi1XVk5jZk16eHNzNHpMZkNKdDViZVFEbjZBRElmb2N3V1htaE9GNHNnN1JGZmdNZzR0a0ZRYURDbkhuZzMzcFRGRVljekFWWVI3Vk9mekJIZmxqMi1HV3E1S1E1RWRIUWpIZFZ3bVdmUQ?oc=5",
+      "published_at": "2026-12-23T07:10:08+00:00"
+    },
+    {
+      "id": "81efb76853f7efac",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "IA, climat, utopies... : cinq livres pour réinventer notre avenir",
+      "resume": "\"L’Hiver dernier\", portrait d’une saison en voie de disparition - Le conseil de Florine Morestin Alors qu’année après année, nos montagnes se parent de moins en moins de blanc, que les températures peinent à descendre et que les saisons int",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/livres-transition-ecologique-2026-ia-utopies",
+      "published_at": "2026-12-23T05:45:00+00:00"
+    },
+    {
+      "id": "02baec3414a592f6",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+      "resume": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédé",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+      "published_at": "2026-12-23T05:00:00+00:00"
+    },
     {
       "id": "00149b5b3045e564",
       "source": "Le Monde Planète",
@@ -72,15 +108,6 @@
       "resume": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau budget de l’Etat prévoit une baisse de l’enveloppe, passant de 800 millions d’euros cette an",
       "url": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
       "published_at": "2026-12-22T15:32:18+00:00"
-    },
-    {
-      "id": "b893404f5ed48a4f",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La Guinée, forte de ses gisements immenses d’or, de fer et de bauxite, s’impose comme un acteur incontournable du grand jeu minier",
-      "resume": "La concentration de gisements de métaux dans le pays attire les faveurs des partenaires étrangers. « Le Monde » a obtenu un accès inédit à la première raffinerie d’or du pays, située dans la capitale.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html",
-      "published_at": "2026-12-22T15:30:04+00:00"
     },
     {
       "id": "de8595e1d336132f",
@@ -200,15 +227,6 @@
       "published_at": "2026-12-22T05:45:00+00:00"
     },
     {
-      "id": "f1427dfeed8aefa3",
-      "source": "ESG Today",
-      "categorie": "Réglementation",
-      "titre": "Catharos Launches with $68 Million to Cut the Cost of Carbon Removal",
-      "resume": "Carbon capture and energy storage technology developer Catharos announced that it has emerged from stealth […]",
-      "url": "https://www.esgtoday.com/catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution/?utm_source=rss&utm_medium=rss&utm_campaign=catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution",
-      "published_at": "2026-12-21T17:02:02+00:00"
-    },
-    {
       "id": "1929e2ebe3bcceb1",
       "source": "GreenUnivers",
       "categorie": "Climat",
@@ -216,15 +234,6 @@
       "resume": "L’industrie manufacturière et la construction représentent environ 17 % des émissions nationales de gaz à effet de serre, selon l’inventaire du Citepa. Leur décarbonation est donc un enjeu clé, qui était au coeur de la conférence « Décarbon",
       "url": "https://www.greenunivers.com/2026/12/accelerer-la-decarbonation-de-lindustrie-et-du-grand-tertiaire-dossier-442411/",
       "published_at": "2026-12-21T16:42:36+00:00"
-    },
-    {
-      "id": "d1fc05524aa9530a",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Géothermie en tiers investissement : Arverne équipe le siège du Crédit Agricole Pyrénées Gascogne",
-      "resume": "Dans un contexte de réduction drastique des soutiens publics, d'incertitudes économiques et de volatilité des prix, le tiers investissement a plus que jamais le vent en poupe dans la mise en place de nouveaux projets énergétiques. C'est le ",
-      "url": "https://www.actu-environnement.com/ae/news/arverne-et-capgen-mettent-en-exploitation-la-premiere-realisation-de-leur-modele-de-tiers-financement-48959.php4#xtor=RSS-6",
-      "published_at": "2026-12-21T16:34:59+00:00"
     },
     {
       "id": "91668f827041a6a6",
@@ -245,15 +254,6 @@
       "published_at": "2026-12-21T14:55:30+00:00"
     },
     {
-      "id": "47cafab03d8db29e",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "CEE : reconduction des programmes Accompagnateur Rénov' et Fonds de garantie pour la rénovation",
-      "resume": "Dans le cadre des certificats d'économies d'énergie (CEE), deux arrêtés, publiés le 20 décembre 2026 au Journal officiel, prolongent les programmes qui concernent respectivement Mon Accompagnateur Rénov' (MAR) et le Fonds de garantie pour l",
-      "url": "https://www.actu-environnement.com/ae/news/cee-prolongation-accompagnateur-renov-fonds-garantie-renovation-48957.php4#xtor=RSS-6",
-      "published_at": "2026-12-21T14:25:11+00:00"
-    },
-    {
       "id": "cd403b101a18d97d",
       "source": "Novethic",
       "categorie": "Presse",
@@ -261,15 +261,6 @@
       "resume": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnement",
       "url": "https://www.novethic.fr/finance-durable/finance-verte/etats-unis-investisseurs-responsables-organisent-resistance-backlash",
       "published_at": "2026-12-21T12:45:00+00:00"
-    },
-    {
-      "id": "0bc48ee27be8bd5c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie - Les Echos",
-      "resume": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTTAyaDJ5eE5PNjBQVkhlLVFBZXRZQVdocm5LUmpTUFdCUDVGYm1UUGF1WktyRW9YTnJDeVNwN0E2eGxfTDJXTDhiUzkyaDJSLVhoQXhheGdIdkt6S2xmNVJ5dEsxeUFVN3FNWExYY25sSTRIZnhvQWtzTm42bk9kdHl0NjhZLVNlelhEd1dWWVlISk9LRzFUY2hLa0dQLXd2WkZxSW9Gdy1FSXRsWG56T04zN2Y2aEs2blBfWFpGUFRyUjJPVzI1Y3kwbzl0RVJ6SFB3ekdWbDFRLXY3Nm1RZkNrbm1YMC1vejNUUjRJRXAzaDFjQU10QWNzOEx0Zi1HLVVVYmUza1NtTUNhX0dLTTBKWlp5Y3pDMUk3XzRZMERKekNma2g1ZVJB?oc=5",
-      "published_at": "2026-12-21T08:05:08+00:00"
     },
     {
       "id": "e91a5d29927694b0",
@@ -308,15 +299,6 @@
       "published_at": "2026-12-18T09:45:39+00:00"
     },
     {
-      "id": "29a8fcdf23a95729",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Contrats solaires : Sébastien Lecornu joue au pompier pyromane",
-      "resume": "Dans un message partagé sur X, le Premier ministre dit protéger les porteurs de projets photovoltaïques d’un arrêt brutal qu’il a lui-même initié.",
-      "url": "https://www.politico.eu/article/contrats-solaires-sebastien-lecornu-joue-au-pompier-pyromane/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-18T06:18:21+00:00"
-    },
-    {
       "id": "eefe828e09859929",
       "source": "Novethic",
       "categorie": "Presse",
@@ -324,24 +306,6 @@
       "resume": "Le secteur des énergies renouvelables n’a plus le vent en poupe. En quatre ans, il accuse une baisse des recrutements de 90%, selon le Panorama des métiers réalisé le 7 décembre par Emploi-Environnement à partir des offres publiées sur le s",
       "url": "https://www.novethic.fr/environnement/transition-energetique/90-de-recrutements-en-moins-les-energies-renouvelables-en-chute-libre",
       "published_at": "2026-12-18T05:45:00+00:00"
-    },
-    {
-      "id": "83d697c2408bc425",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Dominique de Villepin : \"Le capitalisme européen doit être humaniste\"",
-      "resume": "Pour commencer, quelles sont les clés du nouvel ordre mondial et ses impacts sur les entreprises et la finance ? Sommes-nous en train de changer de période historique ? Dominique de Villepin : Nous sommes dans un désordre international, bea",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/dominique-de-villepin-le-capitalisme-europeen-doit-etre-humaniste",
-      "published_at": "2026-12-17T11:11:46+00:00"
-    },
-    {
-      "id": "cf6d68a7c66ec0d0",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Passoires thermiques : l’Assemblée vote pour assouplir, sans supprimer, les interdictions de location",
-      "resume": "Le texte a été adopté mercredi soir grâce aux voix des députés socialistes, du centre et de droite.",
-      "url": "https://www.politico.eu/article/passoires-thermiques-lassemblee-vote-pour-assouplir-sans-supprimer-les-interdictions-de-location/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-16T16:11:14+00:00"
     },
     {
       "id": "8cf5274b72cb9d60",
@@ -360,15 +324,6 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
-    },
-    {
-      "id": "56b7ce63f7018fa8",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Se défendre ou se taire : le dilemme des associations dans le collimateur du RN",
-      "resume": "La volonté de Marine Le Pen de couper les vivres aux associations en fonction de leurs discours suscite des stratégies contrastées chez les principaux concernés.",
-      "url": "https://www.politico.eu/article/se-defendre-ou-se-taire-le-dilemme-des-associations-dans-le-collimateur-du-rn/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-16T06:26:33+00:00"
     },
     {
       "id": "4fc4a0d621d75ac8",
@@ -434,15 +389,6 @@
       "published_at": "2026-12-11T09:09:43+00:00"
     },
     {
-      "id": "93490f887224c6a3",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "La construction de six nouveaux réacteurs nucléaires officialisée par EDF",
-      "resume": "PARIS — Le conseil d’administration d’EDF a avalisé “à l’unanimité” la construction de six nouveaux réacteurs nucléaires, a annoncé le groupe par communiqué. Cette décision finale d’investissement est engageante pour l’énergéticien, mais re",
-      "url": "https://www.politico.eu/article/la-construction-de-six-nouveaux-reacteurs-nucleaires-officialisee-par-edf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-10T17:11:54+00:00"
-    },
-    {
       "id": "821b684eac506a68",
       "source": "The Shift Project",
       "categorie": "Climat",
@@ -486,24 +432,6 @@
       "resume": "Pour financer la transition énergétique et l'adaptation au changement climatique, les participants au Congrès des maires devront avant tout compter sur eux-mêmes L’article Climat : maires de France, débrouillez-vous ! est apparu en premier ",
       "url": "https://www.i4ce.org/climat-maires-france-debrouillez-vous/",
       "published_at": "2026-12-03T09:53:45+00:00"
-    },
-    {
-      "id": "129a839712004862",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Nucléaire : Emmanuel Macron confirme la construction de huit nouveaux réacteurs",
-      "resume": "PARIS — Emmanuel Macron compte bien engager la construction de réacteurs nucléaires supplémentaires à quelques mois du terme de son second mandat, a confirmé le chef de l’Etat dans un entretien à POLITICO. “Je vais annoncer huit nouveaux [E",
-      "url": "https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-01T21:30:00+00:00"
-    },
-    {
-      "id": "62b56602f128f186",
-      "source": "Politico Energy EU",
-      "categorie": "Réglementation",
-      "titre": "Froid extrême : l’Europe simule une catastrophe climatique d’ampleur pour mieux s’y préparer",
-      "resume": "Il n’y a pas que les canicules. Les vagues de froid apparaissent de plus en plus comme la principale menace qui pèse sur l’Europe.",
-      "url": "https://www.politico.eu/article/froid-extreme-leurope-simule-une-catastrophe-climatique-dampleur-pour-mieux-sy-preparer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "published_at": "2026-12-01T17:48:52+00:00"
     },
     {
       "id": "913113027ac511ea",
