@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-23T18:30:32.492022+00:00",
+  "generated_at": "2026-12-23T23:37:27.967651+00:00",
   "items": [
+    {
+      "id": "c4827d07e8413b9a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+      "resume": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+      "published_at": "2026-12-23T20:29:23+00:00"
+    },
+    {
+      "id": "5f22d80f6c3cad6e",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+      "resume": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+      "published_at": "2026-12-23T18:58:10+00:00"
+    },
+    {
+      "id": "1715e94d477e1bca",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+      "resume": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+      "published_at": "2026-12-23T18:50:57+00:00"
+    },
     {
       "id": "cbf23101d78e00f7",
       "source": "Le Monde Planète",
@@ -8,16 +35,7 @@
       "titre": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
       "resume": "L’Agence nationale de sécurité sanitaire a mis en consultation son projet d’avis pendant les fêtes de fin d’année, afin de permettre l’utilisation de la flupyradifurone en traitement des semences de betteraves à sucre.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "published_at": "2026-12-23T18:29:44+00:00"
-    },
-    {
-      "id": "982fe12a60041f63",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Pérou, au moins 34 morts, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
-      "resume": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-34-morts-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3210.html",
-      "published_at": "2026-12-23T17:43:15+00:00"
+      "published_at": "2026-12-23T18:29:43+00:00"
     },
     {
       "id": "8157861e74c7d642",
@@ -135,24 +153,6 @@
       "resume": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédé",
       "url": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
       "published_at": "2026-12-23T05:00:00+00:00"
-    },
-    {
-      "id": "00149b5b3045e564",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
-      "resume": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
-      "published_at": "2026-12-22T21:05:35+00:00"
-    },
-    {
-      "id": "b4d2a6c49d9ef5ae",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-      "resume": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-      "published_at": "2026-12-22T17:37:00+00:00"
     },
     {
       "id": "7e9b539742ba2efc",
@@ -350,7 +350,7 @@
       "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
       "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
-      "published_at": "2026-12-15T19:36:18+00:00"
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
