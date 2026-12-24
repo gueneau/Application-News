@@ -1,23 +1,122 @@
 {
-  "generated_at": "2026-12-24T11:48:36.314135+00:00",
+  "generated_at": "2026-12-24T18:09:16.659888+00:00",
   "items": [
+    {
+      "id": "a72332452e170d73",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Les contrats de territoires remplaceront les contrats pour la réussite de la transition écologique",
+      "resume": "Dans une circulaire publiée le 11 décembre 2026, le Premier ministre Sébastien Lecornu lance le chantier des contrats de territoires qui prendront le relais des contrats pour la réussite de la transition écologique (CRTE). Les préfets sont ",
+      "url": "https://www.actu-environnement.com/ae/news/contrats-territoires-remplacement-crte-transition-ecologique-48967.php4#xtor=RSS-6",
+      "published_at": "2026-12-24T17:00:34+00:00"
+    },
+    {
+      "id": "1caaad7564de711b",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
+      "resume": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans ",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
+      "published_at": "2026-12-24T17:00:09+00:00"
+    },
+    {
+      "id": "ba1ff6466248fe19",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
+      "resume": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
+      "published_at": "2026-12-24T16:04:06+00:00"
+    },
+    {
+      "id": "5a55b54cc8b9c3e3",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
+      "resume": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans la matinée, plus de 226 000 foyers et entreprises étaient privés d’électricité.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+      "published_at": "2026-12-24T15:50:09+00:00"
+    },
+    {
+      "id": "8f4e681ee171cf07",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
+      "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
+      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
+      "published_at": "2026-12-24T15:35:48+00:00"
+    },
+    {
+      "id": "ec9f5ac5e200dc1a",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le projet d'arrêté « délimiter et classer » introduit les eaux territoriales",
+      "resume": "Après une révision en 2022, de nouvelles évolutions vont être apportées à l'arrêté relatif aux méthodes et aux critères à mettre en oeuvre pour délimiter et classer les masses d'eau (arrêté dit « délimiter et classer »). Le projet de texte ",
+      "url": "https://www.actu-environnement.com/ae/news/ce-projet-arrete-delimiter-classer-introduit-eaux-territoriales-consultation-48966.php4#xtor=RSS-6",
+      "published_at": "2026-12-24T15:11:45+00:00"
+    },
+    {
+      "id": "a1b0377c34b62344",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
+      "resume": "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux. L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister s",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
+      "published_at": "2026-12-24T13:46:31+00:00"
+    },
+    {
+      "id": "35ac7fa80f45e0bb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »",
+      "resume": "Malgré cette « bonne nouvelle », selon la ministre de l’agriculture, il y a « une probabilité assez importante que de nouveaux foyers apparaissent » dans l’Hexagone.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html",
+      "published_at": "2026-12-24T13:06:52+00:00"
+    },
+    {
+      "id": "beb7e059a77136c9",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado - Les Echos",
+      "resume": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb2NSRUV1aWtONUxoa0xpSWFtdEE0ME04TFpDeHltbEFoU3JNcG9LVlhlNkYwLXl1d21acVRzQk9ITVctXy11Y2pyTE9maFZxWUppenU3VFQ1Zm5HQUh1S3dLUHpablZ3RjdYUUdXVy1mVnozbWRsNWFuNjZNMjFPdGRtUm1wQ0o2RDNSYS0wMGNxX2dLMzhrbktSRmRkMy1zMGRHUklnaWd2Tm9nRDhzZDlRd0JESGQ1LUVkQlRraEhrbHNySW4yS0VFS3YzSm9wd0I2YkZiWGRxZTVmMlg1WUJ1c3RqVFcyNFlaMERKWWtuckVfd0VN?oc=5",
+      "published_at": "2026-12-24T12:49:43+00:00"
+    },
+    {
+      "id": "27b54a69e1316695",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
+      "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
+      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
+      "published_at": "2026-12-24T12:29:13+00:00"
+    },
     {
       "id": "98bef37b5df2e5c0",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes prolongées",
-      "resume": "Rétrogradée de « forte » à « modérée » par Météo-France, jeudi, cette dépression tropicale quitte progressivement le nord-ouest des Tuamotu, mais se dirige vers les îles les plus habitées de la collectivité d’outre-mer.",
+      "titre": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes sont prolongées",
+      "resume": "Rétrogradée de « forte » à « modérée » par Météo-France, jeudi, cette dépression tropicale quitte progressivement le nord-ouest de l’archipel des Tuamotu et se dirige vers les îles les plus habitées de la collectivité d’outre-mer.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
       "published_at": "2026-12-24T09:36:33+00:00"
     },
     {
-      "id": "5e6c7a85d387da27",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
-      "resume": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4 million d’installations solaires sont raccordées au réseau électrique, surtout en Nouvell",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
-      "published_at": "2026-12-24T09:00:09+00:00"
+      "id": "8bb0d87331900961",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les documents de la semaine",
+      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "published_at": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "id": "03ec9720d880cc30",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’agenda de la transition énergétique",
+      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
+      "published_at": "2026-12-24T07:30:00+00:00"
     },
     {
       "id": "f4826c03813316e7",
@@ -29,33 +128,6 @@
       "published_at": "2026-12-24T05:45:00+00:00"
     },
     {
-      "id": "a667a464f998c367",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
-      "resume": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte global ",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
-      "published_at": "2026-12-24T05:00:04+00:00"
-    },
-    {
-      "id": "b8f58989d13b5eb9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un jardin pollué ? » : à Toulouse, le plomb empoisonne la vie d’un quartier",
-      "resume": "Pendant soixante ans, une usine toulousaine de recyclage de batteries de voitures a rejeté des poussières de métaux lourds sur 250 hectares autour du site. En octobre, 28 riverains, dont les terrains sont pollués au plomb, ont engagé une pr",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
-      "published_at": "2026-12-24T04:45:09+00:00"
-    },
-    {
-      "id": "d4758bba69fac50e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
-      "resume": "Des milliers de personnes sont portées disparues dans la zone où la terre a tremblé à deux reprises, le 24 juin, au nord de Caracas. Le bilan officiel, qui n’a pas été actualisé depuis fin août, fait état de plus de 6 500 morts, et des grou",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html",
-      "published_at": "2026-12-24T04:00:25+00:00"
-    },
-    {
       "id": "7dd675ceb2c9b26e",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -65,15 +137,6 @@
       "published_at": "2026-12-23T20:39:54+00:00"
     },
     {
-      "id": "c4827d07e8413b9a",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
-      "resume": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
-      "published_at": "2026-12-23T20:29:21+00:00"
-    },
-    {
       "id": "c7580b126b3958d8",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -81,6 +144,24 @@
       "resume": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrem",
       "url": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
       "published_at": "2026-12-23T16:49:27+00:00"
+    },
+    {
+      "id": "dc24d2cf9548b41c",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
+      "resume": "Le budget 2027 a survécu aux multiples motions de censure mais son parcours n’est pas terminé et ses effets sur le monde de l’énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres de L’art",
+      "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
+      "published_at": "2026-12-23T16:29:26+00:00"
+    },
+    {
+      "id": "fea6cc4392a6cc98",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Hydrolien : une avancée importante pour Flowatt",
+      "resume": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire L’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers .",
+      "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
+      "published_at": "2026-12-23T16:24:28+00:00"
     },
     {
       "id": "b7803b71c67ce095",
@@ -198,15 +279,6 @@
       "resume": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnement",
       "url": "https://www.novethic.fr/finance-durable/finance-verte/etats-unis-investisseurs-responsables-organisent-resistance-backlash",
       "published_at": "2026-12-21T12:45:00+00:00"
-    },
-    {
-      "id": "0bc48ee27be8bd5c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie - Les Echos",
-      "resume": "« La guerre contre l'environnement a, elle aussi, ses crimes de masse » : les vérités de Bruno Meyerfeld, prix Albert Londres 2026 pour ses reportages sur l'Amazonie Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTTAyaDJ5eE5PNjBQVkhlLVFBZXRZQVdocm5LUmpTUFdCUDVGYm1UUGF1WktyRW9YTnJDeVNwN0E2eGxfTDJXTDhiUzkyaDJSLVhoQXhheGdIdkt6S2xmNVJ5dEsxeUFVN3FNWExYY25sSTRIZnhvQWtzTm42bk9kdHl0NjhZLVNlelhEd1dWWVlISk9LRzFUY2hLa0dQLXd2WkZxSW9Gdy1FSXRsWG56T04zN2Y2aEs2blBfWFpGUFRyUjJPVzI1Y3kwbzl0RVJ6SFB3ekdWbDFRLXY3Nm1RZkNrbm1YMC1vejNUUjRJRXAzaDFjQU10QWNzOEx0Zi1HLVVVYmUza1NtTUNhX0dLTTBKWlp5Y3pDMUk3XzRZMERKekNma2g1ZVJB?oc=5",
-      "published_at": "2026-12-21T08:05:08+00:00"
     },
     {
       "id": "e91a5d29927694b0",
