@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-24T04:26:02.469708+00:00",
+  "generated_at": "2026-12-24T11:48:36.314135+00:00",
   "items": [
+    {
+      "id": "98bef37b5df2e5c0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes prolongées",
+      "resume": "Rétrogradée de « forte » à « modérée » par Météo-France, jeudi, cette dépression tropicale quitte progressivement le nord-ouest des Tuamotu, mais se dirige vers les îles les plus habitées de la collectivité d’outre-mer.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
+      "published_at": "2026-12-24T09:36:33+00:00"
+    },
+    {
+      "id": "5e6c7a85d387da27",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+      "resume": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4 million d’installations solaires sont raccordées au réseau électrique, surtout en Nouvell",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+      "published_at": "2026-12-24T09:00:09+00:00"
+    },
+    {
+      "id": "f4826c03813316e7",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "L'année 2026 en cinq photos marquantes",
+      "resume": "L'un des incendies les plus importants de l'histoire en France, en Gironde Difficile d'imaginer une photo plus emblématique pour illustrer la crise climatique traversée par la France en 2026. La photo, prise au cœur d'un été caniculaire his",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/lannee-2026-en-cinq-photos-marquantes",
+      "published_at": "2026-12-24T05:45:00+00:00"
+    },
+    {
+      "id": "a667a464f998c367",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+      "resume": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte global ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+      "published_at": "2026-12-24T05:00:04+00:00"
+    },
+    {
+      "id": "b8f58989d13b5eb9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un jardin pollué ? » : à Toulouse, le plomb empoisonne la vie d’un quartier",
+      "resume": "Pendant soixante ans, une usine toulousaine de recyclage de batteries de voitures a rejeté des poussières de métaux lourds sur 250 hectares autour du site. En octobre, 28 riverains, dont les terrains sont pollués au plomb, ont engagé une pr",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
+      "published_at": "2026-12-24T04:45:09+00:00"
+    },
     {
       "id": "d4758bba69fac50e",
       "source": "Le Monde Planète",
@@ -29,42 +74,6 @@
       "published_at": "2026-12-23T20:29:21+00:00"
     },
     {
-      "id": "5f22d80f6c3cad6e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
-      "resume": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
-      "published_at": "2026-12-23T18:58:10+00:00"
-    },
-    {
-      "id": "1715e94d477e1bca",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
-      "resume": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
-      "published_at": "2026-12-23T18:50:57+00:00"
-    },
-    {
-      "id": "cbf23101d78e00f7",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
-      "resume": "L’Agence nationale de sécurité sanitaire a mis en consultation son projet d’avis pendant les fêtes de fin d’année, afin de permettre l’utilisation de la flupyradifurone en traitement des semences de betteraves à sucre.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "published_at": "2026-12-23T18:29:43+00:00"
-    },
-    {
-      "id": "8157861e74c7d642",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
-      "resume": "Le président, Pedro Alliana, a décrété, mercredi, le pays en état de « catastrophe climatique », afin de « mobiliser les forces armées pour contribuer aux évacuations et opérations de sauvetage, à l’acheminement de l’aide ».",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
-      "published_at": "2026-12-23T16:54:37+00:00"
-    },
-    {
       "id": "c7580b126b3958d8",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -72,42 +81,6 @@
       "resume": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrem",
       "url": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
       "published_at": "2026-12-23T16:49:27+00:00"
-    },
-    {
-      "id": "dc24d2cf9548b41c",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
-      "resume": "Le budget 2027 a survécu aux multiples motions de censure, mais son parcours n’est pas encore terminé et ses effets sur le monde de l’énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres ",
-      "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
-      "published_at": "2026-12-23T16:29:26+00:00"
-    },
-    {
-      "id": "fea6cc4392a6cc98",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Hydrolien : une avancée importante pour Flowatt",
-      "resume": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire L’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
-      "published_at": "2026-12-23T16:24:28+00:00"
-    },
-    {
-      "id": "43353cadcbf85b02",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Contrats solaires « S6-S10 » : les pouvoirs publics anticipent la décision du Conseil constitutionnel",
-      "resume": "Les dispositions relatives aux contrats photovoltaïques antérieurs à 2011 dans la loi de Finances pour 2027 font l’objet de recours au Conseil constitutionnel mais la Direction générale de l’énergie et du climat (DGEC) a déjà demandé à cert",
-      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-s6-s10-les-pouvoirs-publics-anticipent-sur-la-decision-du-conseil-constitutionnel-442585/",
-      "published_at": "2026-12-23T16:21:56+00:00"
-    },
-    {
-      "id": "75a3ec1ac254ed9a",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Reden déclenche son plan de suppression d’emplois",
-      "resume": "Exclusif – Les réductions d’effectifs continuent et même s’accélèrent dans l’électricité renouvelable tricolore. Au tour de Reden d’engager un « plan de réorganisation », selon nos informations. Lequel vise à supprimer une soixantaine de po",
-      "url": "https://www.greenunivers.com/2026/12/reden-declenche-son-plan-de-suppression-demplois-442542/",
-      "published_at": "2026-12-23T15:42:29+00:00"
     },
     {
       "id": "b7803b71c67ce095",
@@ -164,33 +137,6 @@
       "published_at": "2026-12-23T05:45:00+00:00"
     },
     {
-      "id": "7e9b539742ba2efc",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les Mousquetaires cherchent à renégocier leurs PPA",
-      "resume": "Exclusif — Les temps ont changé. Selon nos informations, le Groupement les Mousquetaires a lancé une campagne de renégociation de ses contrats d’achat d’électricité (PPA). Interrogé par GreenUnivers, L’article Les Mousquetaires cherchent à ",
-      "url": "https://www.greenunivers.com/2026/12/les-mousquetaires-cherchent-a-renegocier-leurs-ppa-442494/",
-      "published_at": "2026-12-22T17:09:35+00:00"
-    },
-    {
-      "id": "d6b13b86a1889c17",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Le gouvernement présente le Fonds chaleur réduit et réformé",
-      "resume": "Le Fonds chaleur sera réouvert d’ici fin janvier, a promis cet après-midi le ministère de la Transition écologique lors d’une communication à la presse. Selon de nouvelles modalités basées sur la compétitivité des projets et sur plus de tra",
-      "url": "https://www.greenunivers.com/2026/12/le-gouvernement-presente-le-profil-du-fonds-chaleur-reduit-et-reforme-442498/",
-      "published_at": "2026-12-22T17:08:05+00:00"
-    },
-    {
-      "id": "3b830b27c4458fb2",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Le guichet du Fonds chaleur rouvrira d'ici fin janvier 2027",
-      "resume": "Ce 22 décembre, le ministère de la Transition écologique annonce, dans un communiqué, la réouverture du dépôt et de l'instruction des dossiers du Fonds chaleur d'ici fin janvier, avec deux relèves de dossiers prévues sur l'année 2027. Pour ",
-      "url": "https://www.actu-environnement.com/ae/news/fonds-chaleur-reouverture-guichet-2027-ministere-transition-ecologique-ademe-48962.php4#xtor=RSS-6",
-      "published_at": "2026-12-22T14:44:53+00:00"
-    },
-    {
       "id": "2561aff0911ae3cb",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -198,15 +144,6 @@
       "resume": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million) […]",
       "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss&utm_medium=rss&utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
       "published_at": "2026-12-22T14:16:30+00:00"
-    },
-    {
-      "id": "fa63969b1f131c7b",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'été 2026 appelle à construire une véritable politique de sobriété",
-      "resume": "L'été 2026, comme 2022 avant lui, a marqué les esprits. Des travaux sont lancés pour analyser la gestion de la crise. Dans le même temps, une nouvelle priorisation des actions à mettre en oeuvre pour anticiper vient d'être réalisée. Détails",
-      "url": "https://www.actu-environnement.com/ae/news/stress-hydrique-secheresse-etiage-rupture-eau-potable-48953.php4#xtor=RSS-6",
-      "published_at": "2026-12-22T14:12:36+00:00"
     },
     {
       "id": "7396d9c88e91c3b8",
@@ -227,15 +164,6 @@
       "published_at": "2026-12-22T12:22:28+00:00"
     },
     {
-      "id": "42cc44a4a944f89a",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Incendies de forêts de l'été : la France va recevoir près de 70 millions d'euros d'aide européenne",
-      "resume": "La Commission européenne a décidé d'accorder à la France une avance de 69,4 millions d'euros au titre du Fonds de solidarité de l'Union européenne (FSUE), à la suite des vagues de chaleur et des incendies de forêts dévastateurs de l'été 202",
-      "url": "https://www.actu-environnement.com/ae/news/incendies-forets-aide-europeenne-fsue-ministere-francoise-gatel-48960.php4#xtor=RSS-6",
-      "published_at": "2026-12-22T11:45:51+00:00"
-    },
-    {
       "id": "3ef935cfe1f5d0b1",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -243,15 +171,6 @@
       "resume": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a […]",
       "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/?utm_source=rss&utm_medium=rss&utm_campaign=cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse",
       "published_at": "2026-12-22T11:39:03+00:00"
-    },
-    {
-      "id": "0fddd4ff357c8f46",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Autorités environnementales : lancement de la première phase de la réforme",
-      "resume": "Ce n'est pas un texte, mais deux, qui concrétisent la première étape de la réforme des autorités environnementales. Publiés au Journal officiel du 13 décembre, un décret et un arrêté entament la réforme portée par Mathieu Lefèvre, ministre ",
-      "url": "https://www.actu-environnement.com/ae/news/reforme-autorites-environnementales-ae-mrae-decret-48958.php4#xtor=RSS-6",
-      "published_at": "2026-12-22T11:30:00+00:00"
     },
     {
       "id": "b00850e4982ded9d",
@@ -324,15 +243,6 @@
       "resume": "Certains ménages sont particulièrement vulnérables face à la hausse des prix des énergies fossiles L’article Logement, mobilité : Les ménages peuvent-ils investir pour faire face à la crise énergétique ? est apparu en premier sur I4CE .",
       "url": "https://www.i4ce.org/logement-mobilite-menages-investir-crise-energetique-climat/",
       "published_at": "2026-12-18T09:45:39+00:00"
-    },
-    {
-      "id": "eefe828e09859929",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "90% de recrutements en moins : les énergies renouvelables en chute libre",
-      "resume": "Le secteur des énergies renouvelables n’a plus le vent en poupe. En quatre ans, il accuse une baisse des recrutements de 90%, selon le Panorama des métiers réalisé le 7 décembre par Emploi-Environnement à partir des offres publiées sur le s",
-      "url": "https://www.novethic.fr/environnement/transition-energetique/90-de-recrutements-en-moins-les-energies-renouvelables-en-chute-libre",
-      "published_at": "2026-12-18T05:45:00+00:00"
     },
     {
       "id": "8cf5274b72cb9d60",
