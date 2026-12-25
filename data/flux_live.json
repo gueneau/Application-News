@@ -1,14 +1,59 @@
 {
-  "generated_at": "2026-12-25T03:16:26.395804+00:00",
+  "generated_at": "2026-12-25T10:55:03.144125+00:00",
   "items": [
+    {
+      "id": "e6b6e21fd5ee6abb",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+      "resume": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de ",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+      "published_at": "2026-12-25T09:35:17+00:00"
+    },
+    {
+      "id": "5a0039308189b652",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan - Les Echos",
+      "resume": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeW9yRGtZYzMxbnprQzk2eDdWbkpWdDBuSVBXTEh4ZUdRdHJxUEM1cWNuVktQN2tncWVubXhvMUtlRmcwZk9ueHFHUF85d2luZE5tN2VHbmpLU3BYVzRWOUhTYlV1dEtIVTltMWFHZ1M1V09PQVQ1RktjUW5FZllPb2lmTXBENkVIUHVVTl9sUlF2cDMwcEtmNDVuZ2N2V0xpWTFUS0dwMC1VR1FJbUpyNFhuT01pZlQ1VTJybGV5Y1VKVV9hMUVSamw1OXVoUFp2TWpoN3VudXR3bS1XYnFYX1JlSmdGQmVoMFZsYkFaaV9tRi13c0taLWhScTNEMmMtbHRjM2FSQzU2dnpubEY2TDVqYzZsUmRkMUE?oc=5",
+      "published_at": "2026-12-25T09:20:08+00:00"
+    },
+    {
+      "id": "e1a7a0e54ff8c608",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Recyclage : le gouvernement renforce la filière textile - Les Echos",
+      "resume": "Recyclage : le gouvernement renforce la filière textile Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5",
+      "published_at": "2026-12-25T08:00:08+00:00"
+    },
+    {
+      "id": "99d3e1e58f75774d",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Cinq films à voir pendant les vacances",
+      "resume": "\"Fuck la planète\", quand on ignore les alertes - le choix de Concepcion Alvarez Les vacances peuvent être l’occasion de prendre le temps… et de découvrir ce documentaire en trois épisodes sur l’histoire du changement climatique, du XIXe siè",
+      "url": "https://www.novethic.fr/environnement/climat/cinq-films-a-voir-pendant-les-vacances",
+      "published_at": "2026-12-25T05:55:00+00:00"
+    },
+    {
+      "id": "a3ab677e7a6e45ae",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+      "resume": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+      "published_at": "2026-12-25T05:33:09+00:00"
+    },
     {
       "id": "4e7c32a0e480148b",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
-      "resume": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions météorologiques",
+      "titre": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
+      "resume": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur compte tenu de conditions météorologi",
       "url": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
-      "published_at": "2026-12-25T00:44:00+00:00"
+      "published_at": "2026-12-25T00:43:57+00:00"
     },
     {
       "id": "a72332452e170d73",
@@ -65,24 +110,6 @@
       "published_at": "2026-12-24T15:11:45+00:00"
     },
     {
-      "id": "a1b0377c34b62344",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
-      "resume": "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux. L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister s",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
-      "published_at": "2026-12-24T13:46:31+00:00"
-    },
-    {
-      "id": "35ac7fa80f45e0bb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »",
-      "resume": "Malgré cette « bonne nouvelle », selon la ministre de l’agriculture, il y a « une probabilité assez importante que de nouveaux foyers apparaissent » dans l’Hexagone.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html",
-      "published_at": "2026-12-24T13:06:52+00:00"
-    },
-    {
       "id": "beb7e059a77136c9",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -126,15 +153,6 @@
       "resume": "L'un des incendies les plus importants de l'histoire en France, en Gironde Difficile d'imaginer une photo plus emblématique pour illustrer la crise climatique traversée par la France en 2026. La photo, prise au cœur d'un été caniculaire his",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/lannee-2026-en-cinq-photos-marquantes",
       "published_at": "2026-12-24T05:45:00+00:00"
-    },
-    {
-      "id": "7dd675ceb2c9b26e",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040 - Les Echos",
-      "resume": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040 Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSVQzX0prYnRSekVkQ1BxZGlxU042SGhWUHZoWHlmdGlyQ1FJTkFSU3g0ZW9pRmZGYUZtSF9SRnlmY2RGNDBacERBeHQxUkV2MjVRcXdVVUZ3VllrcTVmbl9qVVdCcWNPaEFrUlZaMEJxZXVkNXBDV2lpV2s3alpyVi1BVnhLVmdkVHUyX0k0VmtLNGc1cUNHTWwtS2xqUjhQQVlhQUhJa2hHYmZtbGlKN2cxdmEwTk9PWXJQSU9ZNFdkZktWdnBRTGh6YnQxeHE0a1VzQWRuZHc4TXlYVFlhSWlpeWRvakNTcTZPV2ZiclFJdFNMYkxGZ1MzZTZldjFnOExxamEyNjNpMzJLYzlob3AxVVlLSUQt?oc=5",
-      "published_at": "2026-12-23T20:39:54+00:00"
     },
     {
       "id": "c7580b126b3958d8",
@@ -299,15 +317,6 @@
       "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
-      "id": "cb85234a08d8a9b3",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "\"Refonder la RSE\" : les propositions se multiplient après le backlash",
-      "resume": "\"Il nous faut sortir de la torpeur et réinventer conceptuellement la responsabilité sociale des entreprises (RSE)\". C'est l'appel que lançait Patrick d'Humières, porte-parole du think tank Fair corporate coalition, lors d'un colloque organi",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/refonder-rse-propositions-multiplient-backlash",
-      "published_at": "2026-12-18T13:00:00+00:00"
-    },
-    {
       "id": "c914eb6b7f2ffe96",
       "source": "I4CE",
       "categorie": "Climat",
@@ -333,15 +342,6 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
-    },
-    {
-      "id": "4fc4a0d621d75ac8",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
-      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
