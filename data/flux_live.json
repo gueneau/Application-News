@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-25T10:55:03.144125+00:00",
+  "generated_at": "2026-12-25T17:27:43.095349+00:00",
   "items": [
+    {
+      "id": "c78a58f9cf497780",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+      "resume": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+      "published_at": "2026-12-25T17:20:17+00:00"
+    },
+    {
+      "id": "4168bb916eceb4d3",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+      "resume": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+      "published_at": "2026-12-25T15:05:48+00:00"
+    },
+    {
+      "id": "0cca4d8ffe097508",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+      "resume": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
+      "url": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+      "published_at": "2026-12-25T13:39:04+00:00"
+    },
+    {
+      "id": "20e2c557d7489e7e",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
+      "resume": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
+      "published_at": "2026-12-25T13:00:03+00:00"
+    },
     {
       "id": "e6b6e21fd5ee6abb",
       "source": "Le Monde Planète",
@@ -29,6 +65,15 @@
       "published_at": "2026-12-25T08:00:08+00:00"
     },
     {
+      "id": "c513979afef0e91e",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables - Les Echos",
+      "resume": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQX1cwUWxxcDFhYTFQV2czaWxxREJySzRDVnEzdDJISDlaVEs0VE1iUW1aV181OTdxMzJ5U3djeGpWMGxDeEdveldDSW1SLWYwa1U3emNOMlBiZ0szRHh6SGpDQ3ZFTDdva0tCdENJNmQwdVJZckFvWnYwN1JnWEZkLTI2NjRXRUotdm15d1M1NmNtaXNkT2ZKcGZlVWlVdUtzTWMtUUItY2tScHFzQmhER3JkLVZzd2VpOEFDMkhGZjV6TW1xQjA5eGRSNlJCODllNi13QUVtdFBFY294VHV0dnhXX19HTEhUTW9WanBTSEdwUWUwNE42cmpGWmYyTWtSUFNQa1VoUjVaNG1pQWNEYWlscEdTaDdQT29RTm1GRjZqZ0R3czEwdVk4UjZ2RE9uaGFFV0d2bXJEb3VmSWc?oc=5",
+      "published_at": "2026-12-25T07:20:12+00:00"
+    },
+    {
       "id": "99d3e1e58f75774d",
       "source": "Novethic",
       "categorie": "Presse",
@@ -47,15 +92,6 @@
       "published_at": "2026-12-25T05:33:09+00:00"
     },
     {
-      "id": "4e7c32a0e480148b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
-      "resume": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur compte tenu de conditions météorologi",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
-      "published_at": "2026-12-25T00:43:57+00:00"
-    },
-    {
       "id": "a72332452e170d73",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -63,33 +99,6 @@
       "resume": "Dans une circulaire publiée le 11 décembre 2026, le Premier ministre Sébastien Lecornu lance le chantier des contrats de territoires qui prendront le relais des contrats pour la réussite de la transition écologique (CRTE). Les préfets sont ",
       "url": "https://www.actu-environnement.com/ae/news/contrats-territoires-remplacement-crte-transition-ecologique-48967.php4#xtor=RSS-6",
       "published_at": "2026-12-24T17:00:34+00:00"
-    },
-    {
-      "id": "1caaad7564de711b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
-      "resume": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans ",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
-      "published_at": "2026-12-24T17:00:09+00:00"
-    },
-    {
-      "id": "ba1ff6466248fe19",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-      "resume": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
-      "published_at": "2026-12-24T16:04:06+00:00"
-    },
-    {
-      "id": "5a55b54cc8b9c3e3",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-      "resume": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans l’après-midi, plus de 254 000 foyers et entreprises étaient privés d’électricité.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-      "published_at": "2026-12-24T15:50:09+00:00"
     },
     {
       "id": "8f4e681ee171cf07",
@@ -191,15 +200,6 @@
       "published_at": "2026-12-23T13:37:23+00:00"
     },
     {
-      "id": "aa78c53d5df7f275",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Hydrogène : « L'Europe doit lever les freins réglementaires, pas seulement fixer des objectifs - Les Echos",
-      "resume": "Hydrogène : « L'Europe doit lever les freins réglementaires, pas seulement fixer des objectifs Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdlBGc0RkR0tNMThKSjhQT3J6aVlmNXNXQWpmVUVsY0luZzZzMkk2RG9sNHFxdS1xaW9FV1BrLW5oM2hmQm8xeU9VMl9rZWg0NmltQVZ2NWpIbjEzdktRMTN4Tk1UZUlSX2hsVWRndFVMS3J0Wlp2Ry1nZXZ3V014cGljNF9STEg2bmdueEVvdjcyb2p6RmE0dGNXaGIwbjJxY2psVEF0YU9YOS1wVjRzbU9QWVJONEcyWmstWEFHaUhoMWJEeDk2b2xTc1FPd0FsalFvcVRuaw?oc=5",
-      "published_at": "2026-12-23T13:10:09+00:00"
-    },
-    {
       "id": "36093013c1f08eea",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -272,15 +272,6 @@
       "published_at": "2026-12-22T11:39:03+00:00"
     },
     {
-      "id": "b00850e4982ded9d",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Quand les agro-industriels convoitent le bénéfice carbone de leurs agriculteurs - Les Echos",
-      "resume": "Quand les agro-industriels convoitent le bénéfice carbone de leurs agriculteurs Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVUdyQXZCaFhyWGpBXzlHVmZycUV6dmMwRmtuaEpuOFNLSWRNX1hEeHlxSjVQMDRMNWFPbE8wMVhrVTNBZjVmRnhzMkdWSk13STFmX1Z0Wk5BX3lkOEVhcHBKREc3cXNvVFFLaTcwWWIxU3dfZm5NUGd2SDNhMWFhNUxUbFNkWFMtVmRUNmphNm1LTTlnRTVxZjZESWJDRXJQUzlReGlWclNEdjN6empiQVdXbVVyZ2R5ekZzbXQ2cmlMR051dFZjc3g1dFNjMVljVVBwMVN6a1owbFJ1VG54emhLR203R0U?oc=5",
-      "published_at": "2026-12-22T06:38:09+00:00"
-    },
-    {
       "id": "b9d4d4fe93917b3c",
       "source": "Novethic",
       "categorie": "Presse",
@@ -342,6 +333,15 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
+    },
+    {
+      "id": "4fc4a0d621d75ac8",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
+      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
