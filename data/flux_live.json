@@ -1,11 +1,20 @@
 {
-  "generated_at": "2026-12-26T02:28:54.744676+00:00",
+  "generated_at": "2026-12-26T08:55:32.928901+00:00",
   "items": [
+    {
+      "id": "10de4581717f4d73",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documenta",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+      "published_at": "2026-12-26T05:00:08+00:00"
+    },
     {
       "id": "89e4d2b38c19cf80",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+      "titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
       "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
       "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
       "published_at": "2026-12-25T23:04:39+00:00"
@@ -45,15 +54,6 @@
       "resume": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
       "published_at": "2026-12-25T13:00:03+00:00"
-    },
-    {
-      "id": "e6b6e21fd5ee6abb",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
-      "resume": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de ",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
-      "published_at": "2026-12-25T09:35:17+00:00"
     },
     {
       "id": "5a0039308189b652",
