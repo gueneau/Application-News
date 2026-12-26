@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-26T08:55:32.928901+00:00",
+  "generated_at": "2026-12-26T15:27:33.352670+00:00",
   "items": [
+    {
+      "id": "a3f1d194e7d1d6e2",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+      "resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+      "published_at": "2026-12-26T10:56:45+00:00"
+    },
+    {
+      "id": "86b886e288862909",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+      "resume": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+      "published_at": "2026-12-26T09:30:04+00:00"
+    },
     {
       "id": "10de4581717f4d73",
       "source": "Le Monde Planète",
@@ -36,24 +54,6 @@
       "resume": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
       "url": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
       "published_at": "2026-12-25T15:05:48+00:00"
-    },
-    {
-      "id": "0cca4d8ffe097508",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
-      "resume": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
-      "url": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
-      "published_at": "2026-12-25T13:39:04+00:00"
-    },
-    {
-      "id": "20e2c557d7489e7e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
-      "resume": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
-      "published_at": "2026-12-25T13:00:03+00:00"
     },
     {
       "id": "5a0039308189b652",
