@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-25T22:03:07.177435+00:00",
+  "generated_at": "2026-12-26T02:28:54.744676+00:00",
   "items": [
+    {
+      "id": "89e4d2b38c19cf80",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+      "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "published_at": "2026-12-25T23:04:39+00:00"
+    },
     {
       "id": "c78a58f9cf497780",
       "source": "Le Monde Planète",
@@ -83,15 +92,6 @@
       "published_at": "2026-12-25T05:55:00+00:00"
     },
     {
-      "id": "a3ab677e7a6e45ae",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "resume": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale de la RDC. Au moins 5 600 foyers ont été touchés.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-      "published_at": "2026-12-25T05:33:09+00:00"
-    },
-    {
       "id": "a72332452e170d73",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -162,6 +162,15 @@
       "resume": "L'un des incendies les plus importants de l'histoire en France, en Gironde Difficile d'imaginer une photo plus emblématique pour illustrer la crise climatique traversée par la France en 2026. La photo, prise au cœur d'un été caniculaire his",
       "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/lannee-2026-en-cinq-photos-marquantes",
       "published_at": "2026-12-24T05:45:00+00:00"
+    },
+    {
+      "id": "7dd675ceb2c9b26e",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040 - Les Echos",
+      "resume": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040 Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSVQzX0prYnRSekVkQ1BxZGlxU042SGhWUHZoWHlmdGlyQ1FJTkFSU3g0ZW9pRmZGYUZtSF9SRnlmY2RGNDBacERBeHQxUkV2MjVRcXdVVUZ3VllrcTVmbl9qVVdCcWNPaEFrUlZaMEJxZXVkNXBDV2lpV2s3alpyVi1BVnhLVmdkVHUyX0k0VmtLNGc1cUNHTWwtS2xqUjhQQVlhQUhJa2hHYmZtbGlKN2cxdmEwTk9PWXJQSU9ZNFdkZktWdnBRTGh6YnQxeHE0a1VzQWRuZHc4TXlYVFlhSWlpeWRvakNTcTZPV2ZiclFJdFNMYkxGZ1MzZTZldjFnOExxamEyNjNpMzJLYzlob3AxVVlLSUQt?oc=5",
+      "published_at": "2026-12-23T20:39:54+00:00"
     },
     {
       "id": "c7580b126b3958d8",
@@ -333,15 +342,6 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
-    },
-    {
-      "id": "4fc4a0d621d75ac8",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
-      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
