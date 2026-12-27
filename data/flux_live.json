@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-27T16:45:21.226807+00:00",
+  "generated_at": "2026-12-27T21:13:45.673648+00:00",
   "items": [
-    {
-      "id": "3a1479e845b6f63c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée - Les Echos",
-      "resume": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWJuNmlQNVZxTXQ2M0JsUUNaWHNBdk5wdW5pOEZ2T25EalFLV1JMSmhxdnRpM2kwZzR4Q05rT0U1UmE2eS1BZHZYOWJRaTZSRURtcGItOGJTR05CQ2VhUkZLaU5sbWV4VHpvYi1DZkRBbUhvVUNwU1JjbEtoWkNMRzh2dWZ3LUN2cWNZR0E3N2xsS2x1bUZqVl9wRWptbl9fcU14Y2VYbW43d1JXT0V3c2NPaGhUYUxOLWhDMzc1LTVFTHNGVVhXYmI2OTNsNDJJN1RsWDl2OGE?oc=5",
-      "published_at": "2026-12-27T16:30:09+00:00"
-    },
     {
       "id": "d434c14944c38495",
       "source": "Le Monde Planète",
@@ -65,33 +56,6 @@
       "published_at": "2026-12-26T10:56:45+00:00"
     },
     {
-      "id": "5a0039308189b652",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan - Les Echos",
-      "resume": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeW9yRGtZYzMxbnprQzk2eDdWbkpWdDBuSVBXTEh4ZUdRdHJxUEM1cWNuVktQN2tncWVubXhvMUtlRmcwZk9ueHFHUF85d2luZE5tN2VHbmpLU3BYVzRWOUhTYlV1dEtIVTltMWFHZ1M1V09PQVQ1RktjUW5FZllPb2lmTXBENkVIUHVVTl9sUlF2cDMwcEtmNDVuZ2N2V0xpWTFUS0dwMC1VR1FJbUpyNFhuT01pZlQ1VTJybGV5Y1VKVV9hMUVSamw1OXVoUFp2TWpoN3VudXR3bS1XYnFYX1JlSmdGQmVoMFZsYkFaaV9tRi13c0taLWhScTNEMmMtbHRjM2FSQzU2dnpubEY2TDVqYzZsUmRkMUE?oc=5",
-      "published_at": "2026-12-25T09:20:08+00:00"
-    },
-    {
-      "id": "e1a7a0e54ff8c608",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Recyclage : le gouvernement renforce la filière textile - Les Echos",
-      "resume": "Recyclage : le gouvernement renforce la filière textile Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5",
-      "published_at": "2026-12-25T08:00:08+00:00"
-    },
-    {
-      "id": "c513979afef0e91e",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables - Les Echos",
-      "resume": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQX1cwUWxxcDFhYTFQV2czaWxxREJySzRDVnEzdDJISDlaVEs0VE1iUW1aV181OTdxMzJ5U3djeGpWMGxDeEdveldDSW1SLWYwa1U3emNOMlBiZ0szRHh6SGpDQ3ZFTDdva0tCdENJNmQwdVJZckFvWnYwN1JnWEZkLTI2NjRXRUotdm15d1M1NmNtaXNkT2ZKcGZlVWlVdUtzTWMtUUItY2tScHFzQmhER3JkLVZzd2VpOEFDMkhGZjV6TW1xQjA5eGRSNlJCODllNi13QUVtdFBFY294VHV0dnhXX19HTEhUTW9WanBTSEdwUWUwNE42cmpGWmYyTWtSUFNQa1VoUjVaNG1pQWNEYWlscEdTaDdQT29RTm1GRjZqZ0R3czEwdVk4UjZ2RE9uaGFFV0d2bXJEb3VmSWc?oc=5",
-      "published_at": "2026-12-25T07:20:12+00:00"
-    },
-    {
       "id": "99d3e1e58f75774d",
       "source": "Novethic",
       "categorie": "Presse",
@@ -126,15 +90,6 @@
       "resume": "Après une révision en 2022, de nouvelles évolutions vont être apportées à l'arrêté relatif aux méthodes et aux critères à mettre en oeuvre pour délimiter et classer les masses d'eau (arrêté dit « délimiter et classer »). Le projet de texte ",
       "url": "https://www.actu-environnement.com/ae/news/ce-projet-arrete-delimiter-classer-introduit-eaux-territoriales-consultation-48966.php4#xtor=RSS-6",
       "published_at": "2026-12-24T15:11:45+00:00"
-    },
-    {
-      "id": "beb7e059a77136c9",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado - Les Echos",
-      "resume": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb2NSRUV1aWtONUxoa0xpSWFtdEE0ME04TFpDeHltbEFoU3JNcG9LVlhlNkYwLXl1d21acVRzQk9ITVctXy11Y2pyTE9maFZxWUppenU3VFQ1Zm5HQUh1S3dLUHpablZ3RjdYUUdXVy1mVnozbWRsNWFuNjZNMjFPdGRtUm1wQ0o2RDNSYS0wMGNxX2dLMzhrbktSRmRkMy1zMGRHUklnaWd2Tm9nRDhzZDlRd0JESGQ1LUVkQlRraEhrbHNySW4yS0VFS3YzSm9wd0I2YkZiWGRxZTVmMlg1WUJ1c3RqVFcyNFlaMERKWWtuckVfd0VN?oc=5",
-      "published_at": "2026-12-24T12:49:43+00:00"
     },
     {
       "id": "27b54a69e1316695",
@@ -225,15 +180,6 @@
       "resume": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel […]",
       "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
       "published_at": "2026-12-23T10:50:27+00:00"
-    },
-    {
-      "id": "489ec35ef2c14df4",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Bilan carbone des fonds : « Pour juger la finance verte, identifions aussi ce qui change dans les usines - Les Echos",
-      "resume": "Bilan carbone des fonds : « Pour juger la finance verte, identifions aussi ce qui change dans les usines Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZjZtWG9RbnhRSDlJdGIyTmhrYk1Pb1pfUFQ0NWtJV29faHVsQUVnbmQ4d0YwWHdJM01tRWtibF92M2pnY0lMenpRN2FZLWZwUUVoVDA5bUxkNi10NmdSMkZkN3lIX09zX2g3dFdkVlBDa2tTSDQ5RkptdjlTTi1XVk5jZk16eHNzNHpMZkNKdDViZVFEbjZBRElmb2N3V1htaE9GNHNnN1JGZmdNZzR0a0ZRYURDbkhuZzMzcFRGRVljekFWWVI3Vk9mekJIZmxqMi1HV3E1S1E1RWRIUWpIZFZ3bVdmUQ?oc=5",
-      "published_at": "2026-12-23T07:10:08+00:00"
     },
     {
       "id": "81efb76853f7efac",
