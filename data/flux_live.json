@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-27T02:42:09.016081+00:00",
+  "generated_at": "2026-12-27T09:42:53.435810+00:00",
   "items": [
+    {
+      "id": "96f6994f0a5ec673",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
+      "resume": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
+      "published_at": "2026-12-27T05:30:08+00:00"
+    },
+    {
+      "id": "c0dc26633ecf5dbf",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+      "resume": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+      "published_at": "2026-12-27T03:39:22+00:00"
+    },
     {
       "id": "a3f1d194e7d1d6e2",
       "source": "Le Monde Planète",
@@ -29,15 +47,6 @@
       "published_at": "2026-12-26T05:00:08+00:00"
     },
     {
-      "id": "89e4d2b38c19cf80",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
-      "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
-      "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-      "published_at": "2026-12-25T23:04:39+00:00"
-    },
-    {
       "id": "c78a58f9cf497780",
       "source": "Le Monde Planète",
       "categorie": "Presse",
@@ -45,15 +54,6 @@
       "resume": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
       "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
       "published_at": "2026-12-25T17:20:17+00:00"
-    },
-    {
-      "id": "4168bb916eceb4d3",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-      "resume": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
-      "url": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-      "published_at": "2026-12-25T15:05:48+00:00"
     },
     {
       "id": "5a0039308189b652",
@@ -101,15 +101,6 @@
       "published_at": "2026-12-24T17:00:34+00:00"
     },
     {
-      "id": "8f4e681ee171cf07",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
-      "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
-      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
-      "published_at": "2026-12-24T15:35:48+00:00"
-    },
-    {
       "id": "ec9f5ac5e200dc1a",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -128,33 +119,6 @@
       "published_at": "2026-12-24T12:49:43+00:00"
     },
     {
-      "id": "27b54a69e1316695",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
-      "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
-      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
-      "published_at": "2026-12-24T12:29:13+00:00"
-    },
-    {
-      "id": "8bb0d87331900961",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les documents de la semaine",
-      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "published_at": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "id": "03ec9720d880cc30",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’agenda de la transition énergétique",
-      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
-      "published_at": "2026-12-24T07:30:00+00:00"
-    },
-    {
       "id": "f4826c03813316e7",
       "source": "Novethic",
       "categorie": "Presse",
@@ -171,24 +135,6 @@
       "resume": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrem",
       "url": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
       "published_at": "2026-12-23T16:49:27+00:00"
-    },
-    {
-      "id": "dc24d2cf9548b41c",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
-      "resume": "Le budget 2027 a survécu aux multiples motions de censure mais son parcours n’est pas terminé et ses effets sur le monde de l’énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres de L’art",
-      "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
-      "published_at": "2026-12-23T16:29:26+00:00"
-    },
-    {
-      "id": "fea6cc4392a6cc98",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Hydrolien : une avancée importante pour Flowatt",
-      "resume": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire L’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
-      "published_at": "2026-12-23T16:24:28+00:00"
     },
     {
       "id": "b7803b71c67ce095",
