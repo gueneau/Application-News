@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-27T09:42:53.435810+00:00",
+  "generated_at": "2026-12-27T16:45:21.226807+00:00",
   "items": [
+    {
+      "id": "3a1479e845b6f63c",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée - Les Echos",
+      "resume": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWJuNmlQNVZxTXQ2M0JsUUNaWHNBdk5wdW5pOEZ2T25EalFLV1JMSmhxdnRpM2kwZzR4Q05rT0U1UmE2eS1BZHZYOWJRaTZSRURtcGItOGJTR05CQ2VhUkZLaU5sbWV4VHpvYi1DZkRBbUhvVUNwU1JjbEtoWkNMRzh2dWZ3LUN2cWNZR0E3N2xsS2x1bUZqVl9wRWptbl9fcU14Y2VYbW43d1JXT0V3c2NPaGhUYUxOLWhDMzc1LTVFTHNGVVhXYmI2OTNsNDJJN1RsWDl2OGE?oc=5",
+      "published_at": "2026-12-27T16:30:09+00:00"
+    },
+    {
+      "id": "d434c14944c38495",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+      "resume": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre le chantier à Ironi B",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
+      "published_at": "2026-12-27T14:00:09+00:00"
+    },
+    {
+      "id": "2fcd102d4136819c",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+      "resume": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+      "published_at": "2026-12-27T12:04:39+00:00"
+    },
+    {
+      "id": "caf40540a831b56a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+      "resume": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+      "published_at": "2026-12-27T11:00:17+00:00"
+    },
     {
       "id": "96f6994f0a5ec673",
       "source": "Le Monde Planète",
@@ -15,7 +51,7 @@
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-      "resume": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem",
+      "resume": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts dans le pays depuis le 8 décembr",
       "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
       "published_at": "2026-12-27T03:39:22+00:00"
     },
@@ -27,33 +63,6 @@
       "resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de",
       "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
       "published_at": "2026-12-26T10:56:45+00:00"
-    },
-    {
-      "id": "86b886e288862909",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-      "resume": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
-      "published_at": "2026-12-26T09:30:04+00:00"
-    },
-    {
-      "id": "10de4581717f4d73",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
-      "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documenta",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-      "published_at": "2026-12-26T05:00:08+00:00"
-    },
-    {
-      "id": "c78a58f9cf497780",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-      "resume": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-      "published_at": "2026-12-25T17:20:17+00:00"
     },
     {
       "id": "5a0039308189b652",
@@ -101,6 +110,15 @@
       "published_at": "2026-12-24T17:00:34+00:00"
     },
     {
+      "id": "8f4e681ee171cf07",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
+      "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
+      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
+      "published_at": "2026-12-24T15:35:48+00:00"
+    },
+    {
       "id": "ec9f5ac5e200dc1a",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -119,6 +137,33 @@
       "published_at": "2026-12-24T12:49:43+00:00"
     },
     {
+      "id": "27b54a69e1316695",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
+      "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
+      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
+      "published_at": "2026-12-24T12:29:13+00:00"
+    },
+    {
+      "id": "8bb0d87331900961",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les documents de la semaine",
+      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "published_at": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "id": "03ec9720d880cc30",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’agenda de la transition énergétique",
+      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
+      "published_at": "2026-12-24T07:30:00+00:00"
+    },
+    {
       "id": "f4826c03813316e7",
       "source": "Novethic",
       "categorie": "Presse",
@@ -135,6 +180,24 @@
       "resume": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrem",
       "url": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
       "published_at": "2026-12-23T16:49:27+00:00"
+    },
+    {
+      "id": "dc24d2cf9548b41c",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
+      "resume": "Le budget 2027 a survécu aux multiples motions de censure mais son parcours n’est pas terminé et ses effets sur le monde de l’énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres de L’art",
+      "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
+      "published_at": "2026-12-23T16:29:26+00:00"
+    },
+    {
+      "id": "fea6cc4392a6cc98",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Hydrolien : une avancée importante pour Flowatt",
+      "resume": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire L’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers .",
+      "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
+      "published_at": "2026-12-23T16:24:28+00:00"
     },
     {
       "id": "b7803b71c67ce095",
@@ -279,15 +342,6 @@
       "resume": "Lors de la présentation du texte le 15 décembre, la Commission a insisté sur les bénéfices attendus pour la compétitivité et l’autonomie stratégique de l’Union. Une orientation assumée, mais qui suscite des critiques, notamment sur la place",
       "url": "https://www.contexte.com/fr/article/environnement/face-aux-critiques-la-commission-defend-son-reglement-sur-leconomie-circulaire_289041?source=rss",
       "published_at": "2026-12-16T07:00:00+00:00"
-    },
-    {
-      "id": "4fc4a0d621d75ac8",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF - Les Echos",
-      "resume": "« Ce n'était pas du tout prévu » : départ surprise de Cédric Lewandowski, remplacé à la tête du parc nucléaire d'EDF Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLUNvX2tHckNkRkh6Z2NtYUxZeElfb2Mwa0hpX21sWlB1VVo1NzNuQlFsZEg1VUJMZmxnNDdTdG9pZUs4cEQ5RGxpVGJaUmpGVWdDVHFCSi1lM3dIcjhkcTZZYWdaUmFHdEM4S1Ywby1KVmVZUDFyVVJmbGpvNGJhRHlhei1OWHExcTRhZHNxOW96Tmx1WVdablQ3cllNZHZKaTJqOExNRjlXZUdZOEo3VlhPUjZsTlVaRHp2YVd4QVNJY2Q0RkdFY19XSmxFeDgxcG5pT0M4SUw2U25va0E0YlpQeFNOVTJPMnVqMlRZcmxqM24tZEdoV2NyakEyeThGMHpDTmFwY19OYm0wQWlEZGxmamF5bmpO?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "827bed8fcfc6604b",
