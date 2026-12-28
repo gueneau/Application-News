@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-28T01:27:16.389019+00:00",
+  "generated_at": "2026-12-28T08:35:56.317803+00:00",
   "items": [
+    {
+      "id": "40c47f36470cdaa8",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Travailler quand sa vie part en fumée - 2026 vue par la rédaction",
+      "resume": "J’ai rarement entendu autant de larmes couler au téléphone. Cet été, alors que la Gironde et les Landes étaient ravagées par des incendies d'une ampleur exceptionnelle, d'autres feux se déclaraient dans plusieurs régions françaises. De la D",
+      "url": "https://www.novethic.fr/environnement/climat/travailler-quand-sa-vie-part-en-fumee-2026-vue-par-la-redaction",
+      "published_at": "2026-12-28T05:45:00+00:00"
+    },
+    {
+      "id": "a2a117f97207a6c0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+      "resume": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur u",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+      "published_at": "2026-12-28T05:12:00+00:00"
+    },
+    {
+      "id": "f1f92a5670c7f9b9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+      "resume": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+      "published_at": "2026-12-28T05:00:13+00:00"
+    },
+    {
+      "id": "fd8d879a9c6650d4",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+      "resume": "Avec l’entrée en vigueur de l’embargo sur le gaz naturel liquéfié russe dans l’UE au 1ᵉʳ janvier 2027, le groupe pétrogazier, qui détient 20 % du projet Yamal LNG en Russie, compte écouler ses cargaisons vers des pays tiers.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
+      "published_at": "2026-12-28T04:45:04+00:00"
+    },
     {
       "id": "3a1479e845b6f63c",
       "source": "Les Echos Environnement",
@@ -36,33 +72,6 @@
       "resume": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo",
       "url": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
       "published_at": "2026-12-27T11:00:17+00:00"
-    },
-    {
-      "id": "96f6994f0a5ec673",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
-      "resume": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-      "published_at": "2026-12-27T05:30:08+00:00"
-    },
-    {
-      "id": "c0dc26633ecf5dbf",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-      "resume": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts dans le pays depuis le 8 décembr",
-      "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-      "published_at": "2026-12-27T03:39:22+00:00"
-    },
-    {
-      "id": "a3f1d194e7d1d6e2",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-      "resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de",
-      "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-      "published_at": "2026-12-26T10:56:45+00:00"
     },
     {
       "id": "5a0039308189b652",
@@ -306,15 +315,6 @@
       "resume": "Les lobbys européens ne sont pas les seuls à la manœuvre pour influer sur le projet de restriction des PFAS en Europe. Plusieurs grandes entreprises américaines se sont également impliquées dans le processus et reprochent à l’UE une approch",
       "url": "https://www.contexte.com/fr/article/environnement/quand-les-entreprises-americaines-veulent-influer-sur-les-decisions-europeennes-concernant-les-pfas_289580?source=rss",
       "published_at": "2026-12-21T07:00:00+00:00"
-    },
-    {
-      "id": "dc2a256fd9c3bf62",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "2026 dans le rétro : L’Union européenne, à la recherche de la souveraineté perdue",
-      "resume": "Le 28 février 2026, le monde s'est - une nouvelle fois - réveillé avec une terrible gueule de bois. Les Etats-Unis et Israël ont frappé l’Iran. En représailles, Téhéran a décidé de bloquer le détroit d’Ormuz, l’une des principales artères é",
-      "url": "https://www.novethic.fr/environnement/climat/2026-dans-le-retro-lunion-europeenne-a-la-recherche-de-la-souverainete-perdue",
-      "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
       "id": "c914eb6b7f2ffe96",
