@@ -1,14 +1,59 @@
 {
-  "generated_at": "2026-12-29T02:43:09.072109+00:00",
+  "generated_at": "2026-12-29T10:18:59.652408+00:00",
   "items": [
     {
-      "id": "4b4c6618ea4e6025",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’utilisation d’EnR dans l’UE toujours en deçà des objectifs",
-      "resume": "Au troisième trimestre de 2026, les centrales EnR ont produit 50,7% de toute l’électricité générée dans l’UE, une hausse de L’article L’utilisation d’EnR dans l’UE toujours en deçà des objectifs est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/lutilisation-denr-dans-lue-toujours-en-deca-des-objectifs-442721/",
-      "published_at": "2026-12-28T15:43:59+00:00"
+      "id": "439b34eb20d27841",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
+      "resume": "Puisque la limite fixée par l’accord de Paris va être franchie, une des options consisterait à limiter la durée et l’ampleur du dépassement, puis à retirer progressivement du carbone de l’atmosphère. Un modèle qui permet aux responsables po",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
+      "published_at": "2026-12-29T09:00:07+00:00"
+    },
+    {
+      "id": "027398c66466f9e6",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "COP31 : « Un consensus entre près de 200 pays paraissant hors d’atteinte, il faut avancer avec ceux qui le veulent »",
+      "resume": "L’échec des négociations climatiques, en novembre, tient au blocage de pays qui espèrent poursuivre l’extraction pétrolière, ou miser sur les technologies de capture du CO₂. Trois économistes appellent, dans une tribune au « Monde », à forg",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/29/cop31-un-consensus-entre-pres-de-200-pays-paraissant-hors-d-atteinte-il-faut-avancer-avec-ceux-qui-le-veulent_6826226_3232.html",
+      "published_at": "2026-12-29T09:00:05+00:00"
+    },
+    {
+      "id": "4242d24180000ef0",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards de dollars",
+      "resume": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements clim",
+      "url": "https://www.novethic.fr/environnement/climat/2026-dix-grandes-catastrophes-climatiques-coute-136-milliardsdollars",
+      "published_at": "2026-12-29T06:00:00+00:00"
+    },
+    {
+      "id": "df879a065435433e",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026",
+      "resume": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles ",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+      "published_at": "2026-12-29T05:00:38+00:00"
+    },
+    {
+      "id": "517336161a33a838",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+      "resume": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+      "published_at": "2026-12-29T05:00:15+00:00"
+    },
+    {
+      "id": "3c7464d37a012ea1",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
+      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
+      "published_at": "2026-12-29T05:00:15+00:00"
     },
     {
       "id": "71f41d8f6893d545",
@@ -18,15 +63,6 @@
       "resume": "Derrière l’échec des négociations sur la préférence européenne et l’avenir du moteur thermique dans l’automobile se pose une question cruciale pour l’UE : quelle industrie les Européens veulent-ils pour demain ?, explique dans sa chronique ",
       "url": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
       "published_at": "2026-12-28T14:30:10+00:00"
-    },
-    {
-      "id": "6debbabf7dbad04b",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les prix restent en baisse mais de nouvelles incertitudes se profilent [Marchés]",
-      "resume": "Les marchés de l’énergie européens demeurent calmes en cette fin d’année, notamment grâce à des températures plus douces et à la reprise des arrivées de gaz naturel liquéfié. A tel point que les L’article Les prix restent en baisse mais de ",
-      "url": "https://www.greenunivers.com/2026/12/les-prix-restent-en-baisse-mais-de-nouvelles-incertitudes-arrivent-marches-442715/",
-      "published_at": "2026-12-28T14:22:31+00:00"
     },
     {
       "id": "a0fa7547fc66ea55",
@@ -47,15 +83,6 @@
       "published_at": "2026-12-28T13:22:55+00:00"
     },
     {
-      "id": "1b041a07dc6b8fc1",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
-      "resume": "Confrontés à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastique des récoltes.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
-      "published_at": "2026-12-28T11:30:08+00:00"
-    },
-    {
       "id": "27dc2e370f1a3c6b",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -63,15 +90,6 @@
       "resume": "Le ministère de la Transition écologique a ouvert, du 23 décembre au 20 janvier, une consultation publique sur les aides apportées à un démonstrateur d'hydroliennes à axe horizontal. Cette consultation concerne le projet de ferme pilote NH1",
       "url": "https://www.actu-environnement.com/ae/news/hydroliennes-ferme-pilote-nh1-consultation-48968.php4#xtor=RSS-6",
       "published_at": "2026-12-28T10:09:58+00:00"
-    },
-    {
-      "id": "92721596e536c3db",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
-      "resume": "La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures électriques ont eu raison de ces ambitions.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
-      "published_at": "2026-12-28T09:30:01+00:00"
     },
     {
       "id": "50fe2b1652b240fd",
@@ -101,78 +119,6 @@
       "published_at": "2026-12-28T05:45:00+00:00"
     },
     {
-      "id": "a2a117f97207a6c0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
-      "resume": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur u",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
-      "published_at": "2026-12-28T05:12:00+00:00"
-    },
-    {
-      "id": "f1f92a5670c7f9b9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
-      "resume": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
-      "published_at": "2026-12-28T05:00:09+00:00"
-    },
-    {
-      "id": "fd8d879a9c6650d4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
-      "resume": "Avec l’entrée en vigueur de l’embargo sur le gaz naturel liquéfié russe dans l’UE au 1ᵉʳ janvier 2027, le groupe pétrogazier, qui détient 20 % du projet Yamal LNG en Russie, compte écouler ses cargaisons vers des pays tiers.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
-      "published_at": "2026-12-28T04:45:04+00:00"
-    },
-    {
-      "id": "3a1479e845b6f63c",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée - Les Echos",
-      "resume": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWJuNmlQNVZxTXQ2M0JsUUNaWHNBdk5wdW5pOEZ2T25EalFLV1JMSmhxdnRpM2kwZzR4Q05rT0U1UmE2eS1BZHZYOWJRaTZSRURtcGItOGJTR05CQ2VhUkZLaU5sbWV4VHpvYi1DZkRBbUhvVUNwU1JjbEtoWkNMRzh2dWZ3LUN2cWNZR0E3N2xsS2x1bUZqVl9wRWptbl9fcU14Y2VYbW43d1JXT0V3c2NPaGhUYUxOLWhDMzc1LTVFTHNGVVhXYmI2OTNsNDJJN1RsWDl2OGE?oc=5",
-      "published_at": "2026-12-27T16:30:09+00:00"
-    },
-    {
-      "id": "e904c76d03dab163",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Gaz : des stocks bas mais un répit inattendu - Les Echos",
-      "resume": "Gaz : des stocks bas mais un répit inattendu Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2dLbUtvWHBDYllVOGs0Q3BJNGlNeWp3V0swM1Q2VDFjSWhaVWZUakoxeUhKemNIWmo4M0FHMkZJRGVnZGRYUm10VEdnM2dwRTB0YmZ5VjVKTC03WU0wVEdmZmJTNmRGOWRjMG45RTBQMXdUV0xuV0FmOVQtZlB6Qk9iVzQ5T3BsLWlaZVN2Y3hjdHFSRjFNdnpaX0ZIWHlyVnpJYlozenE3M2hpQ2lkZXIzcVZGQQ?oc=5",
-      "published_at": "2026-12-26T14:37:45+00:00"
-    },
-    {
-      "id": "5a0039308189b652",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan - Les Echos",
-      "resume": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeW9yRGtZYzMxbnprQzk2eDdWbkpWdDBuSVBXTEh4ZUdRdHJxUEM1cWNuVktQN2tncWVubXhvMUtlRmcwZk9ueHFHUF85d2luZE5tN2VHbmpLU3BYVzRWOUhTYlV1dEtIVTltMWFHZ1M1V09PQVQ1RktjUW5FZllPb2lmTXBENkVIUHVVTl9sUlF2cDMwcEtmNDVuZ2N2V0xpWTFUS0dwMC1VR1FJbUpyNFhuT01pZlQ1VTJybGV5Y1VKVV9hMUVSamw1OXVoUFp2TWpoN3VudXR3bS1XYnFYX1JlSmdGQmVoMFZsYkFaaV9tRi13c0taLWhScTNEMmMtbHRjM2FSQzU2dnpubEY2TDVqYzZsUmRkMUE?oc=5",
-      "published_at": "2026-12-25T09:20:08+00:00"
-    },
-    {
-      "id": "e1a7a0e54ff8c608",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Recyclage : le gouvernement renforce la filière textile - Les Echos",
-      "resume": "Recyclage : le gouvernement renforce la filière textile Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5",
-      "published_at": "2026-12-25T08:00:08+00:00"
-    },
-    {
-      "id": "c513979afef0e91e",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables - Les Echos",
-      "resume": "« Je voulais repartir dans une nouvelle carrière qui ait du sens pour moi » : après son MBA, elle bifurque dans les énergies renouvelables Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQX1cwUWxxcDFhYTFQV2czaWxxREJySzRDVnEzdDJISDlaVEs0VE1iUW1aV181OTdxMzJ5U3djeGpWMGxDeEdveldDSW1SLWYwa1U3emNOMlBiZ0szRHh6SGpDQ3ZFTDdva0tCdENJNmQwdVJZckFvWnYwN1JnWEZkLTI2NjRXRUotdm15d1M1NmNtaXNkT2ZKcGZlVWlVdUtzTWMtUUItY2tScHFzQmhER3JkLVZzd2VpOEFDMkhGZjV6TW1xQjA5eGRSNlJCODllNi13QUVtdFBFY294VHV0dnhXX19HTEhUTW9WanBTSEdwUWUwNE42cmpGWmYyTWtSUFNQa1VoUjVaNG1pQWNEYWlscEdTaDdQT29RTm1GRjZqZ0R3czEwdVk4UjZ2RE9uaGFFV0d2bXJEb3VmSWc?oc=5",
-      "published_at": "2026-12-25T07:20:12+00:00"
-    },
-    {
       "id": "99d3e1e58f75774d",
       "source": "Novethic",
       "categorie": "Presse",
@@ -180,51 +126,6 @@
       "resume": "\"Fuck la planète\", quand on ignore les alertes - le choix de Concepcion Alvarez Les vacances peuvent être l’occasion de prendre le temps… et de découvrir ce documentaire en trois épisodes sur l’histoire du changement climatique, du XIXe siè",
       "url": "https://www.novethic.fr/environnement/climat/cinq-films-a-voir-pendant-les-vacances",
       "published_at": "2026-12-25T05:55:00+00:00"
-    },
-    {
-      "id": "8f4e681ee171cf07",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
-      "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
-      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
-      "published_at": "2026-12-24T15:35:48+00:00"
-    },
-    {
-      "id": "beb7e059a77136c9",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado - Les Echos",
-      "resume": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb2NSRUV1aWtONUxoa0xpSWFtdEE0ME04TFpDeHltbEFoU3JNcG9LVlhlNkYwLXl1d21acVRzQk9ITVctXy11Y2pyTE9maFZxWUppenU3VFQ1Zm5HQUh1S3dLUHpablZ3RjdYUUdXVy1mVnozbWRsNWFuNjZNMjFPdGRtUm1wQ0o2RDNSYS0wMGNxX2dLMzhrbktSRmRkMy1zMGRHUklnaWd2Tm9nRDhzZDlRd0JESGQ1LUVkQlRraEhrbHNySW4yS0VFS3YzSm9wd0I2YkZiWGRxZTVmMlg1WUJ1c3RqVFcyNFlaMERKWWtuckVfd0VN?oc=5",
-      "published_at": "2026-12-24T12:49:43+00:00"
-    },
-    {
-      "id": "27b54a69e1316695",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
-      "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
-      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
-      "published_at": "2026-12-24T12:29:13+00:00"
-    },
-    {
-      "id": "8bb0d87331900961",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les documents de la semaine",
-      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "published_at": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "id": "03ec9720d880cc30",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’agenda de la transition énergétique",
-      "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovatio",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
-      "published_at": "2026-12-24T07:30:00+00:00"
     },
     {
       "id": "f4826c03813316e7",
@@ -288,15 +189,6 @@
       "resume": "Integrated chemicals, fuels and energy company OMV and Austrian energy utility Wien Energie announced today […]",
       "url": "https://www.esgtoday.com/omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat/?utm_source=rss&utm_medium=rss&utm_campaign=omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat",
       "published_at": "2026-12-22T12:22:28+00:00"
-    },
-    {
-      "id": "b9d4d4fe93917b3c",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB",
-      "resume": "1 - 15,4% de pauvreté, un record depuis 1996 C'est l'un des phénomènes économiques les plus marquants de ces dernières années dans le pays : la pauvreté repart à la hausse. Selon les données publiées en 2026 par l'Insee, environ 9,8 million",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/2026-10-chiffres-bilan-economique-france",
-      "published_at": "2026-12-22T05:45:00+00:00"
     },
     {
       "id": "e91a5d29927694b0",
