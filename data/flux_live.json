@@ -1,6 +1,105 @@
 {
-  "generated_at": "2026-12-30T12:07:59.745431+00:00",
+  "generated_at": "2026-12-30T19:48:08.346297+00:00",
   "items": [
+    {
+      "id": "486f5ca94fbdbc81",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
+      "resume": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de méd",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
+      "published_at": "2026-12-30T17:30:08+00:00"
+    },
+    {
+      "id": "8a18975721481af6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
+      "resume": "La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. Loupian et Sète (Hérault), reportage",
+      "url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+      "published_at": "2026-12-30T17:25:51+00:00"
+    },
+    {
+      "id": "4b208e08981db954",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+      "resume": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+      "published_at": "2026-12-30T16:44:08+00:00"
+    },
+    {
+      "id": "e36e557c0970869b",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
+      "resume": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs",
+      "url": "https://www.actu-environnement.com/ae/news/rep-emballages-contrats-performance-collectivites-48971.php4#xtor=RSS-6",
+      "published_at": "2026-12-30T16:12:25+00:00"
+    },
+    {
+      "id": "71340a25539e0e89",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "L’Espagne écrête de plus en plus malgré l’électrification",
+      "resume": "L’écrêtement de production renouvelable a bondi de 130 % sur le 1er semestre de l’année 2026 par rapport au 1er semestre de 2025 en Espagne, selon les données compilées par Pexapark. L’électricité gaspillée de cette façon est passée de L’ar",
+      "url": "https://www.greenunivers.com/2026/12/lespagne-ecrete-de-plus-en-plus-malgre-lelectrification-442782/",
+      "published_at": "2026-12-30T15:21:55+00:00"
+    },
+    {
+      "id": "d08d0a0bb673a352",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
+      "resume": "Pluies diluviennes combinées aux grandes sécheresses, jusqu'aux épidémies de dengue : de l'Amérique du Sud à l'Afrique en passant par l'Asie, le phénomène météorologique El Niño, amplifié par le réchauffement climatique, emporte beaucoup su",
+      "url": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
+      "published_at": "2026-12-30T14:44:04+00:00"
+    },
+    {
+      "id": "8954620f908da1c6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
+      "resume": "Et si la réponse au chaos écologique était la lutte armée ? L'écrivain Laurent Gaudé, auteur du roman dystopique « Chien 51 », explore cette possibilité dans son dernier livre « Au nom des arbres ». « La question écologique est l'un des sou",
+      "url": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
+      "published_at": "2026-12-30T14:10:34+00:00"
+    },
+    {
+      "id": "a7325d63fa2fcb45",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+      "resume": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+      "published_at": "2026-12-30T14:00:03+00:00"
+    },
+    {
+      "id": "998b11e3af9e90b5",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Le chiffre du jour : 136 milliards de dollars",
+      "resume": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), d",
+      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
+      "published_at": "2026-12-30T13:19:47+00:00"
+    },
+    {
+      "id": "59366cc3b08f7d62",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
+      "resume": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souve",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
+      "published_at": "2026-12-30T13:00:09+00:00"
+    },
+    {
+      "id": "62c76af588d0243c",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Le règlement européen contre la déforestation entre en vigueur, une première mondiale",
+      "resume": "Après deux reports et plusieurs allègements, le règlement européen contre la déforestation (RDUE ou EUDR en anglais) entre en vigueur ce mercredi 30 décembre. Cette loi inédite interdit la commercialisation en Europe de produits comme l'hui",
+      "url": "https://www.novethic.fr/environnement/biodiversite/le-reglement-europeen-contre-la-deforestation-entre-en-vigueur-une-premiere-mondiale",
+      "published_at": "2026-12-30T13:00:00+00:00"
+    },
     {
       "id": "c389dfa902692fa9",
       "source": "Actu-Environnement",
@@ -15,18 +114,9 @@
       "source": "Le Monde Planète",
       "categorie": "Presse",
       "titre": "Une partie du Brésil accablée par une étouffante vague de chaleur",
-      "resume": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño, particulièrement in",
+      "resume": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
       "published_at": "2026-12-30T11:30:03+00:00"
-    },
-    {
-      "id": "c001610a8774ceda",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Cours négatifs, records de prix : la folle année du marché français de l'électricité - Les Echos",
-      "resume": "Cours négatifs, records de prix : la folle année du marché français de l'électricité Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHZJYzU0QnhLNl9KbHBISUdlY01XcGJxOU94RkpieFVLQW9TSnZDZEFhWEcyeUZqZVVSQ1RCYXBNSFpaaGhYRGR4N2NxVDdBalhWd0F4SGlhV0EtazF3ZlpHTXFIdURFdlI2ZkY2LTV0b0FQM29zSkZtdFhHckFlVHhhTXRWbXF5dzdhOWRZMzdaSDVPMjB1eWRWSEVhTWNFMWZhRVozbnVDbUI0d1J0Rko0VXhpV1B6SDI1dkdrTk5sYUlBSGc4NnJ0WnhMc28wVnZkbFpMdVJVXzJ0VXFlUVNHQmRNeU85?oc=5",
-      "published_at": "2026-12-30T11:07:04+00:00"
     },
     {
       "id": "688ece559332058a",
@@ -36,15 +126,6 @@
       "resume": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rap",
       "url": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
       "published_at": "2026-12-30T10:01:01+00:00"
-    },
-    {
-      "id": "f695358f90412abc",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
-      "resume": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traçabilité aussi méticule",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
-      "published_at": "2026-12-30T10:00:08+00:00"
     },
     {
       "id": "e1addf7cbaf2783c",
@@ -74,22 +155,13 @@
       "published_at": "2026-12-30T05:45:00+00:00"
     },
     {
-      "id": "289808ed7f48846a",
-      "source": "Le Monde Planète",
+      "id": "c001610a8774ceda",
+      "source": "Les Echos Environnement",
       "categorie": "Presse",
-      "titre": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
-      "resume": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
-      "published_at": "2026-12-30T05:30:04+00:00"
-    },
-    {
-      "id": "2f1986a7381cb3e0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-      "resume": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
-      "published_at": "2026-12-30T04:00:07+00:00"
+      "titre": "Cours négatifs, records de prix : la folle année du marché français de l'électricité - Les Echos",
+      "resume": "Cours négatifs, records de prix : la folle année du marché français de l'électricité Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHZJYzU0QnhLNl9KbHBISUdlY01XcGJxOU94RkpieFVLQW9TSnZDZEFhWEcyeUZqZVVSQ1RCYXBNSFpaaGhYRGR4N2NxVDdBalhWd0F4SGlhV0EtazF3ZlpHTXFIdURFdlI2ZkY2LTV0b0FQM29zSkZtdFhHckFlVHhhTXRWbXF5dzdhOWRZMzdaSDVPMjB1eWRWSEVhTWNFMWZhRVozbnVDbUI0d1J0Rko0VXhpV1B6SDI1dkdrTk5sYUlBSGc4NnJ0WnhMc28wVnZkbFpMdVJVXzJ0VXFlUVNHQmRNeU85?oc=5",
+      "published_at": "2026-12-29T18:42:34+00:00"
     },
     {
       "id": "86ce6893f01e25cf",
@@ -144,15 +216,6 @@
       "resume": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union",
       "url": "https://www.novethic.fr/environnement/climat/la-sobriete-nest-plus-taboue-2026-vue-par-la-redaction",
       "published_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "1cbd33e71a75db2e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
-      "resume": "Cent trente-neuf pays, dont la France, ont participé à la dixième édition de l’opération « Thunder » entre les 15 septembre et 15 octobre, organisée par l’Organisation mondiale des douanes et Interpol.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-      "published_at": "2026-12-29T11:21:36+00:00"
     },
     {
       "id": "4242d24180000ef0",
@@ -227,15 +290,6 @@
       "published_at": "2026-12-27T16:30:09+00:00"
     },
     {
-      "id": "99d3e1e58f75774d",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Cinq films à voir pendant les vacances",
-      "resume": "\"Fuck la planète\", quand on ignore les alertes - le choix de Concepcion Alvarez Les vacances peuvent être l’occasion de prendre le temps… et de découvrir ce documentaire en trois épisodes sur l’histoire du changement climatique, du XIXe siè",
-      "url": "https://www.novethic.fr/environnement/climat/cinq-films-a-voir-pendant-les-vacances",
-      "published_at": "2026-12-25T05:55:00+00:00"
-    },
-    {
       "id": "8f4e681ee171cf07",
       "source": "GreenUnivers",
       "categorie": "Climat",
@@ -243,15 +297,6 @@
       "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
       "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
       "published_at": "2026-12-24T15:35:48+00:00"
-    },
-    {
-      "id": "27b54a69e1316695",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
-      "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
-      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
-      "published_at": "2026-12-24T12:29:13+00:00"
     },
     {
       "id": "36093013c1f08eea",
@@ -297,6 +342,33 @@
       "resume": "Les lobbys européens ne sont pas les seuls à la manœuvre pour influer sur le projet de restriction des PFAS en Europe. Plusieurs grandes entreprises américaines se sont également impliquées dans le processus et reprochent à l’UE une approch",
       "url": "https://www.contexte.com/fr/article/environnement/quand-les-entreprises-americaines-veulent-influer-sur-les-decisions-europeennes-concernant-les-pfas_289580?source=rss",
       "published_at": "2026-12-21T07:00:00+00:00"
+    },
+    {
+      "id": "52a1409633a890e6",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
+      "resume": "Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. Paris, reportage C'est un local mi",
+      "url": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
+      "published_at": "2026-12-21T06:10:00+00:00"
+    },
+    {
+      "id": "d2947268c9c0d28f",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
+      "resume": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de v",
+      "url": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
+      "published_at": "2026-12-21T06:05:00+00:00"
+    },
+    {
+      "id": "76673f8f1c81dc9a",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Pourquoi la lutte contre le racisme est une lutte écologiste",
+      "resume": "Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologiste et la lutte contre le racisme sont intimement liées. « Nous sommes nombreux · ses à avoir découvert la mission",
+      "url": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
+      "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
       "id": "c914eb6b7f2ffe96",
