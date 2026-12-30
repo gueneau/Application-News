@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-29T23:49:44.149651+00:00",
+  "generated_at": "2026-12-30T04:28:00.234112+00:00",
   "items": [
+    {
+      "id": "2f1986a7381cb3e0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+      "resume": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+      "published_at": "2026-12-30T04:00:07+00:00"
+    },
     {
       "id": "c001610a8774ceda",
       "source": "Les Echos Environnement",
@@ -89,7 +98,7 @@
       "titre": "COP31 : « Un consensus entre près de 200 pays paraissant hors d’atteinte, il faut avancer avec ceux qui le veulent »",
       "resume": "L’échec des négociations climatiques, en novembre, tient au blocage de pays qui espèrent poursuivre l’extraction pétrolière, ou miser sur les technologies de capture du CO₂. Trois économistes appellent, dans une tribune au « Monde », à forg",
       "url": "https://www.lemonde.fr/idees/article/2026/12/29/cop31-un-consensus-entre-pres-de-200-pays-paraissant-hors-d-atteinte-il-faut-avancer-avec-ceux-qui-le-veulent_6826226_3232.html",
-      "published_at": "2026-12-29T09:00:05+00:00"
+      "published_at": "2026-12-29T09:00:04+00:00"
     },
     {
       "id": "4242d24180000ef0",
@@ -125,15 +134,6 @@
       "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
       "resume": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale",
       "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-      "published_at": "2026-12-29T05:00:15+00:00"
-    },
-    {
-      "id": "3c7464d37a012ea1",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
-      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
       "published_at": "2026-12-29T05:00:15+00:00"
     },
     {
