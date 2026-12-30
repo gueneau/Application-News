@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-30T04:28:00.234112+00:00",
+  "generated_at": "2026-12-30T12:07:59.745431+00:00",
   "items": [
     {
-      "id": "2f1986a7381cb3e0",
+      "id": "c389dfa902692fa9",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
+      "resume": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » ",
+      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
+      "published_at": "2026-12-30T11:40:20+00:00"
+    },
+    {
+      "id": "0a64efefc2bcfa1b",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-      "resume": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
-      "published_at": "2026-12-30T04:00:07+00:00"
+      "titre": "Une partie du Brésil accablée par une étouffante vague de chaleur",
+      "resume": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño, particulièrement in",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
+      "published_at": "2026-12-30T11:30:03+00:00"
     },
     {
       "id": "c001610a8774ceda",
@@ -17,7 +26,70 @@
       "titre": "Cours négatifs, records de prix : la folle année du marché français de l'électricité - Les Echos",
       "resume": "Cours négatifs, records de prix : la folle année du marché français de l'électricité Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHZJYzU0QnhLNl9KbHBISUdlY01XcGJxOU94RkpieFVLQW9TSnZDZEFhWEcyeUZqZVVSQ1RCYXBNSFpaaGhYRGR4N2NxVDdBalhWd0F4SGlhV0EtazF3ZlpHTXFIdURFdlI2ZkY2LTV0b0FQM29zSkZtdFhHckFlVHhhTXRWbXF5dzdhOWRZMzdaSDVPMjB1eWRWSEVhTWNFMWZhRVozbnVDbUI0d1J0Rko0VXhpV1B6SDI1dkdrTk5sYUlBSGc4NnJ0WnhMc28wVnZkbFpMdVJVXzJ0VXFlUVNHQmRNeU85?oc=5",
-      "published_at": "2026-12-29T18:42:34+00:00"
+      "published_at": "2026-12-30T11:07:04+00:00"
+    },
+    {
+      "id": "688ece559332058a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+      "resume": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rap",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+      "published_at": "2026-12-30T10:01:01+00:00"
+    },
+    {
+      "id": "f695358f90412abc",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
+      "resume": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traçabilité aussi méticule",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
+      "published_at": "2026-12-30T10:00:08+00:00"
+    },
+    {
+      "id": "e1addf7cbaf2783c",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "« Une journée dingue » : 15.000 euros le mégawattheure, le prix record payé par la France pour éviter le black-out début décembre - Les Echos",
+      "resume": "« Une journée dingue » : 15.000 euros le mégawattheure, le prix record payé par la France pour éviter le black-out début décembre Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQTItazBlNVJ3Q3FCNUtLR25IdzBiRTJLRkJyc3laUEM1V1JrTEgzeUxkV2ZueTlsY3RYaE4tUE9ldkFDYU9EaG1abHpPdFlxaDBIUjRZMm9uVllyeGJzWk9sU21jeU9mc3JaajVoWXhRWnRQMmxmbEU1VHNaZjllZEhHSk9rdF9WWWZPZ2xtb19TeC01am9TM0p6ZFhLNkNJTGh0bFBZQlJIQkRubzNQYTFpcFc2QzdKLTlzN2pveDJ0a3BrOGVMWG5lYlk0RDNZYjN0b1B1VkhVRHpuTmkxeXhFRmxGTmpCeTVaYzhNYUVWSmZJVy1fNjJzRk93ZmpnVURZcGdpMHpsWEFxUktkdWlzNFZBbXE3VFBtQXhybw?oc=5",
+      "published_at": "2026-12-30T06:05:08+00:00"
+    },
+    {
+      "id": "ecf850826b4db663",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés - Les Echos",
+      "resume": "Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMERyWkY5XzU4eW9UOWg3SkNpdGJrNW82cFhuV1FLSzJnaUQzWHFIRHhqZ2tDcWZwNmFWWkltRWJMVnVIbW4xbjUyc2FPOUVScUVLcnNxY25wYUNXaGZ3Y3BMOVRnZXZLcU5hQzg0cVdVQmlxM2hHNUN6bVRHcHJSU3hKSW9iTWZPMTNSV1Bpa0YtQUV3cUpxSzAyUjcwWXhFTHBPQXJGdGl3ZE9seFJFT2M5VEdhLWFOb3RFYjhUanZJeXp1cnV1Uk9xbG10cmlqU1k3T19OcE1mS2VnOHlzRzFJajRSWXVGYTd4cGlDV0NyZw?oc=5",
+      "published_at": "2026-12-30T05:45:08+00:00"
+    },
+    {
+      "id": "a713dd0e1ef33100",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "L'heure de l'adaptation a sonné - 2026 vue par la rédaction",
+      "resume": "Plus une conférence de presse, plus une interview d’investisseur où l’été 2026 n’est pas mentionné. L’enchaînement d’événements climatiques extrêmes, provoqués par des températures anormalement élevées qui se sont installées dans la durée, ",
+      "url": "https://www.novethic.fr/finance-durable/finance-verte/annee-ou-adaptation-finit-imposer-2026-vue-par-redaction",
+      "published_at": "2026-12-30T05:45:00+00:00"
+    },
+    {
+      "id": "289808ed7f48846a",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
+      "resume": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
+      "published_at": "2026-12-30T05:30:04+00:00"
+    },
+    {
+      "id": "2f1986a7381cb3e0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+      "resume": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+      "published_at": "2026-12-30T04:00:07+00:00"
     },
     {
       "id": "86ce6893f01e25cf",
@@ -83,24 +155,6 @@
       "published_at": "2026-12-29T11:21:36+00:00"
     },
     {
-      "id": "439b34eb20d27841",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
-      "resume": "Puisque la limite fixée par l’accord de Paris va être franchie, une des options consisterait à limiter la durée et l’ampleur du dépassement, puis à retirer progressivement du carbone de l’atmosphère. Un modèle qui permet aux responsables po",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
-      "published_at": "2026-12-29T09:00:07+00:00"
-    },
-    {
-      "id": "027398c66466f9e6",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "COP31 : « Un consensus entre près de 200 pays paraissant hors d’atteinte, il faut avancer avec ceux qui le veulent »",
-      "resume": "L’échec des négociations climatiques, en novembre, tient au blocage de pays qui espèrent poursuivre l’extraction pétrolière, ou miser sur les technologies de capture du CO₂. Trois économistes appellent, dans une tribune au « Monde », à forg",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/29/cop31-un-consensus-entre-pres-de-200-pays-paraissant-hors-d-atteinte-il-faut-avancer-avec-ceux-qui-le-veulent_6826226_3232.html",
-      "published_at": "2026-12-29T09:00:04+00:00"
-    },
-    {
       "id": "4242d24180000ef0",
       "source": "Novethic",
       "categorie": "Presse",
@@ -117,24 +171,6 @@
       "resume": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWdzRmxjSGdpd3BwVUF4eHlVa01fMHZ0YkZBQWx3bkY5X0hsSnd1TzBXTUpwSm11X29sNjlBQ0dPQ0g0UHZyaDA2LWprOGRKYXJIMG04X1VJZzBFS3BJNTYwc0d0NnZaUHVqUUNtaU1WQ3kxQjhXejhZdWZndkEzOFFOTWg2U1lFRkxfS1F3OHhYSmlMaXN5eTJSUmlzbDIxeWFIYThnWkhhMWI5RmwwMjhIMUtVZE9KM1RnUkR2Y0VtdnI0RVR6VGFyZGpHVUxuUk5nUDRXSVQ5Y2lTcUxjTml3U1JLRG96VGZJenZaX1ZIeF96MGZxelNNcXQ?oc=5",
       "published_at": "2026-12-29T05:30:08+00:00"
-    },
-    {
-      "id": "df879a065435433e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-      "resume": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles ",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-      "published_at": "2026-12-29T05:00:38+00:00"
-    },
-    {
-      "id": "517336161a33a838",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-      "resume": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-      "published_at": "2026-12-29T05:00:15+00:00"
     },
     {
       "id": "4b4c6618ea4e6025",
@@ -173,33 +209,6 @@
       "published_at": "2026-12-28T13:22:55+00:00"
     },
     {
-      "id": "27dc2e370f1a3c6b",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Hydroliennes : le soutien au projet de ferme pilote NH1 en consultation",
-      "resume": "Le ministère de la Transition écologique a ouvert, du 23 décembre au 20 janvier, une consultation publique sur les aides apportées à un démonstrateur d'hydroliennes à axe horizontal. Cette consultation concerne le projet de ferme pilote NH1",
-      "url": "https://www.actu-environnement.com/ae/news/hydroliennes-ferme-pilote-nh1-consultation-48968.php4#xtor=RSS-6",
-      "published_at": "2026-12-28T10:09:58+00:00"
-    },
-    {
-      "id": "50fe2b1652b240fd",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Six lauréats pour l'appel à projets Routes et rues 2026, du revêtement bas-carbone au diagnostic RGA",
-      "resume": "Le principe de l'appel à projets « Routes et rues » est désormais connu : lancé en 2007 et piloté par le Cerema, le concours d'innovation du ministère des Transports offre chaque année aux lauréats la possibilité de tester leur solution en ",
-      "url": "https://www.actu-environnement.com/ae/news/resultats-appels-a-projets-routes-et-rues-2026-ministere-transports-48964.php4#xtor=RSS-6",
-      "published_at": "2026-12-28T08:09:00+00:00"
-    },
-    {
-      "id": "5ae1e4d814cf7718",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "RDV au 28e carrefour des gestions locales de l'eau - Rennes - Parc Expo - 27 et 28 janvier 2027",
-      "resume": "1 espace unique : le plus grand RDV professionnel public et privé du secteur de l'eau en France • 1 lieu de partage : 20 thématiques, 220 sessions au programme, 700 exposants • 1 objectif commun : l'eau de la source à la mer et de la mer à ",
-      "url": "https://www.actu-environnement.com/ae/pdt/carrefour-gestions-locales-eau-rennes-janvier-2027-idealco-eau-source-mer-intelligence-artificielle-1520.php4#xtor=RSS-6",
-      "published_at": "2026-12-28T08:00:00+00:00"
-    },
-    {
       "id": "40c47f36470cdaa8",
       "source": "Novethic",
       "categorie": "Presse",
@@ -216,24 +225,6 @@
       "resume": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWJuNmlQNVZxTXQ2M0JsUUNaWHNBdk5wdW5pOEZ2T25EalFLV1JMSmhxdnRpM2kwZzR4Q05rT0U1UmE2eS1BZHZYOWJRaTZSRURtcGItOGJTR05CQ2VhUkZLaU5sbWV4VHpvYi1DZkRBbUhvVUNwU1JjbEtoWkNMRzh2dWZ3LUN2cWNZR0E3N2xsS2x1bUZqVl9wRWptbl9fcU14Y2VYbW43d1JXT0V3c2NPaGhUYUxOLWhDMzc1LTVFTHNGVVhXYmI2OTNsNDJJN1RsWDl2OGE?oc=5",
       "published_at": "2026-12-27T16:30:09+00:00"
-    },
-    {
-      "id": "5a0039308189b652",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan - Les Echos",
-      "resume": "Formation aux métiers de l'agriculture et de l'environnement : la Région Occitanie investit 12,4 millions d'euros dans l'AgroCampus de Rodilhan Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOeW9yRGtZYzMxbnprQzk2eDdWbkpWdDBuSVBXTEh4ZUdRdHJxUEM1cWNuVktQN2tncWVubXhvMUtlRmcwZk9ueHFHUF85d2luZE5tN2VHbmpLU3BYVzRWOUhTYlV1dEtIVTltMWFHZ1M1V09PQVQ1RktjUW5FZllPb2lmTXBENkVIUHVVTl9sUlF2cDMwcEtmNDVuZ2N2V0xpWTFUS0dwMC1VR1FJbUpyNFhuT01pZlQ1VTJybGV5Y1VKVV9hMUVSamw1OXVoUFp2TWpoN3VudXR3bS1XYnFYX1JlSmdGQmVoMFZsYkFaaV9tRi13c0taLWhScTNEMmMtbHRjM2FSQzU2dnpubEY2TDVqYzZsUmRkMUE?oc=5",
-      "published_at": "2026-12-25T09:20:08+00:00"
-    },
-    {
-      "id": "e1a7a0e54ff8c608",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Recyclage : le gouvernement renforce la filière textile - Les Echos",
-      "resume": "Recyclage : le gouvernement renforce la filière textile Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5",
-      "published_at": "2026-12-25T08:00:08+00:00"
     },
     {
       "id": "99d3e1e58f75774d",
@@ -261,15 +252,6 @@
       "resume": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et dist",
       "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
       "published_at": "2026-12-24T12:29:13+00:00"
-    },
-    {
-      "id": "f4826c03813316e7",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "L'année 2026 en cinq photos marquantes",
-      "resume": "L'un des incendies les plus importants de l'histoire en France, en Gironde Difficile d'imaginer une photo plus emblématique pour illustrer la crise climatique traversée par la France en 2026. La photo, prise au cœur d'un été caniculaire his",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/lannee-2026-en-cinq-photos-marquantes",
-      "published_at": "2026-12-24T05:45:00+00:00"
     },
     {
       "id": "36093013c1f08eea",
