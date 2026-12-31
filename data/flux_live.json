@@ -1,14 +1,194 @@
 {
-  "generated_at": "2026-12-31T07:36:05.994395+00:00",
+  "generated_at": "2026-12-31T15:54:56.740773+00:00",
   "items": [
     {
-      "id": "ddb0b2cfc35368d5",
+      "id": "7826af9e4ebcce23",
       "source": "Reporterre",
       "categorie": "Presse",
-      "titre": "« Le poisson des riches est nourri par celui des pauvres » : comment l'élevage de bars et de daurades vendus en France vide les océans du Sénégal",
-      "resume": "Reporterre et DeSmog révèlent que des bars et des daurades que nous consommons en France ont été nourris à la farine de poisson. Ce produit contribue à l'érosion de la vie marine et au chômage au Sénégal. Cet article est publié en partenari",
-      "url": "https://reporterre.net/Le-poisson-des-riches-est-nourri-par-celui-des-pauvres-comment-l-elevage-de-bars-et-de",
-      "published_at": "2026-12-31T06:00:00+00:00"
+      "titre": "« On a appelé notre première fille “Soline” » : Max et Axel, un amour né dans la lutte contre les mégabassines",
+      "resume": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. Re",
+      "url": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
+      "published_at": "2026-12-31T15:43:44+00:00"
+    },
+    {
+      "id": "f34c758d3099f74b",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Pourquoi adorons-nous le loup d'Intermarché alors que nous abattons ceux de nos montagnes ? »",
+      "resume": "Pour la seconde année consécutive, Intermarché a promu dans une publicité un loup végétarien. Un vrai « conte de Noël » avec des fondements historiques et sociétaux, prévient l'autrice de cette tribune. Irina Andryushchenko-Basquin est psyc",
+      "url": "https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes",
+      "published_at": "2026-12-31T15:40:24+00:00"
+    },
+    {
+      "id": "15871c886c5f5851",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Nous n'abandonnons pas notre révolution » : en Syrie, les Kurdes du Rojava continuent de défendre leurs acquis féministes et écologistes",
+      "resume": "Depuis la prise du pouvoir du nouveau gouvernement sur les régions à majorité kurde en Syrie, les associations féministes et écologistes craignent le retour du conservatisme. Malgré l'inflation galopante et les tensions, elles continuent de",
+      "url": "https://reporterre.net/Nous-n-abandonnons-pas-notre-revolution-en-Syrie-les-Kurdes-du-Rojava-continuent-de",
+      "published_at": "2026-12-31T15:35:41+00:00"
+    },
+    {
+      "id": "dd6d299e37e545bb",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« La fin du mythe » : l'illusion de toute-puissance de la Californie rattrapée par un El Niño « sans précédent »",
+      "resume": "Dans une Californie trop urbanisée, le phénomène El Niño, d'une puissance exceptionnelle, fait planer le risque d'inondations dévastatrices. San Antonio (États-Unis), correspondance Rarement El Niño, aussi appelé « l'enfant terrible » du cl",
+      "url": "https://reporterre.net/La-fin-du-mythe-l-illusion-de-toute-puissance-de-la-Californie-rattrapee-par-un-El-Nino",
+      "published_at": "2026-12-31T15:34:36+00:00"
+    },
+    {
+      "id": "1e9fe0d84df7c208",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "resume": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fon",
+      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
+      "published_at": "2026-12-31T15:32:38+00:00"
+    },
+    {
+      "id": "1d0f75955c7f064c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Il n'y a plus rien à Cuba » : le pays du bio fragilisé par l'offensive de Trump",
+      "resume": "Le développement de l'agriculture biologique à Cuba à partir des années 1990 suite à l'embargo imposé par les États-Unis, sans possibilité d'importer des pesticides, est mis à mal par le durcissement de la situation. La population en pâtit.",
+      "url": "https://reporterre.net/Il-n-y-a-plus-rien-a-Cuba-le-pays-du-bio-fragilise-par-l-offensive-de-Trump",
+      "published_at": "2026-12-31T15:30:51+00:00"
+    },
+    {
+      "id": "18c0cfadf2363879",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« L'État s'attaque aux petits producteurs » : Bercy veut résilier 222 000 contrats d'électricité solaire et signer l'arrêt de mort du photovoltaïque",
+      "resume": "Après avoir encouragé des centaines de milliers de Français à couvrir leurs toitures de panneaux photovoltaïques, l'État va résilier leurs contrats d'achat d'électricité avant terme. Trop coûteux et trop généreux : des défauts dont l'État p",
+      "url": "https://reporterre.net/L-Etat-s-attaque-aux-petits-producteurs-Bercy-veut-resilier-222-000-contrats-d",
+      "published_at": "2026-12-31T15:24:26+00:00"
+    },
+    {
+      "id": "6aa818ba9ceada03",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "resume": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'e",
+      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
+      "published_at": "2026-12-31T15:16:07+00:00"
+    },
+    {
+      "id": "c7b01d1d1eb7d5c4",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+      "published_at": "2026-12-31T15:00:03+00:00"
+    },
+    {
+      "id": "8bb0d87331900961",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les documents de la semaine",
+      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "published_at": "2026-12-31T14:55:00+00:00"
+    },
+    {
+      "id": "20cb5cc01bf10813",
+      "source": "GreenUnivers",
+      "categorie": "Climat",
+      "titre": "Les recours contre la résiliation des contrats S6-S10 s’annoncent incertains",
+      "resume": "La fin d’un feuilleton, l’ouverture d’un autre. Le Conseil constitutionnel a validé hier la résiliation anticipée des contrats photovoltaïques S6 et S10 et les compensations pour certains d’entre eux. Il ne ferme cependant pas la porte à de",
+      "url": "https://www.greenunivers.com/2026/12/les-recours-contre-la-resiliation-des-contrats-s6-s10-sannoncent-incertains-442803/",
+      "published_at": "2026-12-31T14:41:19+00:00"
+    },
+    {
+      "id": "8e7812976473c7b2",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "resume": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Ap",
+      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
+      "published_at": "2026-12-31T14:21:56+00:00"
+    },
+    {
+      "id": "994407c52dfa1460",
+      "source": "Les Echos Environnement",
+      "categorie": "Presse",
+      "titre": "Photovoltaïque : le Conseil constitutionnel valide la résiliation anticipée des vieux contrats - Les Echos",
+      "resume": "Photovoltaïque : le Conseil constitutionnel valide la résiliation anticipée des vieux contrats Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZVZLMUpzdF8zQmU4MGtxdnRzVkxRb0dtWmtyUHQ1TG53ZVRvZDluN1dRV3JqMDlTZXlobVV4MUZHeWNVZTVWMlI4YzFjTnhjdmd2b3BsQzFXa2tlZHJEVHFoeWw0MFBBYURJNmUtM2pQMmxiQnlXLUdYbkFlMGg5QTZkbzVnQldMSkdrb2VpTG1la3JoMnRJVi05cHNnNTZUT2t2aFVlb2VJX0RVSEMtUUFISHhiUUwxaVBJUzlVM2RzbnQ0WmIxbEJCS0FVTmR1QlJVNzlaRDJMcnVoVV80TFNha1dLU1hXVkxwb3BuTnJXMm1CR1lMVg?oc=5",
+      "published_at": "2026-12-31T14:15:09+00:00"
+    },
+    {
+      "id": "849018f4c1224d39",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
+      "resume": "Les vacanciers « peu ou mal équipés » dans le département alpin sont invités « soit à partir vendredi matin, soit à reporter leur départ dimanche, mais surtout pas vendredi après-midi et samedi », a indiqué la préfecture de Savoie.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-en-savoie-l-acces-aux-stations-de-ski-rendu-difficile-par-de-fortes-chutes-de-neige_6826988_3244.html",
+      "published_at": "2026-12-31T13:57:44+00:00"
+    },
+    {
+      "id": "afee429902ef53ee",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au Pérou, des pluies diluviennes amplifiées par El Niño font des milliers de sinistrés",
+      "resume": "Des coulées de boue, des inondations et des glissements de terrain ont fait plus d’une centaine de morts dans le pays en quelques semaines. A Piura, dans le Nord, les autorités locales appellent à évacuer les populations riveraines de dix d",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/au-perou-des-pluies-diluviennes-amplifiees-par-el-nino-font-des-milliers-de-sinistres_6826986_3244.html",
+      "published_at": "2026-12-31T13:30:07+00:00"
+    },
+    {
+      "id": "f7fa6f7a56143125",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France où des RER et Transiliens ne circuleront pas",
+      "resume": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
+      "published_at": "2026-12-31T13:09:10+00:00"
+    },
+    {
+      "id": "f72e55deeb4149a9",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "La bataille s'intensifie pour réguler le pouvoir des multinationales - 2026 vue par la rédaction",
+      "resume": "La société serait-elle en train de chercher à reprendre le pouvoir sur l'économie ? L'année 2026, à bien des égards, semble en tout cas marquer le début d'une prise de conscience : celle que la puissance, l'influence et le pouvoir de certai",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/la-bataille-sintensifie-pour-reguler-le-pouvoir-des-multinationales-2026-vue-par-la-redaction",
+      "published_at": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "id": "7d8e604cbd72fd09",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "resume": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront ",
+      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
+      "published_at": "2026-12-31T12:14:48+00:00"
+    },
+    {
+      "id": "94e08cac08172888",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+      "resume": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+      "published_at": "2026-12-31T11:46:59+00:00"
+    },
+    {
+      "id": "05621193254c0a4f",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+      "resume": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entre",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+      "published_at": "2026-12-31T11:00:20+00:00"
+    },
+    {
+      "id": "69f744b72b5477b7",
+      "source": "Actu-Environnement",
+      "categorie": "Presse",
+      "titre": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "resume": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement",
+      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
+      "published_at": "2026-12-31T09:43:54+00:00"
     },
     {
       "id": "d6d5663c54da68dc",
@@ -20,42 +200,6 @@
       "published_at": "2026-12-31T06:00:00+00:00"
     },
     {
-      "id": "2965c984feaa2ee4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "resume": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
-      "published_at": "2026-12-31T05:55:40+00:00"
-    },
-    {
-      "id": "aec718e54343c69d",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
-      "resume": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes marins et les sociétés h",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
-      "published_at": "2026-12-31T05:00:18+00:00"
-    },
-    {
-      "id": "45ce5bf06e6cc5af",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
-      "resume": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
-      "published_at": "2026-12-31T03:20:19+00:00"
-    },
-    {
-      "id": "81fe208782e726b0",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
-      "resume": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire loca",
-      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
-      "published_at": "2026-12-31T01:18:45+00:00"
-    },
-    {
       "id": "10474f15e8d7e701",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -63,33 +207,6 @@
       "resume": "Global professional services firm Deloitte announced a new alliance between its Japanese audit and assurance […]",
       "url": "https://www.esgtoday.com/deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan",
       "published_at": "2026-12-30T21:47:01+00:00"
-    },
-    {
-      "id": "3a46714c3b8e6465",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "resume": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjour",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-      "published_at": "2026-12-30T20:02:13+00:00"
-    },
-    {
-      "id": "486f5ca94fbdbc81",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
-      "resume": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de méd",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
-      "published_at": "2026-12-30T17:30:08+00:00"
-    },
-    {
-      "id": "8a18975721481af6",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
-      "resume": "La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. Loupian et Sète (Hérault), reportage",
-      "url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
-      "published_at": "2026-12-30T17:25:51+00:00"
     },
     {
       "id": "e36e557c0970869b",
@@ -110,33 +227,6 @@
       "published_at": "2026-12-30T15:21:55+00:00"
     },
     {
-      "id": "d08d0a0bb673a352",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
-      "resume": "Pluies diluviennes combinées aux grandes sécheresses, jusqu'aux épidémies de dengue : de l'Amérique du Sud à l'Afrique en passant par l'Asie, le phénomène météorologique El Niño, amplifié par le réchauffement climatique, emporte beaucoup su",
-      "url": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
-      "published_at": "2026-12-30T14:44:04+00:00"
-    },
-    {
-      "id": "8954620f908da1c6",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
-      "resume": "Et si la réponse au chaos écologique était la lutte armée ? L'écrivain Laurent Gaudé, auteur du roman dystopique « Chien 51 », explore cette possibilité dans son dernier livre « Au nom des arbres ». « La question écologique est l'un des sou",
-      "url": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
-      "published_at": "2026-12-30T14:10:34+00:00"
-    },
-    {
-      "id": "998b11e3af9e90b5",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Le chiffre du jour : 136 milliards de dollars",
-      "resume": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), d",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
-      "published_at": "2026-12-30T13:19:47+00:00"
-    },
-    {
       "id": "62c76af588d0243c",
       "source": "Novethic",
       "categorie": "Presse",
@@ -146,15 +236,6 @@
       "published_at": "2026-12-30T13:00:00+00:00"
     },
     {
-      "id": "c389dfa902692fa9",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
-      "resume": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » ",
-      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
-      "published_at": "2026-12-30T11:40:20+00:00"
-    },
-    {
       "id": "e1addf7cbaf2783c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -162,15 +243,6 @@
       "resume": "« Une journée dingue » : 15.000 euros le mégawattheure, le prix record payé par la France pour éviter le black-out début décembre Les Echos",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQTItazBlNVJ3Q3FCNUtLR25IdzBiRTJLRkJyc3laUEM1V1JrTEgzeUxkV2ZueTlsY3RYaE4tUE9ldkFDYU9EaG1abHpPdFlxaDBIUjRZMm9uVllyeGJzWk9sU21jeU9mc3JaajVoWXhRWnRQMmxmbEU1VHNaZjllZEhHSk9rdF9WWWZPZ2xtb19TeC01am9TM0p6ZFhLNkNJTGh0bFBZQlJIQkRubzNQYTFpcFc2QzdKLTlzN2pveDJ0a3BrOGVMWG5lYlk0RDNZYjN0b1B1VkhVRHpuTmkxeXhFRmxGTmpCeTVaYzhNYUVWSmZJVy1fNjJzRk93ZmpnVURZcGdpMHpsWEFxUktkdWlzNFZBbXE3VFBtQXhybw?oc=5",
       "published_at": "2026-12-30T06:05:08+00:00"
-    },
-    {
-      "id": "ecf850826b4db663",
-      "source": "Les Echos Environnement",
-      "categorie": "Presse",
-      "titre": "Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés - Les Echos",
-      "resume": "Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMERyWkY5XzU4eW9UOWg3SkNpdGJrNW82cFhuV1FLSzJnaUQzWHFIRHhqZ2tDcWZwNmFWWkltRWJMVnVIbW4xbjUyc2FPOUVScUVLcnNxY25wYUNXaGZ3Y3BMOVRnZXZLcU5hQzg0cVdVQmlxM2hHNUN6bVRHcHJSU3hKSW9iTWZPMTNSV1Bpa0YtQUV3cUpxSzAyUjcwWXhFTHBPQXJGdGl3ZE9seFJFT2M5VEdhLWFOb3RFYjhUanZJeXp1cnV1Uk9xbG10cmlqU1k3T19OcE1mS2VnOHlzRzFJajRSWXVGYTd4cGlDV0NyZw?oc=5",
-      "published_at": "2026-12-30T05:45:08+00:00"
     },
     {
       "id": "a713dd0e1ef33100",
@@ -218,15 +290,6 @@
       "published_at": "2026-12-29T15:04:44+00:00"
     },
     {
-      "id": "2ccf2f54f478b2ce",
-      "source": "Actu-Environnement",
-      "categorie": "Presse",
-      "titre": "Réseaux de chaleur et de froid : comment faire mieux avec moins",
-      "resume": "Dans un contexte budgétaire tendu et après le gel du Fonds chaleur, l'objectif de tripler les réseaux de chaleur d'ici 2035 est-il encore atteignable ? L'équation est complexe entre coûts, recherche de rentabilité et freins.",
-      "url": "https://www.actu-environnement.com/ae/news/reseaux-chaleur-froid-ppe3-financement-48969.php4#xtor=RSS-6",
-      "published_at": "2026-12-29T14:50:48+00:00"
-    },
-    {
       "id": "613d79000f53325f",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -272,24 +335,6 @@
       "published_at": "2026-12-28T15:43:59+00:00"
     },
     {
-      "id": "6debbabf7dbad04b",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les prix restent en baisse mais de nouvelles incertitudes se profilent [Marchés]",
-      "resume": "Les marchés de l’énergie européens demeurent calmes en cette fin d’année, notamment grâce à des températures plus douces et à la reprise des arrivées de gaz naturel liquéfié. A tel point que les L’article Les prix restent en baisse mais de ",
-      "url": "https://www.greenunivers.com/2026/12/les-prix-restent-en-baisse-mais-de-nouvelles-incertitudes-arrivent-marches-442715/",
-      "published_at": "2026-12-28T14:22:31+00:00"
-    },
-    {
-      "id": "a0fa7547fc66ea55",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "\"Les motivations de ressources sont secondaires\" : ce que Donald Trump cherche vraiment à Cuba",
-      "resume": "\"Notre frappe contre Cuba a été un succès total.\" Sur Truth Social, Donald Trump n'a pas caché sa satisfaction après l'opération militaire américaine menée dans la nuit du 27 au 28 décembre contre le port de La Havane. Washington affirme av",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/les-motivations-de-ressources-sont-secondaires-ce-que-donald-trump-cherche-vraiment-a-cuba",
-      "published_at": "2026-12-28T13:35:49+00:00"
-    },
-    {
       "id": "ac65f3289986f4c7",
       "source": "ESG Today",
       "categorie": "Réglementation",
@@ -306,15 +351,6 @@
       "resume": "Benjamin Saada, fer de lance de la réindustrialisation verte avec sa fibre de carbone recyclée Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWJuNmlQNVZxTXQ2M0JsUUNaWHNBdk5wdW5pOEZ2T25EalFLV1JMSmhxdnRpM2kwZzR4Q05rT0U1UmE2eS1BZHZYOWJRaTZSRURtcGItOGJTR05CQ2VhUkZLaU5sbWV4VHpvYi1DZkRBbUhvVUNwU1JjbEtoWkNMRzh2dWZ3LUN2cWNZR0E3N2xsS2x1bUZqVl9wRWptbl9fcU14Y2VYbW43d1JXT0V3c2NPaGhUYUxOLWhDMzc1LTVFTHNGVVhXYmI2OTNsNDJJN1RsWDl2OGE?oc=5",
       "published_at": "2026-12-27T16:30:09+00:00"
-    },
-    {
-      "id": "8f4e681ee171cf07",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
-      "resume": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. ",
-      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
-      "published_at": "2026-12-24T15:35:48+00:00"
     },
     {
       "id": "36093013c1f08eea",
@@ -351,24 +387,6 @@
       "resume": "Les lobbys européens ne sont pas les seuls à la manœuvre pour influer sur le projet de restriction des PFAS en Europe. Plusieurs grandes entreprises américaines se sont également impliquées dans le processus et reprochent à l’UE une approch",
       "url": "https://www.contexte.com/fr/article/environnement/quand-les-entreprises-americaines-veulent-influer-sur-les-decisions-europeennes-concernant-les-pfas_289580?source=rss",
       "published_at": "2026-12-21T07:00:00+00:00"
-    },
-    {
-      "id": "52a1409633a890e6",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
-      "resume": "Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. Paris, reportage C'est un local mi",
-      "url": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
-      "published_at": "2026-12-21T06:10:00+00:00"
-    },
-    {
-      "id": "d2947268c9c0d28f",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
-      "resume": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de v",
-      "url": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
-      "published_at": "2026-12-21T06:05:00+00:00"
     },
     {
       "id": "c914eb6b7f2ffe96",
