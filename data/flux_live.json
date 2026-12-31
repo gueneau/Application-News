@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-31T00:47:21.784915+00:00",
+  "generated_at": "2026-12-31T07:36:05.994395+00:00",
   "items": [
+    {
+      "id": "ddb0b2cfc35368d5",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Le poisson des riches est nourri par celui des pauvres » : comment l'élevage de bars et de daurades vendus en France vide les océans du Sénégal",
+      "resume": "Reporterre et DeSmog révèlent que des bars et des daurades que nous consommons en France ont été nourris à la farine de poisson. Ce produit contribue à l'érosion de la vie marine et au chômage au Sénégal. Cet article est publié en partenari",
+      "url": "https://reporterre.net/Le-poisson-des-riches-est-nourri-par-celui-des-pauvres-comment-l-elevage-de-bars-et-de",
+      "published_at": "2026-12-31T06:00:00+00:00"
+    },
+    {
+      "id": "d6d5663c54da68dc",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "\"Les entreprises s'engagent\" : après la dissolution, le mouvement change de modèle",
+      "resume": "C’est l’un des principaux réseaux français de mobilisation des entreprises sur les enjeux sociaux et sociétaux. \"Les entreprises s’engagent\" revendique aujourd’hui 110 000 entreprises adhérentes et 101 clubs départementaux. Son objectif : i",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/les-entreprises-sengagent-apres-la-dissolution-le-mouvement-change-de-modele",
+      "published_at": "2026-12-31T06:00:00+00:00"
+    },
+    {
+      "id": "2965c984feaa2ee4",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "resume": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
+      "published_at": "2026-12-31T05:55:40+00:00"
+    },
+    {
+      "id": "aec718e54343c69d",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+      "resume": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes marins et les sociétés h",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
+      "published_at": "2026-12-31T05:00:18+00:00"
+    },
+    {
+      "id": "45ce5bf06e6cc5af",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+      "resume": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+      "published_at": "2026-12-31T03:20:19+00:00"
+    },
+    {
+      "id": "81fe208782e726b0",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "resume": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire loca",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "published_at": "2026-12-31T01:18:45+00:00"
+    },
     {
       "id": "10474f15e8d7e701",
       "source": "ESG Today",
@@ -36,15 +90,6 @@
       "resume": "La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. Loupian et Sète (Hérault), reportage",
       "url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
       "published_at": "2026-12-30T17:25:51+00:00"
-    },
-    {
-      "id": "4b208e08981db954",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
-      "resume": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
-      "published_at": "2026-12-30T16:44:08+00:00"
     },
     {
       "id": "e36e557c0970869b",
@@ -83,15 +128,6 @@
       "published_at": "2026-12-30T14:10:34+00:00"
     },
     {
-      "id": "a7325d63fa2fcb45",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
-      "resume": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
-      "published_at": "2026-12-30T14:00:03+00:00"
-    },
-    {
       "id": "998b11e3af9e90b5",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -99,15 +135,6 @@
       "resume": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), d",
       "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
       "published_at": "2026-12-30T13:19:47+00:00"
-    },
-    {
-      "id": "59366cc3b08f7d62",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
-      "resume": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souve",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
-      "published_at": "2026-12-30T13:00:09+00:00"
     },
     {
       "id": "62c76af588d0243c",
@@ -126,15 +153,6 @@
       "resume": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » ",
       "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
       "published_at": "2026-12-30T11:40:20+00:00"
-    },
-    {
-      "id": "0a64efefc2bcfa1b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Une partie du Brésil accablée par une étouffante vague de chaleur",
-      "resume": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
-      "published_at": "2026-12-30T11:30:03+00:00"
     },
     {
       "id": "e1addf7cbaf2783c",
@@ -281,15 +299,6 @@
       "published_at": "2026-12-28T13:22:55+00:00"
     },
     {
-      "id": "40c47f36470cdaa8",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "Travailler quand sa vie part en fumée - 2026 vue par la rédaction",
-      "resume": "J’ai rarement entendu autant de larmes couler au téléphone. Cet été, alors que la Gironde et les Landes étaient ravagées par des incendies d'une ampleur exceptionnelle, d'autres feux se déclaraient dans plusieurs régions françaises. De la D",
-      "url": "https://www.novethic.fr/environnement/climat/travailler-quand-sa-vie-part-en-fumee-2026-vue-par-la-redaction",
-      "published_at": "2026-12-28T05:45:00+00:00"
-    },
-    {
       "id": "3a1479e845b6f63c",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -360,15 +369,6 @@
       "resume": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de v",
       "url": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
       "published_at": "2026-12-21T06:05:00+00:00"
-    },
-    {
-      "id": "76673f8f1c81dc9a",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Pourquoi la lutte contre le racisme est une lutte écologiste",
-      "resume": "Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologiste et la lutte contre le racisme sont intimement liées. « Nous sommes nombreux · ses à avoir découvert la mission",
-      "url": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
-      "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
       "id": "c914eb6b7f2ffe96",
