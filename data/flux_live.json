@@ -1,6 +1,87 @@
 {
-  "generated_at": "2027-01-01T02:20:57.449471+00:00",
+  "generated_at": "2027-01-01T09:58:52.368844+00:00",
   "items": [
+    {
+      "id": "6bc4508d0dca6fc2",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
+      "resume": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par en",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+      "published_at": "2027-01-01T09:36:41+00:00"
+    },
+    {
+      "id": "c5542321f189366b",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
+      "resume": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
+      "published_at": "2027-01-01T08:00:02+00:00"
+    },
+    {
+      "id": "fb0a1f847bbd4d5e",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
+      "resume": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
+      "published_at": "2027-01-01T07:30:09+00:00"
+    },
+    {
+      "id": "16d01dabc99a2691",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+      "published_at": "2027-01-01T07:18:57+00:00"
+    },
+    {
+      "id": "bafc8e8dbb9cacb6",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Ce qui change le 1er janvier pour le budget des ménages",
+      "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+      "published_at": "2027-01-01T06:16:43+00:00"
+    },
+    {
+      "id": "8efc04329f11181e",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Si on ne s'aimait pas autant, on n'en serait pas là » : Lilith et Chacha, à deux contre le chlordécone",
+      "resume": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Lilith et Chacha : au départ, un simple prêt de clé entre voisins, jusqu'à marcher un mois ensemble et combattre l'empoi",
+      "url": "https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le",
+      "published_at": "2027-01-01T06:05:00+00:00"
+    },
+    {
+      "id": "a6dff94574e84d26",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« On ne passera pas l'année » : le cri d'alarme de ce labo citoyen qui traque les pollutions",
+      "resume": "Cet institut qui implique les citoyens dans la recherche sur les pollutions environnementales a perdu 300 000 euros de subventions. Un coup dur, voire un coup d'arrêt, alors que son fonctionnement a inspiré des centres de science participat",
+      "url": "https://reporterre.net/On-ne-passera-pas-l-annee-le-cri-d-alarme-de-ce-labo-citoyen-qui-traque-les-pollutions",
+      "published_at": "2027-01-01T06:00:00+00:00"
+    },
+    {
+      "id": "a9e202a42dc4e8c8",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "2027, ne pas renoncer à voir les possibles",
+      "resume": "Nous refermons une année éprouvante. Une année de tensions géopolitiques, d'incertitudes économiques, de reculs environnementaux et de signaux climatiques toujours plus alarmants. Une année où la transition écologique a souvent semblé relég",
+      "url": "https://www.novethic.fr/environnement/climat/2027-ne-pas-renoncer-a-voir-les-possibles",
+      "published_at": "2027-01-01T06:00:00+00:00"
+    },
+    {
+      "id": "c37a6862ffdfed48",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : des vents violents et de fortes précipitations attendus vendredi sur une grande partie de la France",
+      "resume": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et v",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
+      "published_at": "2027-01-01T05:29:34+00:00"
+    },
     {
       "id": "1172e5b1b84919c4",
       "source": "Reporterre",
@@ -18,15 +99,6 @@
       "resume": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l'effet de ces nouveaux « compagnons IA » sur le cerveau et la socialisation des enfants. Il sont connec",
       "url": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
       "published_at": "2026-12-31T17:10:21+00:00"
-    },
-    {
-      "id": "0c97a1e296c6180e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "resume": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "published_at": "2026-12-31T16:30:55+00:00"
     },
     {
       "id": "9ce53d24180727e1",
@@ -56,24 +128,6 @@
       "published_at": "2026-12-31T15:40:24+00:00"
     },
     {
-      "id": "15871c886c5f5851",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Nous n'abandonnons pas notre révolution » : en Syrie, les Kurdes du Rojava continuent de défendre leurs acquis féministes et écologistes",
-      "resume": "Depuis la prise du pouvoir du nouveau gouvernement sur les régions à majorité kurde en Syrie, les associations féministes et écologistes craignent le retour du conservatisme. Malgré l'inflation galopante et les tensions, elles continuent de",
-      "url": "https://reporterre.net/Nous-n-abandonnons-pas-notre-revolution-en-Syrie-les-Kurdes-du-Rojava-continuent-de",
-      "published_at": "2026-12-31T15:35:41+00:00"
-    },
-    {
-      "id": "dd6d299e37e545bb",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« La fin du mythe » de toute puissance : la Californie rattrapée par un El Niño « sans précédent »",
-      "resume": "Dans une Californie trop urbanisée, le phénomène El Niño, d'une puissance exceptionnelle, fait planer le risque d'inondations dévastatrices. San Antonio (États-Unis), correspondance Rarement El Niño, aussi appelé « l'enfant terrible » du cl",
-      "url": "https://reporterre.net/La-fin-du-mythe-l-illusion-de-toute-puissance-de-la-Californie-rattrapee-par-un-El-Nino",
-      "published_at": "2026-12-31T15:34:36+00:00"
-    },
-    {
       "id": "1e9fe0d84df7c208",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -90,15 +144,6 @@
       "resume": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'e",
       "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
       "published_at": "2026-12-31T15:16:07+00:00"
-    },
-    {
-      "id": "c7b01d1d1eb7d5c4",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-      "published_at": "2026-12-31T15:00:00+00:00"
     },
     {
       "id": "8bb0d87331900961",
@@ -137,33 +182,6 @@
       "published_at": "2026-12-31T14:15:09+00:00"
     },
     {
-      "id": "849018f4c1224d39",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
-      "resume": "Les vacanciers « peu ou mal équipés » dans le département alpin sont invités « soit à partir vendredi matin, soit à reporter leur départ dimanche, mais surtout pas vendredi après-midi et samedi », a indiqué la préfecture de Savoie.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-en-savoie-l-acces-aux-stations-de-ski-rendu-difficile-par-de-fortes-chutes-de-neige_6826988_3244.html",
-      "published_at": "2026-12-31T13:57:44+00:00"
-    },
-    {
-      "id": "afee429902ef53ee",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Au Pérou, des pluies diluviennes amplifiées par El Niño font des milliers de sinistrés",
-      "resume": "Des coulées de boue, des inondations et des glissements de terrain ont fait plus d’une centaine de morts dans le pays en quelques semaines. A Piura, dans le Nord, les autorités locales appellent à évacuer les populations riveraines de dix d",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/au-perou-des-pluies-diluviennes-amplifiees-par-el-nino-font-des-milliers-de-sinistres_6826986_3244.html",
-      "published_at": "2026-12-31T13:30:07+00:00"
-    },
-    {
-      "id": "f7fa6f7a56143125",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-      "resume": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
-      "published_at": "2026-12-31T13:09:10+00:00"
-    },
-    {
       "id": "f72e55deeb4149a9",
       "source": "Novethic",
       "categorie": "Presse",
@@ -180,15 +198,6 @@
       "resume": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront ",
       "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
       "published_at": "2026-12-31T12:14:48+00:00"
-    },
-    {
-      "id": "94e08cac08172888",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
-      "resume": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
-      "published_at": "2026-12-31T11:46:59+00:00"
     },
     {
       "id": "276676b82e0226fc",
@@ -315,15 +324,6 @@
       "resume": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union",
       "url": "https://www.novethic.fr/environnement/climat/la-sobriete-nest-plus-taboue-2026-vue-par-la-redaction",
       "published_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "4242d24180000ef0",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards de dollars",
-      "resume": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements clim",
-      "url": "https://www.novethic.fr/environnement/climat/2026-dix-grandes-catastrophes-climatiques-coute-136-milliardsdollars",
-      "published_at": "2026-12-29T06:00:00+00:00"
     },
     {
       "id": "f4a722825ad9ebc0",
