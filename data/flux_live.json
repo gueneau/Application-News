@@ -1,14 +1,59 @@
 {
-  "generated_at": "2027-01-01T09:58:52.368844+00:00",
+  "generated_at": "2027-01-01T17:58:50.692890+00:00",
   "items": [
     {
-      "id": "6bc4508d0dca6fc2",
+      "id": "7ad8f4a61ce481c2",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
-      "resume": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par en",
-      "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-      "published_at": "2027-01-01T09:36:41+00:00"
+      "titre": "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne",
+      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15 ",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+      "published_at": "2027-01-01T17:51:20+00:00"
+    },
+    {
+      "id": "c8c484eba79e9895",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+      "resume": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
+      "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+      "published_at": "2027-01-01T15:49:59+00:00"
+    },
+    {
+      "id": "8963ea0c6dffbadb",
+      "source": "Novethic",
+      "categorie": "Presse",
+      "titre": "Voici les dix articles les plus lus en 2026 sur Novethic",
+      "resume": "1. \"J’ai honte de mon entreprise\" : chez Capgemini, des salariés en rupture après les révélations sur l’ICE C’est l’un des sujets les plus marquants du début d’année 2026. En janvier, les révélations sur les contrats conclus par la filiale ",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/voici-les-dix-articles-les-plus-lus-en-2026-sur-novethic",
+      "published_at": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "1eada4eb4af949da",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+      "resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions su",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+      "published_at": "2027-01-01T12:30:28+00:00"
+    },
+    {
+      "id": "9360ac9308888ea5",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "resume": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+      "published_at": "2027-01-01T11:45:00+00:00"
+    },
+    {
+      "id": "3a661922498b86a9",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+      "resume": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+      "published_at": "2027-01-01T10:03:40+00:00"
     },
     {
       "id": "c5542321f189366b",
@@ -18,33 +63,6 @@
       "resume": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
       "published_at": "2027-01-01T08:00:02+00:00"
-    },
-    {
-      "id": "fb0a1f847bbd4d5e",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
-      "resume": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
-      "url": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
-      "published_at": "2027-01-01T07:30:09+00:00"
-    },
-    {
-      "id": "16d01dabc99a2691",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
-      "published_at": "2027-01-01T07:18:57+00:00"
-    },
-    {
-      "id": "bafc8e8dbb9cacb6",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Ce qui change le 1er janvier pour le budget des ménages",
-      "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
-      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-      "published_at": "2027-01-01T06:16:43+00:00"
     },
     {
       "id": "8efc04329f11181e",
@@ -72,15 +90,6 @@
       "resume": "Nous refermons une année éprouvante. Une année de tensions géopolitiques, d'incertitudes économiques, de reculs environnementaux et de signaux climatiques toujours plus alarmants. Une année où la transition écologique a souvent semblé relég",
       "url": "https://www.novethic.fr/environnement/climat/2027-ne-pas-renoncer-a-voir-les-possibles",
       "published_at": "2027-01-01T06:00:00+00:00"
-    },
-    {
-      "id": "c37a6862ffdfed48",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Tempête Eric : des vents violents et de fortes précipitations attendus vendredi sur une grande partie de la France",
-      "resume": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et v",
-      "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
-      "published_at": "2027-01-01T05:29:34+00:00"
     },
     {
       "id": "1172e5b1b84919c4",
@@ -144,24 +153,6 @@
       "resume": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'e",
       "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
       "published_at": "2026-12-31T15:16:07+00:00"
-    },
-    {
-      "id": "8bb0d87331900961",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les documents de la semaine",
-      "resume": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou ",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "published_at": "2026-12-31T14:55:00+00:00"
-    },
-    {
-      "id": "20cb5cc01bf10813",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Les recours contre la résiliation des contrats S6-S10 s’annoncent incertains",
-      "resume": "La fin d’un feuilleton, l’ouverture d’un autre. Le Conseil constitutionnel a validé hier la résiliation anticipée des contrats photovoltaïques S6 et S10 et les compensations pour certains d’entre eux. Il ne ferme cependant pas la porte à de",
-      "url": "https://www.greenunivers.com/2026/12/les-recours-contre-la-resiliation-des-contrats-s6-s10-sannoncent-incertains-442803/",
-      "published_at": "2026-12-31T14:41:19+00:00"
     },
     {
       "id": "8e7812976473c7b2",
@@ -236,15 +227,6 @@
       "published_at": "2026-12-30T21:47:01+00:00"
     },
     {
-      "id": "71340a25539e0e89",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’Espagne écrête de plus en plus malgré l’électrification",
-      "resume": "L’écrêtement de production renouvelable a bondi de 130 % sur le 1er semestre de l’année 2026 par rapport au 1er semestre de 2025 en Espagne, selon les données compilées par Pexapark. L’électricité ainsi perdue est passée de L’article L’Espa",
-      "url": "https://www.greenunivers.com/2026/12/lespagne-ecrete-de-plus-en-plus-malgre-lelectrification-442782/",
-      "published_at": "2026-12-30T15:21:55+00:00"
-    },
-    {
       "id": "62c76af588d0243c",
       "source": "Novethic",
       "categorie": "Presse",
@@ -281,24 +263,6 @@
       "published_at": "2026-12-29T18:42:34+00:00"
     },
     {
-      "id": "86ce6893f01e25cf",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "EDF Power Solutions va fournir 75 MW « à la demande » en Afrique du Sud",
-      "resume": "EDF Power Solutions annonce la mise en service d’un important projet renouvelable hybride en Afrique du Sud, en partenariat L’article EDF Power Solutions va fournir 75 MW « à la demande » en Afrique du Sud est apparu en premier sur GreenUni",
-      "url": "https://www.greenunivers.com/2026/12/edf-power-solutions-va-fournir-75-mw-a-la-demande-en-afrique-du-sud-442745/",
-      "published_at": "2026-12-29T16:33:03+00:00"
-    },
-    {
-      "id": "66745d17a181aa96",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "Batteries : l’année où l’Europe est allée plus vite que la Chine",
-      "resume": "En 2026, le monde devrait raccorder aux réseaux électriques pas moins de 368 GWh de batteries, selon les calculs du bureau d’études londonien Benchmark Mineral Intelligence. La plupart de ces L’article Batteries : l’année où l’Europe est al",
-      "url": "https://www.greenunivers.com/2026/12/batteries-lannee-ou-leurope-est-allee-plus-vite-que-la-chine-442739/",
-      "published_at": "2026-12-29T15:17:05+00:00"
-    },
-    {
       "id": "5fca4813b3c10374",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -317,15 +281,6 @@
       "published_at": "2026-12-29T14:43:35+00:00"
     },
     {
-      "id": "d593ded534fc887c",
-      "source": "Novethic",
-      "categorie": "Presse",
-      "titre": "La sobriété n’est plus taboue - 2026 vue par la rédaction",
-      "resume": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union",
-      "url": "https://www.novethic.fr/environnement/climat/la-sobriete-nest-plus-taboue-2026-vue-par-la-redaction",
-      "published_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
       "id": "f4a722825ad9ebc0",
       "source": "Les Echos Environnement",
       "categorie": "Presse",
@@ -333,15 +288,6 @@
       "resume": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWdzRmxjSGdpd3BwVUF4eHlVa01fMHZ0YkZBQWx3bkY5X0hsSnd1TzBXTUpwSm11X29sNjlBQ0dPQ0g0UHZyaDA2LWprOGRKYXJIMG04X1VJZzBFS3BJNTYwc0d0NnZaUHVqUUNtaU1WQ3kxQjhXejhZdWZndkEzOFFOTWg2U1lFRkxfS1F3OHhYSmlMaXN5eTJSUmlzbDIxeWFIYThnWkhhMWI5RmwwMjhIMUtVZE9KM1RnUkR2Y0VtdnI0RVR6VGFyZGpHVUxuUk5nUDRXSVQ5Y2lTcUxjTml3U1JLRG96VGZJenZaX1ZIeF96MGZxelNNcXQ?oc=5",
       "published_at": "2026-12-29T05:30:08+00:00"
-    },
-    {
-      "id": "4b4c6618ea4e6025",
-      "source": "GreenUnivers",
-      "categorie": "Climat",
-      "titre": "L’utilisation d’EnR dans l’UE toujours en deçà des objectifs",
-      "resume": "Au troisième trimestre de 2026, les centrales EnR ont produit 50,7% de toute l’électricité générée dans l’UE, une hausse de L’article L’utilisation d’EnR dans l’UE toujours en deçà des objectifs est apparu en premier sur GreenUnivers .",
-      "url": "https://www.greenunivers.com/2026/12/lutilisation-denr-dans-lue-toujours-en-deca-des-objectifs-442721/",
-      "published_at": "2026-12-28T15:43:59+00:00"
     },
     {
       "id": "ac65f3289986f4c7",
