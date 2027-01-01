@@ -1,14 +1,23 @@
 {
-  "generated_at": "2027-01-01T17:58:50.692890+00:00",
+  "generated_at": "2027-01-01T23:20:27.357598+00:00",
   "items": [
     {
-      "id": "7ad8f4a61ce481c2",
+      "id": "62fda008647f0c84",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne",
-      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15 ",
-      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
-      "published_at": "2027-01-01T17:51:20+00:00"
+      "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+      "resume": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+      "published_at": "2027-01-01T22:24:04+00:00"
+    },
+    {
+      "id": "c571a8f2d177024d",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "resume": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "published_at": "2027-01-01T18:19:16+00:00"
     },
     {
       "id": "c8c484eba79e9895",
@@ -54,15 +63,6 @@
       "resume": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
       "published_at": "2027-01-01T10:03:40+00:00"
-    },
-    {
-      "id": "c5542321f189366b",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
-      "resume": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
-      "url": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
-      "published_at": "2027-01-01T08:00:02+00:00"
     },
     {
       "id": "8efc04329f11181e",
