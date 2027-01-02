@@ -1,14 +1,59 @@
 {
-  "generated_at": "2027-01-02T03:34:47.272510+00:00",
+  "generated_at": "2027-01-02T11:00:30.293650+00:00",
   "items": [
     {
-      "id": "62fda008647f0c84",
+      "id": "8f520dd56bbfacae",
       "source": "Le Monde Planète",
       "categorie": "Presse",
-      "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-      "resume": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
-      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
-      "published_at": "2027-01-01T22:24:04+00:00"
+      "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+      "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+      "published_at": "2027-01-02T07:12:02+00:00"
+    },
+    {
+      "id": "bc122e24fc85abba",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "L'amitié, une « ressource contre le désastre ». Quatre livres pour explorer cette utopie concrète",
+      "resume": "Le récit d'une rencontre inattendue dans le Cotentin, une enquête sur la puissance de l'amitié ou un plaidoyer pour en faire une question politique : notre sélection de livres sur ce sentiment émancipateur qui fascine de plus en plus. Voici",
+      "url": "https://reporterre.net/L-amitie-une-ressource-contre-le-desastre-Quatre-livres-pour-explorer-cette-utopie",
+      "published_at": "2027-01-02T06:10:00+00:00"
+    },
+    {
+      "id": "29cfd3a6701dda41",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "Vivre à 15° C sans avoir froid : comment ces habitants parviennent à réduire leur facture énergétique",
+      "resume": "Plutôt que de réchauffer l'air de manière souvent inefficace, des volontaires se sont mis en quête d'une sobriété choisie plus que subie. Balzac (Charente), reportage Quelques bûches craquent dans sa cheminée à foyer ouvert. Un luxe que Dom",
+      "url": "https://reporterre.net/Vivre-a-15o-C-sans-avoir-froid-comment-ces-habitants-parviennent-a-reduire-leur-facture",
+      "published_at": "2027-01-02T06:05:00+00:00"
+    },
+    {
+      "id": "1b64c6a5593c494c",
+      "source": "Reporterre",
+      "categorie": "Presse",
+      "titre": "« Je ne pouvais pas arrêter, parce que ce combat était tellement nécessaire » : unies contre la fabrique des cancers",
+      "resume": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort d",
+      "url": "https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers",
+      "published_at": "2027-01-02T06:00:00+00:00"
+    },
+    {
+      "id": "f4d10ce4ba8a15c8",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+      "resume": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+      "published_at": "2027-01-02T05:00:05+00:00"
+    },
+    {
+      "id": "0e346ba98774b2f5",
+      "source": "Le Monde Planète",
+      "categorie": "Presse",
+      "titre": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+      "resume": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+      "published_at": "2027-01-02T04:30:17+00:00"
     },
     {
       "id": "c571a8f2d177024d",
@@ -47,24 +92,6 @@
       "published_at": "2027-01-01T12:30:28+00:00"
     },
     {
-      "id": "9360ac9308888ea5",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-      "resume": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
-      "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-      "published_at": "2027-01-01T11:45:00+00:00"
-    },
-    {
-      "id": "3a661922498b86a9",
-      "source": "Le Monde Planète",
-      "categorie": "Presse",
-      "titre": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-      "resume": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
-      "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
-      "published_at": "2027-01-01T10:03:40+00:00"
-    },
-    {
       "id": "8efc04329f11181e",
       "source": "Reporterre",
       "categorie": "Presse",
@@ -101,15 +128,6 @@
       "published_at": "2026-12-31T17:37:22+00:00"
     },
     {
-      "id": "b2bd65cab14451f1",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "Des peluches dopées à l'IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs",
-      "resume": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l'effet de ces nouveaux « compagnons IA » sur le cerveau et la socialisation des enfants. Il sont connec",
-      "url": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
-      "published_at": "2026-12-31T17:10:21+00:00"
-    },
-    {
       "id": "9ce53d24180727e1",
       "source": "Actu-Environnement",
       "categorie": "Presse",
@@ -117,24 +135,6 @@
       "resume": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovol",
       "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
       "published_at": "2026-12-31T16:30:11+00:00"
-    },
-    {
-      "id": "7826af9e4ebcce23",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« On a appelé notre première fille “Soline” » : quand un amour naît dans la lutte contre les mégabassines",
-      "resume": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. Re",
-      "url": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
-      "published_at": "2026-12-31T15:43:44+00:00"
-    },
-    {
-      "id": "f34c758d3099f74b",
-      "source": "Reporterre",
-      "categorie": "Presse",
-      "titre": "« Pourquoi adorons-nous le loup d'Intermarché alors que nous abattons ceux de nos montagnes ? »",
-      "resume": "Pour la seconde année consécutive, Intermarché a promu dans une publicité un loup végétarien. Un vrai « conte de Noël » avec des fondements historiques et sociétaux, prévient l'autrice de cette tribune. Irina Andryushchenko-Basquin est psyc",
-      "url": "https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes",
-      "published_at": "2026-12-31T15:40:24+00:00"
     },
     {
       "id": "1e9fe0d84df7c208",
